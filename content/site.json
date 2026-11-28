@@ -84,6 +84,14 @@
       }
     },
     {
+      "path": "unlearn/",
+      "name": "Unlearn",
+      "text": {
+        "@en": "Beliefs about software I questioned in my talks, from OOP and SOLID to unit testing, quality and agile, the literature behind them, and the views I taught for years and then changed.",
+        "@tr": "Konuşmalarımda sorguladığım yazılım inançları: OOP ve SOLID'den unit test'e, kaliteye ve agile'a. Arkalarındaki literatür ve yıllarca anlatıp sonra fikrimi değiştirdiğim konular."
+      }
+    },
+    {
       "path": "root-bug/",
       "name": { "@en": "The macOS root bug", "@tr": "macOS root açığı" },
       "text": {
