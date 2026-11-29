@@ -1793,7 +1793,7 @@
           "talks": [
             {
               "title": "The Apple That Made Me Famous Overnight",
-              "video": "https://www.ted.com/talks/lemi_orhan_ergin_bir_gecede_unlu_eden_elma",
+              "video": ["https://www.ted.com/talks/lemi_orhan_ergin_bir_gecede_unlu_eden_elma", "https://www.youtube.com/watch?v=DClFjk_Uod8"],
               "summary": {
                 "@en": "The night of the macOS root bug, told again two years later. The [root bug page](../root-bug/) has the story and the press.",
                 "@tr": "macOS root bug gecesi, iki yıl sonra yeniden anlatıldı. Hikâye ve basında çıkan haberler [root bug sayfasında](../root-bug/)."
