@@ -1,0 +1,23 @@
+{
+  "title": {
+    "@en": "After the talk, Lemi's Presentation Technique",
+    "@tr": "Konuşmadan sonra, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Sharing the deck and the video, asking for feedback, and giving a talk again to grow it.",
+    "@tr": "Slaytları ve videoyu paylaşmak, geri bildirim istemek ve bir konuşmayı yeniden yapıp büyütmek."
+  },
+  "head": {
+    "heading": {
+      "@en": "After the talk",
+      "@tr": "Konuşmadan sonra"
+    },
+    "cmd": "git tag -a"
+  },
+  "lessons": [
+    { "id": "share-the-deck-and-video", "level": "beginner", "title": { "@en": "Share the deck and the video", "@tr": "Slaytları ve videoyu paylaş" } },
+    { "id": "stay-and-ask", "level": "beginner", "title": { "@en": "Stay for the chats, ask for negative feedback", "@tr": "Sohbete kal, olumsuz geri bildirim iste" } },
+    { "id": "ask-what-went-wrong", "level": "beginner", "title": { "@en": "Ask what went wrong", "@tr": "Neyin ters gittiğini sor" } },
+    { "id": "give-it-again", "level": "experienced", "title": { "@en": "Give a talk again and grow it", "@tr": "Konuşmayı yeniden yap ve büyüt" } }
+  ]
+}

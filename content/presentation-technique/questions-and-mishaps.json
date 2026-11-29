@@ -1,0 +1,24 @@
+{
+  "title": {
+    "@en": "Questions, trolls and mishaps, Lemi's Presentation Technique",
+    "@tr": "Sorular, troller ve aksilikler, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "How to answer a question, dealing with trolls, and preparing for what will go wrong.",
+    "@tr": "Bir soruyu nasıl cevaplarım, trollerle nasıl başa çıkarım ve ters gidecek şeylere nasıl hazırlanırım."
+  },
+  "head": {
+    "heading": {
+      "@en": "Questions, trolls and mishaps",
+      "@tr": "Sorular, troller ve aksilikler"
+    },
+    "cmd": "git reflog"
+  },
+  "lessons": [
+    { "id": "the-shape-of-an-answer", "level": "experienced", "title": { "@en": "The shape of an answer", "@tr": "Bir cevabın şekli" } },
+    { "id": "trolls", "level": "experienced", "title": { "@en": "Trolls", "@tr": "Troller" } },
+    { "id": "expect-things-to-go-wrong", "level": "beginner", "title": { "@en": "Expect things to go wrong", "@tr": "Bir şeylerin ters gideceğini bil" } },
+    { "id": "a-plan-b", "level": "beginner", "title": { "@en": "A plan B", "@tr": "B planı" } },
+    { "id": "prepare-for-questions", "level": "beginner", "title": { "@en": "Prepare for questions", "@tr": "Sorulara hazırlan" } }
+  ]
+}

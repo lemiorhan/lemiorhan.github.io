@@ -92,6 +92,17 @@
       }
     },
     {
+      "path": "presentation-technique/",
+      "name": {
+        "@en": "Lemi's Presentation Technique",
+        "@tr": "Lemi'nin Sunum Tekniği"
+      },
+      "text": {
+        "@en": "A course on how I prepare and give talks, from choosing a topic to the questions after, each practice traced to where I said it.",
+        "@tr": "Konuşmalarımı nasıl hazırlayıp yaptığımı anlatan bir eğitim. Konu seçmekten konuşma sonrasındaki sorulara kadar her pratiğin nerede söylediğim de yazıyor."
+      }
+    },
+    {
       "path": "root-bug/",
       "name": { "@en": "The macOS root bug", "@tr": "macOS root açığı" },
       "text": {

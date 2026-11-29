@@ -1,0 +1,414 @@
+{
+  "title": {
+    "@en": "Shaping the talk, Lemi's Presentation Technique",
+    "@tr": "Konuşmayı kurmak, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Building a talk from your notes: one message, a story, a scenario, the opening and the close, a talk-show plan and slides you can stretch or skip.",
+    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, senaryo, açılış ve kapanış, talk show planı ve uzatılıp atlanabilen slaytlar."
+  },
+  "head": {
+    "heading": {
+      "@en": "Shaping the talk",
+      "@tr": "Konuşmayı kurmak"
+    },
+    "cmd": "git rebase -i",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "You have researched the topic and your notes are ready. This module is about building a talk from them: finding the one message, building a story and a scenario, preparing the opening and the close, and keeping the talk flexible.",
+          "@tr": "Konuyu araştırdın, notların hazır. Bu modül o notlardan bir konuşma kurmayı anlatıyor: tek mesajı bulmak, bir hikâye ve senaryo kurmak, açılışı ve kapanışı hazırlamak, konuşmayı esnek tutmak."
+        }
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "one-message",
+      "level": "beginner",
+      "title": {
+        "@en": "One message",
+        "@tr": "Tek bir mesaj"
+      },
+      "principle": {
+        "@en": "A conference talk does not inform, it carries a message. That message should send people off to research once they leave the room.",
+        "@tr": "Konferans konuşması bilgi vermez, bir mesaj verir. O mesaj, insanları salondan çıkınca araştırmaya göndermeli."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I keep a training session and a conference talk apart. In a training my aim is to inform. At a conference I have to give people a message.",
+            "@tr": "Eğitim sunumuyla konferans konuşmasını ayırırım. Eğitimde amacım bilgi vermek. Konferansta ise insanlara bir mesaj vermek zorundayım."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4302s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "After a talk of forty or fifty minutes, people remember one or two things. Nobody remembers seventy-six slides. So the talk needs one or two slides that make people say “I should look into this” on their way out.",
+            "@tr": "Kırk elli dakikalık bir konuşmadan sonra insanların aklında bir iki şey kalır. Kimse yetmiş altı slaytı hatırlamaz. Bu yüzden konuşmada öyle bir iki slayt olmalı ki insanlar çıkarken «bunu bir araştırmalıyım» desin."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4207s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To find the one message, I ask myself: if I had to sum this talk up in one sentence, what would that sentence be? Then I answer it.",
+            "@tr": "Tek mesajı bulmak için kendime şunu sorarım: bu konuşmayı tek bir cümleyle özetlemem gerekse o cümle ne olurdu? Sonra bu soruyu cevaplarım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "A good exercise is to try to encapsulate your throughline in no more than fifteen words.",
+          "@tr": "İyi bir alıştırma, ana hattını (throughline) en fazla on beş kelimeyle özetlemeye çalışmaktır."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “The Throughline”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “The Throughline” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Sum up the talk you are preparing in one sentence. Then ask yourself: what would someone who hears that sentence want to look into after leaving the room?",
+        "@tr": "Hazırladığın konuşmayı tek bir cümleyle özetle. Sonra kendine sor: bu cümleyi duyan biri salondan çıkınca neyi araştırmak ister?"
+      }
+    },
+    {
+      "id": "a-talk-is-a-story",
+      "level": "beginner",
+      "title": {
+        "@en": "A talk carries a story",
+        "@tr": "Konuşma bir hikâye taşır"
+      },
+      "principle": {
+        "@en": "People come to hear a story. The information is already in books, on blogs and on YouTube.",
+        "@tr": "İnsanlar bir hikâye dinlemeye gelir. Bilgi zaten kitapta, blogda ve YouTube'da var."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "What I am going to say may already be on YouTube, in an article, on a blog or in a book. Why would someone who can read the book come to listen to me? The talk needs something else, and that something is a story. People come to hear it, to be moved by it and to draw their own conclusions.",
+            "@tr": "Anlatacağım şeyler YouTube'da, bir yazıda, bir blogda ya da bir kitapta zaten olabilir. Kitabı okuyabilen biri beni niye dinlemeye gelsin? Konuşmada başka bir şey olmalı. O şey bir hikâye. İnsanlar o hikâyeyi dinlemeye, ondan etkilenmeye ve kendi çıkarımlarını yapmaya gelir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4149s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "If you’re going to tell a story, make sure you know why you’re telling it, and try to edit out all the details that are not needed to make your point, while still leaving enough in for people to vividly imagine what happened.",
+          "@tr": "Bir hikâye anlatacaksan neden anlattığını bildiğinden emin ol. Anlatmak istediğin şey için gerekmeyen bütün ayrıntıları çıkar, ama insanların olanı gözlerinde canlandırmasına yetecek kadarını bırak."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Narration”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Narration” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "What does someone who could read your topic in a book get from listening to you instead? Write it in one sentence. If there is no story in that sentence, look for the story that will carry your talk.",
+        "@tr": "Konuşmanın konusunu bir kitaptan okuyabilecek biri seni dinlerken neyi farklı alır? Bunu bir cümleyle yaz. O cümlede bir hikâye yoksa konuşmanı taşıyacak hikâyeyi ara."
+      }
+    },
+    {
+      "id": "a-scenario",
+      "level": "beginner",
+      "title": {
+        "@en": "A scenario: opening, development, conclusion",
+        "@tr": "Bir senaryo: giriş, gelişme, sonuç"
+      },
+      "principle": {
+        "@en": "Every talk has a scenario: an opening, a development and a conclusion. Everything on the screen supports it.",
+        "@tr": "Her konuşmanın bir senaryosu vardır: giriş, gelişme ve sonuç. Ekrandaki her şey o senaryoyu destekler."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "A talk has a scenario: an opening, a development and a conclusion. Storytelling comes on top of it. What I show on the screen is only there to support my story.",
+            "@tr": "Bir konuşmanın senaryosu vardır: giriş, gelişme ve sonuç. Üstüne hikâye anlatıcılığı gelir. Ekranda gösterdiğim şeyler sadece benim hikâyemi desteklemek için oradadır."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4254s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I see a talk as a talk show from start to finish, and it too has an opening, a development and a conclusion.",
+            "@tr": "Bir konuşmayı baştan sona bir talk show gibi görürüm. Onun da girişi, gelişmesi ve sonucu vardır."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2430s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Once you have settled on your main theme, the first job is to break it into subheadings. A general opening, a few details that tie it together, decked out with stories and examples, and a strong close.",
+          "@tr": "Ana temanızı belirledikten sonra ilk iş onu ara başlıklara ayırmak. Genel bir giriş, öykü ve örneklerle bezeli toparlayıcı bir kaç ayrıntı ve etkili bir kapanış."
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "Split your talk into three parts: opening, development, conclusion. Write each part as one sentence. Then look at every slide and ask which part it supports.",
+        "@tr": "Konuşmanı üç parçaya böl: giriş, gelişme, sonuç. Her parçayı tek bir cümleyle yaz. Sonra her slayta bak ve hangi parçayı desteklediğini sor."
+      }
+    },
+    {
+      "id": "a-second-map",
+      "level": "experienced",
+      "title": {
+        "@en": "A second plan from the big map",
+        "@tr": "Büyük haritadan ikinci bir plan"
+      },
+      "principle": {
+        "@en": "From the big mind map of your research, draw a second plan that holds only what you will pass on.",
+        "@tr": "Araştırmanın büyük zihin haritasından, sadece aktaracaklarını taşıyan ikinci bir plan çıkar."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I use a mind map for every talk. There I give all the ideas in my head more structure, and shape what I will talk about on which slide.",
+            "@tr": "Her konuşma için bir zihin haritası kullanırım. Kafamdaki bütün fikirleri orada daha yapısal hâle getiririm. Hangi slaytta neyi konuşacağımı da orada şekillendiririm."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2362s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "For my unit testing talk, the research left me with a huge mind map. From it I build a scenario in my head: how do I pass on the ideas I have come to accept as true? Asking that brings out another mind map, and that second map is usually what I turn into the talk.",
+            "@tr": "Unit testing konuşmamda araştırmadan devasa bir zihin haritası çıktı. Ondan sonra kafamda bir senaryo kurarım: doğruluğunu kabul ettiğim düşünceleri karşı tarafa nasıl aktarırım? Bunu sorunca başka bir zihin haritası çıkar. Konuşmaya çoğunlukla bu ikinci haritayı dönüştürürüm."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3078s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Draw a mind map from your research notes. Then move to a blank page only what you want to pass on to the audience, and build the talk from that second map.",
+        "@tr": "Araştırma notlarından bir zihin haritası çıkar. Sonra boş bir sayfaya sadece dinleyene aktarmak istediklerini taşı. Konuşmayı bu ikinci haritadan kur."
+      }
+    },
+    {
+      "id": "open-and-close-with-a-story",
+      "level": "beginner",
+      "title": {
+        "@en": "Open and close with a story",
+        "@tr": "Hikâyeyle aç, hikâyeyle kapat"
+      },
+      "principle": {
+        "@en": "Start the talk with a story and end it with one.",
+        "@tr": "Konuşmaya bir hikâyeyle başla, bir hikâyeyle bitir."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "A conference talk needs storytelling. It needs to start with a story, end with a story and leave people saying “wow”.",
+            "@tr": "Konferans konuşmasında hikâye anlatıcılığı gerekir. Bir hikâyeyle başlayıp bir hikâyeyle bitirmek ve insanlarda «vay» etkisi yaratmak gerekir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4318s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "A talk built carefully on a throughline can deliver a pleasing conclusion by linking back to its opening.",
+          "@tr": "Ana hattı üzerine özenle kurulmuş bir konuşma, açılışına geri bağlanarak tatmin edici bir sonla bitebilir."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Open and Close”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Open and Close” bölümü"
+        },
+        "lang": "en"
+      },
+      "book": {
+        "@en": "In [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} (17 February 2011), Serdar Kuzuloğlu advises opening with a joke if you can. I open with a story, and the joke comes out of the story.",
+        "@tr": "Serdar Kuzuloğlu [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} yazısında (17 Şubat 2011) «Mümkünse bir espriyle başlayın» diyor. Ben hikâyeyle açıyorum, espri o hikâyenin içinden çıkıyor."
+      },
+      "gap": {
+        "@en": "I don't manage to come back to the opening story at the close of every talk, but that is my aim.",
+        "@tr": "Her konuşmamda kapanışta açılıştaki hikâyeye dönemiyorum, ama hedefim bu."
+      },
+      "exercise": {
+        "@en": "Pick your opening story. Then write, in one sentence, how you will come back to it at the close.",
+        "@tr": "Açılış hikâyeni seç. Sonra kapanışta o hikâyeye nasıl döneceğini tek bir cümleyle yaz."
+      }
+    },
+    {
+      "id": "plan-a-talk-show",
+      "level": "beginner",
+      "title": {
+        "@en": "Plan it as a talk show",
+        "@tr": "Bir talk show gibi planla"
+      },
+      "principle": {
+        "@en": "In your first talks, plan the talk like a talk show: the jokes, the question you will put to someone, even a word you will mispronounce on purpose.",
+        "@tr": "İlk konuşmalarında konuşmanı bir talk show gibi planla: esprileri, birine soracağın soruyu, hatta bilerek yanlış söyleyeceğin bir kelimeyi."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "A talk is a talk show. There are jokes along the way, a question put to someone, even a word mispronounced on purpose for a laugh. A talk needs to be planned like a talk show.",
+            "@tr": "Konuşma bir talk show. Arada espriler var, birine soru sormak var, bir kelimeyi bilerek yanlış telaffuz edip espri yapmak bile var. Bir konuşmayı bir talk show gibi planlamak gerekir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2430s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Before I had experience, I planned these in advance. Today I no longer plan most of them.",
+            "@tr": "Deneyim kazanmadan önce bunları önceden planlıyordum. Bugün çoğunu artık planlamıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Have a funny remark ready if you flub your words, the A/V goes awry, or if the clicker doesn’t work.",
+          "@tr": "Kelimeleri karıştırırsan, ses ya da görüntü sistemi bozulursa veya kumanda çalışmazsa söyleyecek komik bir lafın hazır olsun."
+        },
+        "by": "Tom Rielly",
+        "cite": {
+          "@en": "in Chris Anderson’s TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Connection”",
+          "@tr": "Chris Anderson'ın TED Talks: The Official TED Guide to Public Speaking (2016) kitabında, “Connection” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Mark three moments in your talk where you will talk with the audience: a joke, a question to one person and a question to the room. Write each one down in advance.",
+        "@tr": "Konuşmanda dinleyenle konuşacağın üç an işaretle: bir espri, birine soracağın bir soru ve salona soracağın bir soru. Her birini önceden yaz."
+      }
+    },
+    {
+      "id": "memorise-the-opening-and-close",
+      "level": "beginner",
+      "title": {
+        "@en": "Memorise the opening and the close",
+        "@tr": "Açılışı ve kapanışı ezberle"
+      },
+      "principle": {
+        "@en": "Memorise the opening and the close, word for word if you can.",
+        "@tr": "Açılışı ve kapanışı ezberle, mümkünse kelimesi kelimesine."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In my 2017 talk I wrote it down as a rule: practise, even memorise the openings and the closings. I still memorise the opening and the close today, word for word where I can.",
+            "@tr": "2017'deki konuşmamda bunu bir kural olarak yazmıştım: pratik yap, açılışları ve kapanışları ezberle bile. Bugün de açılışı ve kapanışı ezberliyorum, mümkünse kelimesi kelimesine."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=16" },
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "However you deliver the rest of the talk, I strongly encourage you to script and memorize the opening minute and the closing lines.",
+          "@tr": "Konuşmanın geri kalanını nasıl yaparsan yap, açılıştaki ilk dakikayı ve kapanış cümlelerini yazıya dökmeni ve ezberlemeni şiddetle öneririm."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Open and Close”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Open and Close” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Write out the first minute of your opening and your closing lines. Say them out loud until you can do it without looking at the page.",
+        "@tr": "Açılışının ilk dakikasını ve kapanış cümlelerini yaz. Kâğıda bakmadan söyleyebilene kadar yüksek sesle tekrar et."
+      }
+    },
+    {
+      "id": "stretch-or-skip-slides",
+      "level": "experienced",
+      "title": {
+        "@en": "Slides you can stretch or skip",
+        "@tr": "Uzatabileceğin ya da atlayabileceğin slaytlar"
+      },
+      "principle": {
+        "@en": "Towards the middle and the end of your talk, put slides you can stretch or move through quickly when you need to.",
+        "@tr": "Konuşmanın ortasına ve sonuna doğru, gerektiğinde uzatabileceğin ya da hızla geçebileceğin slaytlar koy."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Some slides you could talk about for fifteen minutes. I always put one or two of them somewhere in the middle and towards the end. If I need to speed up when I reach one, I pass it in two sentences. If I need to stretch, I go into a bit more detail there. That keeps me balanced.",
+            "@tr": "Bazı slaytların üzerinde oturup on beş dakika konuşabilirsin. Ben mutlaka bir iki tane böyle slaytı ortalara ve sonlara doğru bir yere koyarım. O slayta geldiğimde hızlanmam gerekiyorsa iki cümleyle geçerim. Uzatmam gerekiyorsa orada biraz daha detaya inerim. Bu beni dengeler."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4535s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I wrote it in my 2017 talk too: put free-to-go slides to recover, and define last exits in your slides.",
+            "@tr": "2017'deki konuşmamda da yazmıştım: toparlanmak için serbestçe geçilebilecek slaytlar koy, slaytlarında son çıkışlar belirle."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Pick two slides in your talk: one you could talk about for five more minutes, one you could pass in a single sentence. Try both in rehearsal.",
+        "@tr": "Konuşmanda iki slayt seç: biri gerekirse beş dakika daha konuşabileceğin, öbürü gerekirse tek cümleyle geçebileceğin. İkisini de provada dene."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Give the talk one message. To find it, sum the talk up in one sentence.",
+      "@tr": "Konuşmanın tek bir mesajı olsun. Onu bulmak için konuşmayı tek cümleyle özetle."
+    },
+    {
+      "@en": "The information is in books. People come to hear the story.",
+      "@tr": "Bilgi kitapta var. İnsanlar hikâyeyi dinlemeye gelir."
+    },
+    {
+      "@en": "Opening, development, conclusion: that is the talk's scenario, and the slides support it.",
+      "@tr": "Giriş, gelişme, sonuç: konuşmanın senaryosu bu. Slaytlar onu destekler."
+    },
+    {
+      "@en": "From the big mind map, draw a second one that holds only what you will pass on.",
+      "@tr": "Büyük zihin haritasından, sadece aktaracaklarını taşıyan ikinci bir harita çıkar."
+    },
+    {
+      "@en": "Open with a story and close with one. Aim to come back to the opening story at the close.",
+      "@tr": "Hikâyeyle aç, hikâyeyle kapat. Kapanışta açılış hikâyesine dönmeyi hedefle."
+    },
+    {
+      "@en": "In your first talks, plan the jokes and the questions in advance.",
+      "@tr": "İlk konuşmalarında esprileri ve soruları önceden planla."
+    },
+    {
+      "@en": "Memorise the opening and the close.",
+      "@tr": "Açılışı ve kapanışı ezberle."
+    },
+    {
+      "@en": "Put in slides you can stretch and slides you can move through quickly.",
+      "@tr": "Uzatabileceğin ve hızla geçebileceğin slaytlar koy."
+    }
+  ]
+}

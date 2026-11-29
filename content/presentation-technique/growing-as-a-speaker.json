@@ -1,0 +1,24 @@
+{
+  "title": {
+    "@en": "Growing as a speaker, Lemi's Presentation Technique",
+    "@tr": "Konuşmacı olarak büyümek, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Learning from good speakers, speaking in safe rooms first, chasing the chance to speak, and finding masters.",
+    "@tr": "İyi konuşmacılardan öğrenmek, önce güvenli salonlarda konuşmak, konuşma fırsatlarının peşine düşmek ve ustalar bulmak."
+  },
+  "head": {
+    "heading": {
+      "@en": "Growing as a speaker",
+      "@tr": "Konuşmacı olarak büyümek"
+    },
+    "cmd": "git cherry-pick master"
+  },
+  "lessons": [
+    { "id": "learn-from-good-speakers", "level": "beginner", "title": { "@en": "Learn from good speakers", "@tr": "İyi konuşmacılardan öğren" } },
+    { "id": "safe-rooms-first", "level": "beginner", "title": { "@en": "Safe rooms first", "@tr": "Önce güvenli salonlar" } },
+    { "id": "chase-the-chance", "level": "beginner", "title": { "@en": "Chase the chance to speak", "@tr": "Konuşma fırsatının peşine düş" } },
+    { "id": "keep-submitting", "level": "experienced", "title": { "@en": "Keep submitting after rejections", "@tr": "Reddedilsen de başvurmaya devam et" } },
+    { "id": "find-masters", "level": "experienced", "title": { "@en": "Find masters", "@tr": "Ustalar bul" } }
+  ]
+}

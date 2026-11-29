@@ -25,8 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 
 
-def run_build(site, out):
-    return subprocess.run([sys.executable, os.path.join(site, 'build.py'), '--out', out],
+def run_build(site, out, drafts=True):
+    return subprocess.run([sys.executable, os.path.join(site, 'build.py')] + ['--drafts'] * drafts + ['--out', out],
                           capture_output=True, text=True)
 
 
@@ -838,11 +838,11 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
                                     'content/contact.json: the translation at title must keep the same {placeholders}, '
                                     'link URLs, link languages and [^n] refs in "@tr" as in "@en"')
 
-    def test_a_link_that_names_its_language_outside_a_zen_block(self):
+    def test_a_link_that_names_its_language_outside_a_zen_block_or_a_course_lesson(self):
         text = 'Reach me on [LinkedIn](https://www.linkedin.com/in/lemiorhan){lang=en}.'
         self.assertRejected(self.edit('contact', lambda d: d['sections'][0]['blocks'].__setitem__(0, text)),
-                            'a link names its language with {lang=…} only inside a zen block; this text has one: '
-                            + repr(text))
+                            'a link names its language with {lang=…} only inside a zen block, or in a lesson or the '
+                            'summary of a course module; this text has one: ' + repr(text))
 
     def test_a_language_mark_left_on_the_page_as_text(self):
         cases = (('in the hero role, which is not rendered by inline()', 'home',
@@ -1064,6 +1064,329 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
                     d['hero']['photo'][field] += ' at {venue}'
                 self.assertRejected(self.edit('home', ask),
                                     'hero.photo.{} asks for {{venue}}, which build.py does not compute'.format(field))
+
+    # Course
+
+    COURSE = 'presentation-technique'
+    PILOT = 'presentation-technique/shaping-the-talk'
+
+    @staticmethod
+    def lesson(fn, lid='one-message'):
+        return BrokenContentStopsTheBuild.edit(BrokenContentStopsTheBuild.PILOT,
+                                               lambda d: fn(next(lesson for lesson in d['lessons'] if lesson['id'] == lid)))
+
+    def module_file(self, site, path):
+        return os.path.join(site, 'content', self.COURSE, path + '.json')
+
+    def test_a_planned_lesson_builds_only_as_a_draft(self):
+        planned = {'id': 'later', 'level': 'beginner', 'title': 'Later'}
+        with tempfile.TemporaryDirectory() as tmp:
+            site = copy_site(tmp)
+            self.edit(self.PILOT, lambda d: d['lessons'].append(planned))(site)
+            plain = run_build(site, os.path.join(tmp, 'plain'), drafts=False)
+            drafts = run_build(site, os.path.join(tmp, 'drafts'))
+            with open(os.path.join(tmp, 'drafts', self.PILOT, 'index.html'), encoding='utf-8') as f:
+                page = f.read()
+        self.assertEqual(drafts.returncode, 0, drafts.stderr)
+        self.assertIn('<section class="section lesson" id="later"', page)
+        self.assertNotEqual(plain.returncode, 0, plain.stdout)
+        self.assertIn('is planned, with only an id, a title and a level; write it, or preview the course with '
+                      'build.py --drafts --out DIR', plain.stderr)
+
+    def test_a_drafts_build_never_writes_inside_the_site_folder(self):
+        def tree(site):
+            found = {}
+            for folder, dirs, names in os.walk(site):
+                for name in dirs:
+                    found[os.path.relpath(os.path.join(folder, name), site) + '/'] = None
+                for name in names:
+                    with open(os.path.join(folder, name), 'rb') as f:
+                        found[os.path.relpath(os.path.join(folder, name), site)] = f.read()
+            return found
+
+        for args in ([], ['--out', '.'], ['--out', 'content/..'], ['--out', 'tr'], ['--out', '_site'], ['--out', 'assets']):
+            with self.subTest(args=args), tempfile.TemporaryDirectory() as tmp:
+                site = copy_site(tmp)
+                before = tree(site)
+                result = subprocess.run([sys.executable, 'build.py', '--drafts'] + args, cwd=site, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 2, result.stdout)
+                self.assertIn('--drafts writes planned lessons, which the committed pages must never carry, so it needs '
+                              '--out with a folder outside the site', result.stderr)
+                self.assertEqual(tree(site), before)
+
+    def test_a_drafts_build_writes_into_a_folder_beside_the_site(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = copy_site(tmp)
+            result = subprocess.run([sys.executable, 'build.py', '--drafts', '--out', '../site-drafts'], cwd=site,
+                                    capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue(os.path.isfile(os.path.join(tmp, 'site-drafts', self.PILOT, 'index.html')))
+
+    def test_a_fully_written_course_builds_without_drafts_into_the_same_pages(self):
+        def write_every_lesson(site):
+            with open(self.module_file(site, self.PILOT[len(self.COURSE) + 1:]), encoding='utf-8') as f:
+                pilot = json.load(f)
+            body = {k: v for k, v in pilot['lessons'][0].items() if k not in ('id', 'title', 'level')}
+            for name in os.listdir(os.path.join(site, 'content', self.COURSE)):
+                path = os.path.join(site, 'content', self.COURSE, name)
+                with open(path, encoding='utf-8') as f:
+                    data = json.load(f)
+                for lesson in data['lessons']:
+                    if 'principle' not in lesson:
+                        lesson.update(body)
+                data.setdefault('summary', pilot['summary'])
+                write_json(path, data)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            site = copy_site(tmp)
+            write_every_lesson(site)
+            with open(os.path.join(site, 'content', self.COURSE + '.json'), encoding='utf-8') as f:
+                modules = json.load(f)['course']['modules']
+            plain = run_build(site, os.path.join(tmp, 'plain'), drafts=False)
+            self.assertEqual(plain.returncode, 0, plain.stderr)
+            drafts = run_build(site, os.path.join(tmp, 'drafts'))
+            self.assertEqual(drafts.returncode, 0, drafts.stderr)
+            pages = {}
+            for kind in ('plain', 'drafts'):
+                top = os.path.join(tmp, kind)
+                for folder, _, files in os.walk(top):
+                    for name in files:
+                        with open(os.path.join(folder, name), 'rb') as f:
+                            pages.setdefault(kind, {})[os.path.relpath(os.path.join(folder, name), top)] = f.read()
+        self.assertGreater(len(modules), 2)
+        for lang in ('', 'tr/'):
+            for m in modules:
+                self.assertIn(lang + self.COURSE + '/' + m + '/index.html', pages['plain'])
+        self.assertEqual(sorted(pages['plain']), sorted(pages['drafts']))
+        self.assertEqual([p for p in pages['plain'] if pages['plain'][p] != pages['drafts'][p]], [])
+
+    def test_a_module_file_the_hub_does_not_list(self):
+        self.assertRejected(lambda site: shutil.copy(self.module_file(site, 'rehearsal'), self.module_file(site, 'extra')),
+                            'content/presentation-technique.json: "course.modules" does not list extra, which '
+                            'content/presentation-technique/ holds')
+
+    def test_a_module_the_hub_lists_without_its_file(self):
+        self.assertRejected(lambda site: os.remove(self.module_file(site, 'rehearsal')),
+                            '"course.modules" lists rehearsal, which has no file in content/presentation-technique/')
+
+    def test_a_course_whose_folder_is_gone(self):
+        self.assertRejected(lambda site: shutil.rmtree(os.path.join(site, 'content', self.COURSE)),
+                            'which has no file in content/presentation-technique/')
+
+    def test_a_folder_of_pages_without_its_hub(self):
+        def orphan(site):
+            os.mkdir(os.path.join(site, 'content', 'orphan'))
+            shutil.copy(self.module_file(site, 'rehearsal'), os.path.join(site, 'content', 'orphan', 'page.json'))
+        self.assertRejected(orphan, 'content/orphan/ holds pages served under /orphan/, which needs content/orphan.json')
+
+    def test_a_hub_without_a_course_word(self):
+        self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['text'].pop('done')), '"course.text" needs "done"')
+
+    def test_a_course_template_without_its_number(self):
+        self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['text'].update(lesson='Lesson')),
+                            '"course.text.lesson" must carry {n}')
+
+    def test_a_practice_without_a_source(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0].update(sources=[])),
+                            'lesson one-message, practice 1: says what I do as "text" with its "sources", at least one')
+
+    def test_a_source_with_a_label_the_course_does_not_know(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(label='heard')),
+                            'lesson one-message, practice 1: every source needs a "label", one of said, seen, told')
+
+    def test_a_recording_the_talks_page_does_not_list(self):
+        url = 'https://www.youtube.com/watch?v=XYvf0NJKhpQ&t=32s'
+        self.assertNotIn('XYvf0NJKhpQ', json.dumps(read_json(ROOT, 'content', 'talks.json')))
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(url=url)),
+                            url + ' is neither the moment in a recording listed in content/talks.json')
+
+    def test_a_recording_without_its_moment(self):
+        url = 'https://www.youtube.com/watch?v=0c3WJuUIypo'
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(url=url)),
+                            url + ' is neither the moment in a recording listed in content/talks.json')
+
+    def test_a_slide_of_a_deck_the_talks_page_does_not_list(self):
+        url = 'https://speakerdeck.com/lemiorhan/no-such-deck?slide=3'
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(url=url)),
+                            url + ' is neither the moment in a recording listed in content/talks.json')
+
+    def test_a_source_told_in_the_interview_with_a_link(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][2]['sources'][0].update(url='https://example.com')),
+                            'lesson one-message, practice 3: a "told" source gives only "date"')
+
+    def test_a_quote_without_where_it_was_read(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['quote'].pop('cite')),
+                            'lesson one-message: a quote gives "text", "by", "cite"')
+
+    def test_a_quote_in_a_language_the_hub_cannot_mark_as_translated(self):
+        self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['text'].pop('translated_tr')),
+                            'lesson a-scenario: the quote was written in \'tr\', so "course.text" in the hub needs '
+                            '\'translated_tr\' to mark its translation on this page')
+
+    def test_two_lessons_with_one_id(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson.update(id='one-message'), 'a-talk-is-a-story'),
+                            'content/presentation-technique/shaping-the-talk.json: the page carries the id one-message, '
+                            'one-message-title more than once')
+
+    def test_a_lesson_named_top(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson.update(id='top')),
+                            'lesson 1 needs an "id" of lowercase words joined by hyphens, other than "top"')
+
+    def test_a_lesson_key_the_course_does_not_know(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson.update(principles='x')),
+                            'lesson one-message: a lesson has no principles')
+
+    def test_a_lesson_without_a_level(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson.pop('level')),
+                            'lesson one-message: "level" must be one of beginner, experienced')
+
+    def test_a_written_module_without_its_summary(self):
+        self.assertRejected(self.edit(self.PILOT, lambda d: d.pop('summary')),
+                            '"summary" must list the lines that sum the module up, once any of its lessons is written')
+
+    def test_course_modules_that_are_not_a_list_of_paths(self):
+        self.assertRejected(self.edit(self.COURSE, lambda d: d['course'].update(modules='why-i-speak')),
+                            'content/presentation-technique.json: content/presentation-technique/ holds the modules of a '
+                            'course, so "course.modules" must list their paths in order')
+
+    def test_a_module_path_that_is_not_lowercase_words(self):
+        def capital(site):
+            os.rename(self.module_file(site, 'rehearsal'), self.module_file(site, 'Rehearsal'))
+            self.edit(self.COURSE, lambda d: d['course']['modules'].__setitem__(5, 'Rehearsal'))(site)
+        self.assertRejected(capital, '"course.modules" must list the paths of the modules in order, each lowercase words '
+                                     'joined by hyphens')
+
+    def test_a_module_listed_twice(self):
+        self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['modules'].append('rehearsal')),
+                            '"course.modules" lists a module twice')
+
+    def test_a_course_word_left_empty(self):
+        self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['text'].update(done='')),
+                            '"course.text" must be an object whose values are non-empty strings')
+
+    def test_a_module_without_its_description_or_heading(self):
+        with open(os.path.join(ROOT, 'content', self.COURSE + '.json'), encoding='utf-8') as f:
+            built_first = sorted(json.load(f)['course']['modules'])[0]
+        no_curriculum = self.edit(self.COURSE, lambda d: d.update(sections=[s for s in d['sections'] if s.get('id') != 'modules']))
+        for key, change in (('description', lambda d: d.pop('description')), ('heading', lambda d: d['head'].pop('heading')),
+                            ('empty description', lambda d: d.update(description='')),
+                            ('empty heading', lambda d: d['head'].update(heading=''))):
+            for hub, module in (('with its curriculum', 'rehearsal'), ('without its curriculum', built_first)):
+                with self.subTest(missing=key, hub=hub):
+                    broken = self.edit(self.COURSE + '/' + module, change)
+                    self.assertRejected(broken if hub == 'with its curriculum' else lambda site: [no_curriculum(site), broken(site)],
+                                        'content/presentation-technique/{}.json: the module page, the hub and the modules '
+                                        'around it show the module\'s "description" and "head.heading", so both must be '
+                                        'non-empty text'.format(module))
+
+    def test_a_hub_without_its_curriculum_still_builds(self):
+        result = self.build_with(self.edit(self.COURSE, lambda d: d.update(
+            sections=[s for s in d['sections'] if s.get('id') != 'modules'])))
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_a_language_mark_where_a_course_module_does_not_render_it(self):
+        link = ' [Etkili sunum](https://example.com/a){lang=tr}'
+        cases = (('in the module head', lambda d: d['head']['blocks'][0].update(text=d['head']['blocks'][0]['text'] + link),
+                  'a link names its language with {lang=…} only inside a zen block, or in a lesson or the summary of a '
+                  'course module; this text has one: '),
+                 ('in the module description', lambda d: d.update(description=d['description'] + link),
+                  '{lang=tr} is not rendered as a language mark: write [text](url){lang=xx} with a two-letter lowercase '
+                  'code, right after the link, in a zen story or source, or in a lesson or the summary of a course module'))
+        for case, change, message in cases:
+            with self.subTest(case):
+                self.assertRejected(self.edit(self.PILOT, change), message)
+
+    def test_a_hub_whose_heading_the_modules_cannot_link_back_by(self):
+        for key, change in (('head', lambda d: d.pop('head')), ('empty heading', lambda d: d['head'].update(heading=''))):
+            with self.subTest(missing=key):
+                self.assertRejected(self.edit(self.COURSE, change),
+                                    'content/presentation-technique.json: every module page links back to the hub by its '
+                                    '"head.heading", so it must be non-empty text')
+
+    def test_a_written_lesson_without_its_practice(self):
+        for key, change in (('practice', lambda lesson: lesson.pop('practice')), ('empty', lambda lesson: lesson.update(practice=[]))):
+            with self.subTest(missing=key):
+                self.assertRejected(self.lesson(change),
+                                    'lesson one-message: a written lesson needs "principle", its one line, and "practice"')
+
+    def test_a_said_source_whose_url_is_not_text(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(url=7)),
+                            'lesson one-message, practice 1: a "said" source gives only "url"')
+
+    def test_a_told_source_on_a_day_that_does_not_exist(self):
+        for date in ('2026-00-29', '2026-13-01', '2026-02-30', '29-11-2026', '2026-11-29T10:00'):
+            with self.subTest(date=date):
+                self.assertRejected(self.lesson(lambda lesson: lesson['practice'][2]['sources'][0].update(date=date)),
+                                    'lesson one-message, practice 3: a "told" source gives only "date", the YYYY-MM-DD day')
+
+    def test_a_said_source_with_a_date(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(date='2026-11-29')),
+                            'lesson one-message, practice 1: a "said" source gives only "url"')
+
+    def test_a_quote_with_an_empty_field(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson['quote'].update(by='')),
+                            'lesson one-message: a quote gives "text", "by", "cite"')
+
+    def test_a_written_lesson_without_its_principle(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson.pop('principle')),
+                            'lesson one-message: a written lesson needs "principle", its one line, and "practice"')
+
+    def test_a_module_whose_lessons_are_not_a_list(self):
+        for lessons in ({}, []):
+            with self.subTest(lessons=lessons):
+                self.assertRejected(self.edit(self.PILOT, lambda d: d.update(lessons=lessons)),
+                                    'content/presentation-technique/shaping-the-talk.json: "lessons" must list the '
+                                    'lessons of the module')
+
+    def test_a_lesson_id_that_is_not_lowercase_words(self):
+        self.assertRejected(self.lesson(lambda lesson: lesson.update(id='One-Message')),
+                            'lesson 1 needs an "id" of lowercase words joined by hyphens')
+
+    def test_a_lesson_text_left_empty(self):
+        for key in ('title', 'principle', 'exercise'):
+            with self.subTest(key=key):
+                self.assertRejected(self.lesson(lambda lesson: lesson.update({key: ''})),
+                                    'build failed: content/presentation-technique/shaping-the-talk.json: lesson one-message: '
+                                    '"title", "principle", "exercise" must be non-empty text')
+
+    def test_a_link_in_any_text_of_a_lesson_or_the_summary_can_mark_its_language(self):
+        places = {'principle': lambda d, s: d['lessons'][0].update(principle=d['lessons'][0]['principle'] + s),
+                  'practice': lambda d, s: d['lessons'][0]['practice'][0].update(text=d['lessons'][0]['practice'][0]['text'] + s),
+                  'quote': lambda d, s: d['lessons'][0]['quote'].update(text=d['lessons'][0]['quote']['text'] + s),
+                  'exercise': lambda d, s: d['lessons'][0].update(exercise=d['lessons'][0]['exercise'] + s),
+                  'summary': lambda d, s: d['summary'].__setitem__(0, d['summary'][0] + s)}
+
+        def mark_every_place(d):
+            for place, add in places.items():
+                add(d, ' [{0}](https://example.com/{0}){{lang=tr}}'.format(place))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            site = copy_site(tmp)
+            self.edit(self.PILOT, mark_every_place)(site)
+            result = run_build(site, os.path.join(tmp, 'out'))
+            self.assertEqual(result.returncode, 0, result.stderr)
+            with open(os.path.join(tmp, 'out', self.PILOT, 'index.html'), encoding='utf-8') as f:
+                page = f.read()
+        self.assertEqual(re.findall(r'<a href="https://example\.com/(\w+)" lang="tr">', page), list(places))
+
+    def test_a_slide_of_a_deck_without_a_title_names_its_event_in_the_event_s_language(self):
+        url = 'https://speakerdeck.com/lemiorhan/global-day-of-coderetreat-istanbul-event-2014?slide=3'
+        deck, = [(year, ev) for year, evs in read_json(ROOT, 'content', 'talks.json')['archive']['events'].items()
+                 for ev in evs for t in ev.get('talks', []) if t.get('slides') == url.split('?')[0]]
+        self.assertEqual((deck[0], deck[1]['name'], 'title' in deck[1]['talks'][0], deck[1].get('lang')),
+                         ('2014', 'Global Day of Coderetreat 2014', False, None))
+        with tempfile.TemporaryDirectory() as tmp:
+            site = copy_site(tmp)
+            self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(url=url))(site)
+            result = run_build(site, os.path.join(tmp, 'out'))
+            self.assertEqual(result.returncode, 0, result.stderr)
+            pages = {}
+            for lang in LANGS:
+                with open(os.path.join(tmp, 'out', lang_dir(lang), self.PILOT, 'index.html'), encoding='utf-8') as f:
+                    pages[lang] = f.read()
+        self.assertIn('<a href="{}">Global Day of Coderetreat 2014, 2014, slide 3</a>'.format(url), pages['en'])
+        self.assertIn('<a href="{}"><span lang="en">Global Day of Coderetreat 2014</span>, 2014, slayt 3</a>'.format(url),
+                      pages['tr'])
 
     # Game levels
 
@@ -1618,8 +1941,10 @@ class BuiltSite(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.out = built_site()
-        names = sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'content'))
-                       if f.endswith('.json') and f != 'site.json')
+        content = os.path.join(ROOT, 'content')
+        names = sorted(f[:-5] for f in os.listdir(content) if f.endswith('.json') and f != 'site.json')
+        names += sorted(d + '/' + f[:-5] for d in os.listdir(content) if os.path.isdir(os.path.join(content, d))
+                        for f in os.listdir(os.path.join(content, d)) if f.endswith('.json'))
         cls.html, cls.trees = {}, {}
         for name in names:
             with open(os.path.join(cls.out, page_file(name, cls.lang)), encoding='utf-8') as f:
@@ -1652,8 +1977,10 @@ class BuiltSite(unittest.TestCase):
         return [posixpath.normpath(posixpath.join(here, a.attrs['href'])) for a in links]
 
     def test_every_page_lists_every_page_of_the_site_under_ls_a(self):
-        pages = sorted(posixpath.normpath('/' + lang_dir(self.lang) + name) for name in self.trees if name not in ('home', '404'))
-        self.assertTrue({'personal-zen', 'root-bug', 'sumo'} <= {posixpath.basename(p) for p in pages})
+        pages = sorted(posixpath.normpath('/' + lang_dir(self.lang) + name) for name in self.trees
+                       if name not in ('home', '404') and '/' not in name)
+        self.assertTrue({'personal-zen', 'root-bug', 'sumo', 'presentation-technique'} <= {posixpath.basename(p) for p in pages})
+        self.assertTrue(any('/' in name for name in self.trees))
         for name in self.trees:
             self.assertEqual(sorted(self.resolved(name, self.ls_a(name).find(lambda n: n.tag == 'a'))), pages, name)
 
@@ -1708,7 +2035,7 @@ class BuiltSite(unittest.TestCase):
     def test_the_ls_a_list_marks_the_page_it_is_on(self):
         for name in self.trees:
             current = self.ls_a(name).find(lambda n: n.tag == 'a' and n.attrs.get('aria-current') == 'page')
-            want = [] if name in ('home', '404') else [posixpath.normpath('/' + lang_dir(self.lang) + name)]
+            want = [] if name in ('home', '404') or '/' in name else [posixpath.normpath('/' + lang_dir(self.lang) + name)]
             self.assertEqual(self.resolved(name, current), want, name)
 
     def local(self, name):
@@ -1807,7 +2134,8 @@ class BuiltSite(unittest.TestCase):
         with_original = 0
         for name, tree in self.trees.items():
             blocks = quotes(self.content(name).get('sections', []))
-            captions = [c for f in tree.find(has_class('pull')) for c in f.find(lambda n: n.tag == 'figcaption')]
+            captions = [c for f in tree.find(has_class('pull')) if 'lesson-quote' not in f.attrs['class'].split()
+                        for c in f.find(lambda n: n.tag == 'figcaption')]
             self.assertEqual(len(captions), len(blocks), name)
             for caption, b in zip(captions, blocks):
                 spans = [(n.attrs['lang'], n.all_text()) for n in caption.find(lambda n: n.tag == 'span' and 'lang' in n.attrs)]
@@ -1907,7 +2235,7 @@ class BuiltSite(unittest.TestCase):
             if node.attrs.get('lang', self.lang) != self.lang or node.tag in ('script', 'style', 'code', 'pre', 'svg'):
                 return
             for k in ('alt', 'aria-label', 'title', 'content', 'data-label'):
-                if node.attrs.get(k):
+                if node.attrs.get(k) and not node.attrs[k].startswith('https://'):
                     check(node.attrs[k])
             for child in node.children:
                 if isinstance(child, str):
@@ -3358,6 +3686,228 @@ class BuiltSite(unittest.TestCase):
         chosen = re.sub(prefers_dark, '', css, flags=re.S)
         self.assertEqual(css_values(chosen, ':root[data-theme="dark"] .zen-art img', 'filter'), ['brightness(0.9)'],
                          'a reader who picked dark on a light system matches no prefers-color-scheme block')
+
+    # Course
+
+    COURSE = 'presentation-technique'
+
+    def course(self):
+        hub = self.content(self.COURSE)['course']
+        modules = hub['modules']
+        self.assertGreater(len(modules), 2)
+        return modules, hub['text'], {m: self.content(self.COURSE + '/' + m) for m in modules}
+
+    def site_path(self, *parts):
+        return posixpath.normpath('/' + lang_dir(self.lang) + '/'.join(parts))
+
+    def test_the_hub_lists_every_module_in_order_and_each_lesson_link_lands_on_its_lesson(self):
+        modules, words, data = self.course()
+        tree = self.trees[self.COURSE]
+        heads = [h.find(lambda n: n.tag == 'a')[0] for h in tree.find(has_class('curriculum-module'))]
+        self.assertEqual(self.resolved(self.COURSE, heads), [self.site_path(self.COURSE, m) for m in modules])
+        links = [a for ol in tree.find(has_class('curriculum-lessons')) for a in ol.find(lambda n: n.tag == 'a')]
+        want = [(self.site_path(self.COURSE, m), lesson['id'], lesson['title']) for m in modules for lesson in data[m]['lessons']]
+        landed = []
+        for a, path in zip(links, self.resolved(self.COURSE, links)):
+            page, lid = path.split('#')
+            page = page.rstrip('/')
+            module = self.trees[page[len('/' + lang_dir(self.lang)):]]
+            target, = [n for n in module.walk() if n.attrs.get('id') == lid]
+            landed.append((page, lid, target.find(lambda n: n.tag == 'h2')[0].all_text()))
+        self.assertEqual(landed, want)
+        self.assertEqual([a.all_text() for a in links], [title for _, _, title in want])
+
+    def test_a_planned_lesson_says_it_is_being_written_and_a_written_one_does_not(self):
+        modules, words, data = self.course()
+        lessons = [lesson for m in modules for lesson in data[m]['lessons']]
+        metas = [li.find(has_class('meta'))[0] for li in self.trees[self.COURSE].find(lambda n: n.tag == 'li' and n.parent
+                                                                                       and 'curriculum-lessons' in n.parent.classes())]
+        self.assertEqual([[p.all_text() for p in m.find(has_class('planned'))] for m in metas],
+                         [[] if 'practice' in lesson else [words['planned']] for lesson in lessons])
+        self.assertEqual({'practice' in lesson for lesson in lessons}, {True, False})
+        self.assertEqual([m.all_text().split(' · ')[0] for m in metas], [words[lesson['level']] for lesson in lessons])
+
+    def test_each_module_links_back_to_the_hub_and_to_the_modules_before_and_after_it(self):
+        modules, words, data = self.course()
+        for i, m in enumerate(modules):
+            name = self.COURSE + '/' + m
+            trail, = self.trees[name].find(has_class('module-trail'))
+            self.assertEqual(self.resolved(name, trail.find(lambda n: n.tag == 'a')), [self.site_path(self.COURSE)], m)
+            pager, = self.trees[name].find(has_class('module-pager'))
+            near = [modules[j] for j in (i - 1, i + 1) if 0 <= j < len(modules)]
+            self.assertEqual(self.resolved(name, pager.find(lambda n: n.tag == 'a')), [self.site_path(self.COURSE, n) for n in near], m)
+            self.assertEqual([t.all_text() for t in pager.find(has_class('pager-title'))],
+                             ['{}: {}'.format(words['module'].replace('{n}', str(modules.index(n) + 1)), data[n]['head']['heading'])
+                              for n in near], m)
+
+    def test_only_a_written_lesson_has_a_done_button_it_starts_hidden_and_the_hub_marks_the_same_lessons(self):
+        modules, words, data = self.course()
+        marks = []
+        for m in modules:
+            buttons = self.trees[self.COURSE + '/' + m].find(has_class('lesson-done'))
+            want = [m + '/' + lesson['id'] for lesson in data[m]['lessons'] if 'practice' in lesson]
+            self.assertEqual([(b.tag, b.attrs.get('data-done'), b.attrs.get('aria-pressed'), 'hidden' in b.attrs, b.all_text())
+                              for b in buttons], [('button', w, 'false', True, words['done']) for w in want], m)
+            marks += want
+        self.assertGreater(len(marks), 0)
+        hub = [n.attrs['data-done'] for n in self.trees[self.COURSE].walk() if 'data-done' in n.attrs]
+        self.assertEqual(hub, marks)
+
+    def test_a_source_names_the_recording_or_the_slide_and_marks_a_recording_in_another_language(self):
+        sources = {p.find(lambda n: n.tag == 'a')[0].attrs['href'] if p.find(lambda n: n.tag == 'a') else None: p
+                   for p in self.trees[self.COURSE + '/shaping-the-talk'].find(has_class('lesson-sources'))}
+        said, told = {'en': ('Said or written by me', 'Told in the interview, Nov 2026'),
+                      'tr': ('Söyledim ya da yazdım', 'Görüşmede anlattım, Kas 2026')}[self.lang]
+        turkish = {'en': ' (Turkish)', 'tr': ''}[self.lang]
+        slide = {'en': 'slide 12', 'tr': 'slayt 12'}[self.lang]
+        recording = sources['https://www.youtube.com/watch?v=0c3WJuUIypo&t=4302s']
+        self.assertEqual(recording.all_text(), '{}: Tütsü Sektör, 2024, 1:11:42{}'.format(said, turkish))
+        self.assertEqual(recording.find(lambda n: n.tag == 'a')[0].attrs.get('hreflang'), 'tr')
+        self.assertEqual(sources['https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2430s'].all_text(),
+                         '{}: Junior Bile Değil #7, 2021, 40:30{}'.format(said, turkish))
+        self.assertEqual(sources['https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12'].all_text(),
+                         "{}: Lemi's Way About Preparing and Presenting Talks, 2017, {}".format(said, slide))
+        self.assertEqual(sources[None].all_text(), told)
+        self.assertEqual([t.attrs.get('datetime') for t in sources[None].find(lambda n: n.tag == 'time')], ['2026-11-29'])
+
+    def test_a_lesson_quote_is_marked_as_a_translation_only_on_a_page_in_another_language(self):
+        modules, words, data = self.course()
+        langs = set()
+        for m in modules:
+            quotes = [lesson['quote'] for lesson in data[m]['lessons'] if 'quote' in lesson]
+            figures = self.trees[self.COURSE + '/' + m].find(has_class('lesson-quote'))
+            self.assertEqual(len(figures), len(quotes), m)
+            for figure, q in zip(figures, quotes):
+                mark = ' ({})'.format(words['translated_' + q['lang']]) if q['lang'] != self.lang else ''
+                self.assertEqual((figure.find(lambda n: n.tag == 'blockquote')[0].all_text().strip(),
+                                  figure.find(lambda n: n.tag == 'figcaption')[0].all_text()),
+                                 (q['text'], '{}, {}{}'.format(q['by'], plain(q['cite']), mark)), m)
+                langs.add(q['lang'] == self.lang)
+        self.assertEqual(langs, {True, False})
+
+    def test_a_source_marks_the_language_of_the_event_or_talk_it_names(self):
+        modules, words, data = self.course()
+        langs = self.talk_marks()
+        names = sorted(langs, key=len, reverse=True)
+        links = [a for m in modules for p in self.trees[self.COURSE + '/' + m].find(has_class('lesson-sources'))
+                 for a in p.find(lambda n: n.tag == 'a')]
+        self.assertGreater(len(links), 0)
+        for a in links:
+            name = next(k for k in names if a.all_text().startswith(k + ', '))
+            marked = [c.attrs.get('lang') for c in a.children if isinstance(c, Node)]
+            self.assertEqual({marked[0] if marked else None}, langs[name], a.all_text())
+
+    def test_every_link_in_the_text_of_a_module_marks_the_language_its_content_gives_it(self):
+        modules, words, data = self.course()
+
+        def texts(value, key=None):
+            if key in ('id', 'level', 'title', 'by', 'lang', 'sources'):
+                return []
+            if isinstance(value, str):
+                return [value]
+            items = value.items() if isinstance(value, dict) else ((None, v) for v in value)
+            return [s for k, v in items for s in texts(v, k)]
+
+        def in_sources(n):
+            while n is not None:
+                if 'lesson-sources' in n.classes():
+                    return True
+                n = n.parent
+            return False
+
+        marked = 0
+        for m in modules:
+            written = texts(data[m]['lessons']) + data[m].get('summary', [])
+            want = sorted((url, self.mark(lang) if lang else None)
+                          for s in written for url, lang in re.findall(r'\]\(([^)\s]+)\)(?:\{lang=([a-z]{2})\})?', s))
+            tree = self.trees[self.COURSE + '/' + m]
+            bodies = [b for s in tree.find(lambda n: 'lesson' in n.classes() or 'module-summary' in n.classes())
+                      for b in s.find(has_class('section-body'))]
+            got = sorted((a.attrs['href'], a.attrs.get('lang')) for b in bodies for a in b.find(lambda n: n.tag == 'a')
+                         if not in_sources(a))
+            self.assertEqual(got, want, m)
+            marked += sum('{lang=' in s for s in written)
+        self.assertGreater(marked, 1)
+
+    def test_a_written_lesson_shows_its_number_principle_practice_and_notes_in_order(self):
+        modules, words, data = self.course()
+        kinds = set()
+        for n, m in enumerate(modules, 1):
+            tree = self.trees[self.COURSE + '/' + m]
+            for i, lesson in enumerate(data[m]['lessons'], 1):
+                section, = [s for s in tree.find(has_class('lesson')) if s.attrs.get('id') == lesson['id']]
+                self.assertEqual(section.find(has_class('lesson-n'))[0].all_text(), words['lesson'].replace('{n}', '{}.{}'.format(n, i)))
+                body, = section.find(has_class('section-body'))
+                parts = [c for c in body.children if isinstance(c, Node)]
+                if 'practice' not in lesson:
+                    self.assertEqual(parts, [], lesson['id'])
+                    continue
+                paragraphs = [(p.attrs.get('class'), None if p.attrs.get('class') == 'lesson-sources' else p.all_text())
+                              for p in parts if p.tag == 'p']
+                want = [('lesson-principle', plain(lesson['principle']))]
+                for item in lesson['practice']:
+                    want += [(None, plain(item['text'])), ('lesson-sources', None)]
+                self.assertEqual(paragraphs, want, lesson['id'])
+                notes = [(c.tag, c.classes(), c.find(lambda x: x.tag == 'h3')[0].all_text(), c.find(lambda x: x.tag == 'p')[0].all_text())
+                         for c in parts if 'lesson-note' in c.classes()]
+                self.assertEqual(notes, [('div' if k == 'exercise' else 'aside', ['lesson-note', 'lesson-' + k], words[k], plain(lesson[k]))
+                                         for k in ('book', 'changed', 'gap', 'exercise') if k in lesson], lesson['id'])
+                kinds |= {k for k in ('book', 'changed', 'gap', 'exercise') if k in lesson}
+        self.assertLessEqual({'book', 'gap', 'exercise'}, kinds)
+
+    def test_a_lesson_shows_the_same_level_and_reading_time_in_its_head_the_module_list_and_the_hub(self):
+        modules, words, data = self.course()
+        hub = [li.find(has_class('meta'))[0].all_text() for li in self.trees[self.COURSE].find(
+            lambda n: n.tag == 'li' and n.parent and 'curriculum-lessons' in n.parent.classes())]
+        heads = []
+        for m in modules:
+            tree = self.trees[self.COURSE + '/' + m]
+            nav, = tree.find(has_class('lesson-list'))
+            items = nav.find(lambda n: n.tag == 'li')
+            self.assertEqual([(li.find(lambda n: n.tag == 'a')[0].attrs['href'], li.find(lambda n: n.tag == 'a')[0].all_text())
+                              for li in items], [('#' + lesson['id'], lesson['title']) for lesson in data[m]['lessons']], m)
+            metas = [s.find(has_class('lesson-meta'))[0].all_text() for s in tree.find(has_class('lesson'))]
+            self.assertEqual([li.find(has_class('meta'))[0].all_text() for li in items], metas, m)
+            heads += metas
+        self.assertEqual(hub, heads)
+        one_message = {'en': 'Beginner · 2 min read', 'tr': 'Başlangıç · 1 dk okuma'}[self.lang]
+        section, = [s for s in self.trees[self.COURSE + '/shaping-the-talk'].find(has_class('lesson')) if s.attrs['id'] == 'one-message']
+        self.assertEqual(section.find(has_class('lesson-meta'))[0].all_text(), one_message)
+
+    def test_the_hub_names_each_module_with_its_number_heading_and_description(self):
+        modules, words, data = self.course()
+        tree = self.trees[self.COURSE]
+        labels = [words['module'].replace('{n}', str(n)) for n in range(1, len(modules) + 1)]
+        self.assertEqual([s.all_text() for s in tree.find(has_class('curriculum-n'))], labels)
+        self.assertEqual([h.all_text() for h in tree.find(has_class('curriculum-module'))],
+                         ['{} {}'.format(label, data[m]['head']['heading']) for label, m in zip(labels, modules)])
+        self.assertEqual([p.all_text() for p in tree.find(has_class('curriculum-desc'))], [data[m]['description'] for m in modules])
+
+    def test_a_written_module_ends_with_its_summary_and_a_planned_one_has_none(self):
+        modules, words, data = self.course()
+        written = 0
+        for m in modules:
+            sections = self.trees[self.COURSE + '/' + m].find(has_class('module-summary'))
+            if 'summary' not in data[m]:
+                self.assertEqual(sections, [], m)
+                continue
+            section, = sections
+            self.assertEqual(section.find(lambda n: n.tag == 'h2')[0].all_text(), words['summary'])
+            self.assertEqual([li.all_text() for li in section.find(lambda n: n.tag == 'li')], [plain(s) for s in data[m]['summary']])
+            written += 1
+        self.assertGreater(written, 0)
+
+    def test_a_pressed_done_button_and_a_done_lesson_on_the_hub_look_different_from_the_rest(self):
+        with open(os.path.join(ROOT, 'assets', 'site.css'), encoding='utf-8') as f:
+            css = f.read()
+        self.assertEqual(css_values(css, '.lesson-done', 'background'), ['transparent'])
+        self.assertEqual(css_values(css, '.lesson-done[aria-pressed="true"]', 'background'), ['var(--ink)'])
+        self.assertEqual(css_values(css, '.lesson-done[hidden]', 'display'), ['none'])
+        self.assertEqual(css_values(css, '.curriculum-lessons li.is-done > a::before', 'content'), ['"✓\\00a0"'])
+
+    def test_the_talks_page_links_to_the_course_from_its_own_text_not_only_from_the_ls_a_footer(self):
+        main, = self.trees['talks'].find(lambda n: n.tag == 'main')
+        self.assertIn(self.site_path(self.COURSE), self.resolved('talks', main.find(lambda n: n.tag == 'a')))
 
 
 class BuiltSiteInTurkish(BuiltSite):

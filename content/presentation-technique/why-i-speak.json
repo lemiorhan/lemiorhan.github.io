@@ -1,0 +1,26 @@
+{
+  "title": {
+    "@en": "Why I speak, and living with fear, Lemi's Presentation Technique",
+    "@tr": "Neden konuşuyorum, korkuyla nasıl yaşıyorum, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Why I go on stage, how I deal with stage fright, and what a speaker is not there to prove.",
+    "@tr": "Neden sahneye çıkıyorum, sahne korkusuyla nasıl başa çıkıyorum ve bir konuşmacı orada neyi kanıtlamak için bulunmuyor."
+  },
+  "head": {
+    "heading": {
+      "@en": "Why I speak, and living with fear",
+      "@tr": "Neden konuşuyorum, korkuyla nasıl yaşıyorum"
+    },
+    "cmd": "git init"
+  },
+  "lessons": [
+    { "id": "leave-a-mark", "level": "beginner", "title": { "@en": "Leave a mark", "@tr": "İz bırakmak" } },
+    { "id": "go-at-the-fear", "level": "beginner", "title": { "@en": "Stage fright breaks when you go at it", "@tr": "Sahne korkusu üstüne gidince kırılır" } },
+    { "id": "my-method-not-the-rule", "level": "beginner", "title": { "@en": "My method, not the rule", "@tr": "Benim yöntemim, kural değil" } },
+    { "id": "not-there-to-prove", "level": "beginner", "title": { "@en": "You are not there to prove what you know", "@tr": "Bildiğini kanıtlamak için orada değilsin" } },
+    { "id": "a-new-challenge", "level": "experienced", "title": { "@en": "Every conference is a new challenge", "@tr": "Her konferans yeni bir meydan okuma" } },
+    { "id": "admit-your-nerves", "level": "beginner", "title": { "@en": "Admit your nerves", "@tr": "Heyecanını söyle" } },
+    { "id": "stage-fright-stories", "level": "beginner", "title": { "@en": "My stage-fright stories", "@tr": "Sahne korkusu hikâyelerim" } }
+  ]
+}

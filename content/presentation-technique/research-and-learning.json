@@ -1,0 +1,28 @@
+{
+  "title": {
+    "@en": "Researching and learning, Lemi's Presentation Technique",
+    "@tr": "Araştırmak ve öğrenmek, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "How I research a topic and how I learn: learning by explaining, reading the other side, going back to the sources, notes and mind maps.",
+    "@tr": "Bir konuyu nasıl araştırdığım ve nasıl öğrendiğim: anlatarak öğrenmek, karşı tarafı okumak, asıl kaynaklara dönmek, notlar ve zihin haritaları."
+  },
+  "head": {
+    "heading": {
+      "@en": "Researching and learning",
+      "@tr": "Araştırmak ve öğrenmek"
+    },
+    "cmd": "git fetch --all"
+  },
+  "lessons": [
+    { "id": "teach-to-learn", "level": "beginner", "title": { "@en": "Explain it to others to learn it", "@tr": "Öğrenmek için başkasına anlat" } },
+    { "id": "read-the-other-side", "level": "experienced", "title": { "@en": "Read the side that says you are wrong", "@tr": "Yanıldığını söyleyen tarafı oku" } },
+    { "id": "go-to-the-source", "level": "experienced", "title": { "@en": "Go back to the original authors", "@tr": "Asıl yazarlara dön" } },
+    { "id": "notes-then-a-mind-map", "level": "beginner", "title": { "@en": "Notes for months, then a mind map", "@tr": "Aylarca not, sonra zihin haritası" } },
+    { "id": "cut-hard", "level": "experienced", "title": { "@en": "Cut hard", "@tr": "Acımadan kes" } },
+    { "id": "ai-organises-you-check", "level": "experienced", "title": { "@en": "Let AI organise the notes, then check", "@tr": "Notları yapay zekâ düzenlesin, sen kontrol et" } },
+    { "id": "nights-and-hours", "level": "beginner", "title": { "@en": "Nights, and the hours a talk takes", "@tr": "Geceler ve bir konuşmanın aldığı saatler" } },
+    { "id": "literature-then-fundamentals", "level": "experienced", "title": { "@en": "The literature first, then the fundamentals", "@tr": "Önce literatür, sonra temeller" } },
+    { "id": "collect-stories", "level": "beginner", "title": { "@en": "Collect stories, read a lot", "@tr": "Hikâye biriktir, çok oku" } }
+  ]
+}

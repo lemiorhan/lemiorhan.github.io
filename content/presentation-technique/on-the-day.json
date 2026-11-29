@@ -1,0 +1,23 @@
+{
+  "title": {
+    "@en": "The day and the stage, Lemi's Presentation Technique",
+    "@tr": "Konuşma günü ve sahne, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "What I do before a talk, talking to the room as if to close friends, the watch, and finishing on time.",
+    "@tr": "Konuşmadan önce yaptıklarım, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat ve zamanında bitirmek."
+  },
+  "head": {
+    "heading": {
+      "@en": "The day and the stage",
+      "@tr": "Konuşma günü ve sahne"
+    },
+    "cmd": "git push"
+  },
+  "lessons": [
+    { "id": "before-the-talk", "level": "beginner", "title": { "@en": "Before the talk", "@tr": "Konuşmadan önce" } },
+    { "id": "talk-to-close-friends", "level": "beginner", "title": { "@en": "As if to close friends", "@tr": "Yakın arkadaşlarınla konuşur gibi" } },
+    { "id": "the-watch-and-time", "level": "beginner", "title": { "@en": "The watch, and finishing on time", "@tr": "Saat ve zamanında bitirmek" } },
+    { "id": "eye-contact", "level": "beginner", "title": { "@en": "Eye contact", "@tr": "Göz teması" } }
+  ]
+}

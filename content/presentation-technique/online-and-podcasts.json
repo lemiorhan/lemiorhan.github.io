@@ -1,0 +1,20 @@
+{
+  "title": {
+    "@en": "Online talks, podcasts and interviews, Lemi's Presentation Technique",
+    "@tr": "Online konuşmalar, podcast'ler ve röportajlar, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Speaking when what faces you is an empty screen, not a room.",
+    "@tr": "Karşında salon değil boş bir ekran olduğunda konuşmak."
+  },
+  "head": {
+    "heading": {
+      "@en": "Online talks, podcasts and interviews",
+      "@tr": "Online konuşmalar, podcast'ler ve röportajlar"
+    },
+    "cmd": "git remote add"
+  },
+  "lessons": [
+    { "id": "an-empty-screen", "level": "experienced", "title": { "@en": "Talking to an empty screen", "@tr": "Boş bir ekrana konuşmak" } }
+  ]
+}

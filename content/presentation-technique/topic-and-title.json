@@ -1,0 +1,23 @@
+{
+  "title": {
+    "@en": "Topic, title and CFP, Lemi's Presentation Technique",
+    "@tr": "Konu, başlık ve CFP, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Choosing a topic you have lived, setting yourself a real deadline, announcing the talk and writing its title.",
+    "@tr": "Yaşadığın bir konuyu seçmek, kendine gerçek bir tarih koymak, konuşmayı duyurmak ve başlığını yazmak."
+  },
+  "head": {
+    "heading": {
+      "@en": "Topic, title and CFP",
+      "@tr": "Konu, başlık ve CFP"
+    },
+    "cmd": "git switch -c topic"
+  },
+  "lessons": [
+    { "id": "a-topic-you-lived", "level": "beginner", "title": { "@en": "A topic you have lived", "@tr": "Yaşadığın bir konu" } },
+    { "id": "a-real-deadline", "level": "beginner", "title": { "@en": "A real deadline months ahead", "@tr": "Aylar sonrasına gerçek bir tarih" } },
+    { "id": "announce-it-first", "level": "experienced", "title": { "@en": "Announce the talk first", "@tr": "Önce konuşmayı duyur" } },
+    { "id": "title-and-abstract", "level": "beginner", "title": { "@en": "The title and the CFP abstract", "@tr": "Başlık ve CFP özeti" } }
+  ]
+}

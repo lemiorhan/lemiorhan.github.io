@@ -46,7 +46,7 @@ class Outline(HTMLParser):
 def setUpModule():
     global PAGE
     with tempfile.TemporaryDirectory() as tmp:
-        result = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), '--out', tmp],
+        result = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), '--drafts', '--out', tmp],
                                 capture_output=True, text=True)
         if result.returncode:
             raise AssertionError(result.stderr)

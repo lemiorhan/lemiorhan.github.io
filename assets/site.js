@@ -756,6 +756,43 @@
     document.addEventListener('DOMContentLoaded', queue);
   }
 
+  function readDone(stored) {
+    try {
+      var done = JSON.parse(stored || '[]');
+      return Array.isArray(done) ? done : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function setupDone() {
+    var buttons = document.querySelectorAll('button[data-done]');
+    var items = document.querySelectorAll('li[data-done]');
+    if (!buttons.length && !items.length) return;
+    var stored;
+    try {
+      stored = window.localStorage.getItem('course-done');
+    } catch (e) {
+      return;
+    }
+    var done = readDone(stored);
+    items.forEach(function (item) {
+      item.classList.toggle('is-done', done.indexOf(item.dataset.done) >= 0);
+    });
+    buttons.forEach(function (button) {
+      var key = button.dataset.done;
+      button.setAttribute('aria-pressed', String(done.indexOf(key) >= 0));
+      button.addEventListener('click', function () {
+        var at = done.indexOf(key);
+        if (at >= 0) done.splice(at, 1);
+        else done.push(key);
+        button.setAttribute('aria-pressed', String(at < 0));
+        try { window.localStorage.setItem('course-done', JSON.stringify(done)); } catch (e) {}
+      });
+      button.hidden = false;
+    });
+  }
+
   function setupLightbox() {
     var links = Array.prototype.slice.call(document.querySelectorAll('a[data-lightbox]'));
     if (!links.length || typeof HTMLDialogElement !== 'function') return;
@@ -844,5 +881,6 @@
   setupArchive();
   setupSumoLive();
   setupToTop();
+  setupDone();
   setupLightbox();
 })();

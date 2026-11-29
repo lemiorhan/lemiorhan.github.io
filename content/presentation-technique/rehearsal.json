@@ -1,0 +1,22 @@
+{
+  "title": {
+    "@en": "Rehearsal, Lemi's Presentation Technique",
+    "@tr": "Prova, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Rehearsing in front of the slides rather than a mirror, and how rehearsal saves you on stage.",
+    "@tr": "Aynanın değil slaytların karşısında prova ve provanın sahnede seni nasıl kurtardığı."
+  },
+  "head": {
+    "heading": {
+      "@en": "Rehearsal",
+      "@tr": "Prova"
+    },
+    "cmd": "git commit --dry-run"
+  },
+  "lessons": [
+    { "id": "rehearse-at-the-slides", "level": "beginner", "title": { "@en": "Rehearse in front of the slides, not a mirror", "@tr": "Aynanın değil, slaytların karşısında prova" } },
+    { "id": "rehearsal-saves-you", "level": "beginner", "title": { "@en": "Rehearsal saves you", "@tr": "Prova seni kurtarır" } },
+    { "id": "rehearse-in-front-of-people", "level": "beginner", "title": { "@en": "Rehearse in front of people", "@tr": "İnsanların önünde prova" } }
+  ]
+}

@@ -62,7 +62,7 @@ class ArchivePage(HTMLParser):
 
 
 def build_talks(site, out):
-    result = subprocess.run([sys.executable, os.path.join(site, 'build.py'), '--out', out], capture_output=True, text=True)
+    result = subprocess.run([sys.executable, os.path.join(site, 'build.py'), '--drafts', '--out', out], capture_output=True, text=True)
     if result.returncode:
         raise AssertionError(result.stderr)
     page = ArchivePage()

@@ -1,0 +1,102 @@
+{
+  "title": {
+    "@en": "Lemi's Presentation Technique, Lemi Orhan Ergin",
+    "@tr": "Lemi'nin Sunum Tekniği, Lemi Orhan Ergin"
+  },
+  "description": {
+    "@en": "A course by Lemi Orhan Ergin on how he prepares and gives talks: choosing a topic, research, shaping the talk, slides, rehearsal, the stage, questions and what comes after, each practice traced to his own words.",
+    "@tr": "Lemi Orhan Ergin'in konuşmalarını nasıl hazırlayıp yaptığını anlattığı eğitim: konu seçimi, araştırma, konuşmayı kurmak, slaytlar, prova, sahne, sorular ve sonrası. Her pratik onun kendi sözlerine dayanıyor."
+  },
+  "head": {
+    "heading": {
+      "@en": "Lemi's Presentation Technique",
+      "@tr": "Lemi'nin Sunum Tekniği"
+    },
+    "cmd": "git help talk",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "A course on how I prepare and give my talks, step by step: from choosing a topic and researching it to shaping the talk, the slides, rehearsal, the stage, the questions and what comes after.",
+          "@tr": "Konuşmalarımı nasıl hazırladığımı ve nasıl yaptığımı adım adım anlattığım bir eğitim. Konu seçmekten araştırmaya, konuşmayı kurmaktan slaytlara, provadan sahneye, sorulardan konuşma sonrasına kadar."
+        }
+      }
+    ]
+  },
+  "course": {
+    "modules": [
+      "why-i-speak",
+      "topic-and-title",
+      "research-and-learning",
+      "shaping-the-talk",
+      "slides",
+      "rehearsal",
+      "on-the-day",
+      "questions-and-mishaps",
+      "after-the-talk",
+      "growing-as-a-speaker",
+      "online-and-podcasts",
+      "another-language"
+    ],
+    "text": {
+      "beginner": { "@en": "Beginner", "@tr": "Başlangıç" },
+      "experienced": { "@en": "Experienced", "@tr": "Deneyimli" },
+      "said": { "@en": "Said or written by me", "@tr": "Söyledim ya da yazdım" },
+      "seen": { "@en": "Seen in my talks", "@tr": "Konuşmalarımda görülür" },
+      "told": { "@en": "Told in the interview", "@tr": "Görüşmede anlattım" },
+      "book": { "@en": "What others advise, what I do", "@tr": "Başkası ne diyor, ben ne yapıyorum" },
+      "changed": { "@en": "I changed my mind", "@tr": "Fikrimi değiştirdim" },
+      "gap": { "@en": "My talks don't always do this", "@tr": "Konuşmalarım hep böyle değil" },
+      "exercise": { "@en": "Exercise", "@tr": "Alıştırma" },
+      "lesson": { "@en": "Lesson {n}", "@tr": "Ders {n}" },
+      "module": { "@en": "Module {n}", "@tr": "Modül {n}" },
+      "minutes": { "@en": "{n} min read", "@tr": "{n} dk okuma" },
+      "slide": { "@en": "slide {n}", "@tr": "slayt {n}" },
+      "contents": { "@en": "Lessons in this module", "@tr": "Bu modülün dersleri" },
+      "summary": { "@en": "Module summary", "@tr": "Modülün özeti" },
+      "pager": { "@en": "Other modules", "@tr": "Diğer modüller" },
+      "previous": { "@en": "Previous", "@tr": "Önceki" },
+      "next": { "@en": "Next", "@tr": "Sonraki" },
+      "done": { "@en": "Done", "@tr": "Bitirdim" },
+      "planned": { "@en": "Being written", "@tr": "Yazılıyor" },
+      "translated_en": { "@en": "translated from English", "@tr": "İngilizceden çeviri" },
+      "translated_tr": { "@en": "translated from Turkish", "@tr": "Türkçeden çeviri" }
+    }
+  },
+  "sections": [
+    {
+      "id": "how-to-read",
+      "heading": {
+        "@en": "How to read this course",
+        "@tr": "Bu eğitim nasıl okunur"
+      },
+      "cmd": "cat README.md",
+      "blocks": [
+        {
+          "@en": "Each lesson starts with a principle, then tells how I apply it. Each lesson has a level: beginner lessons are for people preparing their first talks, experienced lessons for people who have been on stage a few times.",
+          "@tr": "Her ders bir ilkeyle başlar, sonra o ilkeyi nasıl uyguladığımı anlatır. Her dersin bir seviyesi var. Başlangıç dersleri ilk konuşmalarına hazırlananlar için, deneyimli dersleri sahneye birkaç kez çıkmış olanlar için."
+        },
+        {
+          "@en": "Under every sentence about what I do, you see where it comes from. “Said or written by me” links to the moment in a recording where I say it, or to a slide of my own. “Seen in my talks” is something my recordings show and I have confirmed. “Told in the interview” comes from the interview I gave for this course, which has no link.",
+          "@tr": "Ne yaptığımı anlattığım her cümlenin altında nereden geldiği yazıyor. «Söyledim ya da yazdım», bir kayıtta bunu söylediğim ana ya da kendi slaytıma gider. «Konuşmalarımda görülür», kayıtlarımda görülen ve benim onayladığım bir şeydir. «Görüşmede anlattım», bu eğitim için verdiğim görüşmeden gelir ve linki yoktur."
+        },
+        {
+          "@en": "The lessons quote books and posts on the subject, each line with its book and chapter or its post and date. Where someone else's advice differs from what I do, a box says so.",
+          "@tr": "Derslerde konuyla ilgili kitaplardan ve yazılardan alıntılar var. Her alıntının yanında kitabı ve bölümü ya da yazısı ve tarihi yazıyor. Başkasının önerisi benim yaptığımdan ayrıldığında bunu ayrı bir kutuda yazdım."
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "heading": {
+        "@en": "Modules",
+        "@tr": "Modüller"
+      },
+      "cmd": "ls -R",
+      "blocks": [
+        { "type": "curriculum" }
+      ]
+    }
+  ]
+}

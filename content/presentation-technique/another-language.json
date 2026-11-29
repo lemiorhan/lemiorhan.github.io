@@ -1,0 +1,22 @@
+{
+  "title": {
+    "@en": "Speaking in another language and culture, Lemi's Presentation Technique",
+    "@tr": "Başka bir dilde ve kültürde konuşmak, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "English slides with a Turkish talk, preparing for a talk in English, and advice for foreign speakers on a Turkish stage.",
+    "@tr": "İngilizce slaytlarla Türkçe konuşmak, İngilizce bir konuşmaya hazırlanmak ve Türkiye'de konuşacak yabancı konuşmacılara öneriler."
+  },
+  "head": {
+    "heading": {
+      "@en": "Speaking in another language and culture",
+      "@tr": "Başka bir dilde ve kültürde konuşmak"
+    },
+    "cmd": "LANG=en git status"
+  },
+  "lessons": [
+    { "id": "english-slides-turkish-speech", "level": "experienced", "title": { "@en": "Slides in English, speech in Turkish", "@tr": "Slaytlar İngilizce, konuşma Türkçe" } },
+    { "id": "english-podcasts-first", "level": "experienced", "title": { "@en": "A month of English podcasts before an English talk", "@tr": "İngilizce konuşmadan önce bir ay İngilizce podcast" } },
+    { "id": "foreign-speakers-in-turkey", "level": "experienced", "title": { "@en": "For foreign speakers on a Turkish stage", "@tr": "Türkiye'de konuşacak yabancı konuşmacılara" } }
+  ]
+}

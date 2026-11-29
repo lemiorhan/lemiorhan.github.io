@@ -1,0 +1,27 @@
+{
+  "title": {
+    "@en": "Slides, Lemi's Presentation Technique",
+    "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide and a punchline split over two slides.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia ve iki slayta bölünen bir espri."
+  },
+  "head": {
+    "heading": {
+      "@en": "Slides",
+      "@tr": "Slaytlar"
+    },
+    "cmd": "git add -p"
+  },
+  "lessons": [
+    { "id": "slides-after-the-scenario", "level": "beginner", "title": { "@en": "Slides come after the scenario", "@tr": "Slaytlar senaryodan sonra gelir" } },
+    { "id": "the-slide-supports-you", "level": "beginner", "title": { "@en": "The slide supports your sentence", "@tr": "Slayt senin cümleni destekler" } },
+    { "id": "no-bullet-lists", "level": "beginner", "title": { "@en": "No bullet lists", "@tr": "Madde işareti yok" } },
+    { "id": "one-claim-per-slide", "level": "experienced", "title": { "@en": "One claim per slide", "@tr": "Her slaytta tek bir iddia" } },
+    { "id": "two-slide-punchline", "level": "experienced", "title": { "@en": "A punchline in two slides", "@tr": "İki slaytlık espri" } },
+    { "id": "slides-per-minute", "level": "experienced", "title": { "@en": "Slides per minute", "@tr": "Dakikada kaç slayt" } },
+    { "id": "fonts-and-pixels", "level": "experienced", "title": { "@en": "Fonts and pixels", "@tr": "Fontlar ve pikseller" } },
+    { "id": "great-slides-by-others", "level": "beginner", "title": { "@en": "Great slides by others", "@tr": "Başkalarının iyi slaytları" } }
+  ]
+}

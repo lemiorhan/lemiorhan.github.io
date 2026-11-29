@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Builds the site's HTML pages from the JSON files in content/ and data/.
 
-    python3 build.py              writes every page in place, next to this file
-    python3 build.py --out _site  writes a deployable copy of the site into _site/
+    python3 build.py                     writes every page in place, next to this file
+    python3 build.py --out _site         writes a deployable copy of the site into _site/
+    python3 build.py --drafts --out DIR  also renders a course's planned lessons, which any other build
+                                         refuses, into a DIR outside the site, so no draft reaches the committed pages
 
 Every content/<name>.json is one page: home.json is the home page, 404.json the
 not-found page, and any other file is served at /<name>/. site.json holds what
-every page shares and is not a page itself.
+every page shares and is not a page itself. A folder content/<name>/ holds the
+modules of the course whose hub is content/<name>.json: each <module>.json in it
+is served at /<name>/<module>/.
 
 Every page is built in each language site.json lists: the first at the site
 root, every other under /<code>/. A string that differs between languages is
@@ -41,7 +45,7 @@ SUMO_TEXT = ('noscript', 'loading', 'failed', 'last', 'champion', 'prizes', 'run
              'banzuke_day', 'banzuke', 'leaders', 'score', 'wrestlers', 'east', 'rank', 'west', 'record', 'record_live',
              'absences')
 SUMO_TEMPLATES = {'day_of': ('day', 'days'), 'banzuke': ('basho',), 'leaders': ('day',)}
-SUMO_DAY = re.compile(r'\d{4}-\d{2}-\d{2}')
+DAY = re.compile(r'\d{4}-\d{2}-\d{2}')
 
 MAP_WIDTH = 1000
 MAP_NORTH, MAP_SOUTH = 84, -57
@@ -131,7 +135,8 @@ def inline(s, page=None):
     if page:
         s = LINK_LANG.sub(lambda m: '<a href="{}"{}>{}</a>'.format(m.group(2), page.lang_attr(m.group(3)), m.group(1)), text(s))
     elif LINK_LANG.search(s):
-        raise BuildError('a link names its language with {{lang=…}} only inside a zen block; this text has one: {!r}'.format(s))
+        raise BuildError('a link names its language with {{lang=…}} only inside a zen block, or in a lesson or the '
+                         'summary of a course module; this text has one: {!r}'.format(s))
     else:
         s = text(s)
     s = LINK.sub(r'<a href="\2">\1</a>', s)
@@ -168,11 +173,12 @@ def lang_root(site, lang):
 
 
 class Page:
-    def __init__(self, name, data, site, lang):
+    def __init__(self, name, data, site, lang, drafts=False):
         self.name = name
         self.data = data
         self.site = site
         self.lang = lang
+        self.drafts = drafts
         self.local = '' if name == 'home' else name + '/'
         self.path = lang_root(site, lang) + self.local
         self.prefix = '../' * self.path.count('/')
@@ -318,14 +324,21 @@ def block_infobox(b, page):
             + ['</dl>'])
 
 
-def sumo_date(value, field, page):
-    # site.js reads these dates by character position, so only the dashed form will do.
-    if isinstance(value, str) and SUMO_DAY.fullmatch(value):
+def iso_day(value):
+    if isinstance(value, str) and DAY.fullmatch(value):
         try:
             return datetime.date.fromisoformat(value)
         except ValueError:
             pass
-    page.fail('the sumo-live schedule gives {} {!r}, which is not a YYYY-MM-DD date'.format(field, value))
+    return None
+
+
+def sumo_date(value, field, page):
+    # site.js reads these dates by character position, so only the dashed form will do.
+    day = iso_day(value)
+    if not day:
+        page.fail('the sumo-live schedule gives {} {!r}, which is not a YYYY-MM-DD date'.format(field, value))
+    return day
 
 
 def block_sumo_live(b, page):
@@ -458,7 +471,7 @@ def block_photo(b, page):
             '</figure>']
 
 
-ZEN_ID = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
+SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 ZEN_STORY_WORDS = {'en': (90, 170)}
 VIEWBOX = re.compile(r'<svg\b[^>]*\bviewBox="0 0 (\d+) (\d+)"')
 
@@ -481,7 +494,7 @@ def zen_items(b, page):
     seen = set()
     for n, item in enumerate(items, 1):
         zid = item.get('id') if isinstance(item, dict) else None
-        if not isinstance(zid, str) or not ZEN_ID.fullmatch(zid):
+        if not isinstance(zid, str) or not SLUG.fullmatch(zid):
             page.fail('zen item {} needs an "id" of lowercase words joined by hyphens; it has {!r}'.format(n, zid))
         if zid in seen:
             page.fail('zen id {!r} is used twice'.format(zid))
@@ -682,6 +695,277 @@ def block_recordings(b, page):
     return block_media('recordings', b, page)
 
 
+# Course: a hub page names its modules, in order, in "course.modules"; each module is a page of
+# its own, content/<hub>/<module>.json, served at /<hub>/<module>/.
+
+COURSE_LEVELS = ('beginner', 'experienced')
+SOURCE_LABELS = ('said', 'seen', 'told')
+LESSON_KEYS = ('id', 'title', 'level', 'principle', 'practice', 'quote', 'book', 'changed', 'gap', 'exercise')
+LESSON_NOTES = ('book', 'changed', 'gap', 'exercise')
+PLANNED = ('id', 'level', 'title')
+COURSE_TEMPLATES = ('lesson', 'module', 'minutes', 'slide')
+COURSE_WORDS = COURSE_LEVELS + SOURCE_LABELS + LESSON_NOTES + COURSE_TEMPLATES + (
+    'contents', 'summary', 'pager', 'previous', 'next', 'done', 'planned')
+READING_WORDS_PER_MINUTE = 200
+RECORDING_AT = re.compile(r'https://www\.youtube\.com/watch\?v=([\w-]{11})&t=(\d+)s')
+DECK_SLIDE = re.compile(r'(https://speakerdeck\.com/[\w/-]+)\?slide=([1-9]\d*)')
+
+_course_links = {}
+
+
+def has_text(data, *keys):
+    for key in keys:
+        data = data.get(key) if isinstance(data, dict) else None
+    return isinstance(data, str) and bool(data)
+
+
+def course_of(hub):
+    if not has_text(hub.data, 'head', 'heading'):
+        hub.fail('every module page links back to the hub by its "head.heading", so it must be non-empty text')
+    course = hub.data.get('course')
+    modules = course.get('modules') if isinstance(course, dict) else None
+    if not isinstance(modules, list) or not modules or not all(isinstance(m, str) and SLUG.fullmatch(m) for m in modules):
+        hub.fail('"course.modules" must list the paths of the modules in order, each lowercase words joined by hyphens')
+    if len(set(modules)) != len(modules):
+        hub.fail('"course.modules" lists a module twice')
+    words = course.get('text')
+    check_strings(hub.fail, 'course.text', words)
+    missing = [k for k in COURSE_WORDS if k not in words]
+    if missing:
+        hub.fail('"course.text" needs {}'.format(', '.join('"{}"'.format(k) for k in missing)))
+    for key in COURSE_TEMPLATES:
+        if '{n}' not in words[key]:
+            hub.fail('"course.text.{}" must carry {{n}}'.format(key))
+    return modules, words
+
+
+def course_page(page):
+    """The hub of the course a page belongs to, the paths of its modules in order and the course's own words."""
+    name = page.name.split('/')[0]
+    hub = page if name == page.name else Page(name, page.load(name), page.site, page.lang, page.drafts)
+    return (hub,) + course_of(hub)
+
+
+def checked_module(module):
+    if not has_text(module.data, 'description') or not has_text(module.data, 'head', 'heading'):
+        module.fail('the module page, the hub and the modules around it show the module\'s "description" and '
+                    '"head.heading", so both must be non-empty text')
+    return module
+
+
+def course_module(hub, path):
+    name = hub.name + '/' + path
+    return checked_module(Page(name, hub.load(name), hub.site, hub.lang, hub.drafts))
+
+
+def course_links(page):
+    if page.lang not in _course_links:
+        talks = Page('talks', page.load('talks'), page.site, page.lang)
+        _course_links[page.lang] = (talks.data['archive'], talk_links('recordings', talks), talk_links('decks', talks))
+    return _course_links[page.lang]
+
+
+def clock(seconds):
+    hours, rest = divmod(seconds, 3600)
+    return '{}:{:02d}:{:02d}'.format(hours, *divmod(rest, 60)) if hours else '{}:{:02d}'.format(*divmod(rest, 60))
+
+
+def lesson_source(src, where, page, words):
+    label = src.get('label') if isinstance(src, dict) else None
+    if label not in SOURCE_LABELS:
+        page.fail('{}: every source needs a "label", one of {}'.format(where, ', '.join(SOURCE_LABELS)))
+    name = '<span class="source-label">{}</span>'.format(text(words[label]))
+    if label == 'told':
+        if sorted(src) != ['date', 'label'] or not iso_day(src['date']):
+            page.fail('{}: a "told" source gives only "date", the YYYY-MM-DD day of the interview it was told in; '
+                      'the interview has no link'.format(where))
+        return '{}, <time datetime="{}">{}</time>'.format(name, attr(src['date']), text(page.month_year(src['date'])))
+    url = src.get('url')
+    if sorted(src) != ['label', 'url'] or not isinstance(url, str):
+        page.fail('{}: a "{}" source gives only "url"'.format(where, label))
+    archive, recordings, decks = course_links(page)
+    at, slide = RECORDING_AT.fullmatch(url), DECK_SLIDE.fullmatch(url)
+    if at and at.group(1) in recordings:
+        year, ev = recordings[at.group(1)][0][:2]
+        spoken = ev['spoken']
+        mark = ' ({})'.format(text(archive['spoken'][spoken])) if spoken != page.lang else ''
+        return '{}: <a href="{}" hreflang="{}">{}, {}, {}</a>{}'.format(
+            name, attr(url), attr(spoken), page.marked(ev['name'], ev.get('lang')), year, clock(int(at.group(2))), mark)
+    if slide and slide.group(1) in decks:
+        year, ev, talk = decks[slide.group(1)][0][:3]
+        title = page.marked(talk['title'], talk.get('lang')) if talk.get('title') else page.marked(ev['name'], ev.get('lang'))
+        return '{}: <a href="{}">{}, {}, {}</a>'.format(
+            name, attr(url), title, year, text(fill(words['slide'], n=slide.group(2))))
+    page.fail('{}: {} is neither the moment in a recording listed in content/talks.json, written '
+              'https://www.youtube.com/watch?v=<id>&t=<seconds>s, nor a slide of a deck listed there, written '
+              '<deck URL>?slide=<n>'.format(where, url))
+
+
+def lesson_quote(q, where, page, words):
+    if not isinstance(q, dict) or sorted(q) != ['by', 'cite', 'lang', 'text'] or not all(isinstance(v, str) and v for v in q.values()):
+        page.fail('{}: a quote gives "text", "by", "cite", where it was read, such as the book and its chapter or the '
+                  'post and its date, and "lang", the language it was written in'.format(where))
+    caption = '{}, {}'.format(text(q['by']), inline(q['cite'], page))
+    if q['lang'] != page.lang:
+        key = 'translated_' + q['lang']
+        if key not in words:
+            page.fail('{}: the quote was written in {!r}, so "course.text" in the hub needs {!r} to mark its '
+                      'translation on this page'.format(where, q['lang'], key))
+        caption += ' ({})'.format(text(words[key]))
+    return ['<figure class="pull lesson-quote">',
+            '  <blockquote>',
+            '    <p>{}</p>'.format(inline(q['text'], page)),
+            '  </blockquote>',
+            '  <figcaption>{}</figcaption>'.format(caption),
+            '</figure>']
+
+
+def lesson_body(lesson, where, page, words):
+    practice = lesson.get('practice')
+    if 'principle' not in lesson or not isinstance(practice, list) or not practice:
+        page.fail('{}: a written lesson needs "principle", its one line, and "practice", what I do'.format(where))
+    out = ['<p class="lesson-principle">{}</p>'.format(inline(lesson['principle'], page))]
+    for i, item in enumerate(practice, 1):
+        at = '{}, practice {}'.format(where, i)
+        if (not isinstance(item, dict) or sorted(item) != ['sources', 'text'] or not isinstance(item['text'], str)
+                or not item['text'] or not isinstance(item['sources'], list) or not item['sources']):
+            page.fail('{}: says what I do as "text" with its "sources", at least one, so that every claim shows '
+                      'where it comes from'.format(at))
+        out.append('<p>{}</p>'.format(inline(item['text'], page)))
+        out.append('<p class="lesson-sources">{}</p>'.format('; '.join(lesson_source(s, at, page, words) for s in item['sources'])))
+    if 'quote' in lesson:
+        out += lesson_quote(lesson['quote'], where, page, words)
+    for kind in LESSON_NOTES:
+        if kind in lesson:
+            tag = 'div' if kind == 'exercise' else 'aside'
+            out += ['<{} class="lesson-note lesson-{}">'.format(tag, kind),
+                    '  <h3>{}</h3>'.format(text(words[kind])),
+                    '  <p>{}</p>'.format(inline(lesson[kind], page)),
+                    '</{}>'.format(tag)]
+    return out
+
+
+def reading_minutes(lines):
+    return math.ceil(len(re.sub(r'<[^>]+>', ' ', ' '.join(lines)).split()) / READING_WORDS_PER_MINUTE)
+
+
+def module_lessons(module, number, words):
+    lessons = module.data.get('lessons')
+    if not isinstance(lessons, list) or not lessons:
+        module.fail('"lessons" must list the lessons of the module')
+    out = []
+    for i, lesson in enumerate(lessons, 1):
+        if not isinstance(lesson, dict) or not isinstance(lesson.get('id'), str) or not SLUG.fullmatch(lesson['id']) \
+                or lesson['id'] == 'top':
+            module.fail('lesson {} needs an "id" of lowercase words joined by hyphens, other than "top": '
+                        'it is the anchor that links to the lesson'.format(i))
+        where = 'lesson {}'.format(lesson['id'])
+        stray = sorted(k for k in lesson if k not in LESSON_KEYS)
+        if stray:
+            module.fail('{}: a lesson has no {}; it gives {}'.format(where, ', '.join(stray), ', '.join(LESSON_KEYS)))
+        if lesson.get('level') not in COURSE_LEVELS:
+            module.fail('{}: "level" must be one of {}'.format(where, ', '.join(COURSE_LEVELS)))
+        texts = ['title'] + [k for k in ('principle',) + LESSON_NOTES if k in lesson]
+        if not all(isinstance(lesson.get(k), str) and lesson[k] for k in texts):
+            module.fail('{}: {} must be non-empty text'.format(where, ', '.join('"{}"'.format(k) for k in texts)))
+        planned = sorted(lesson) == list(PLANNED)
+        if planned and not module.drafts:
+            module.fail('{}: is planned, with only an id, a title and a level; write it, or preview the course '
+                        'with build.py --drafts --out DIR'.format(where))
+        body = None if planned else lesson_body(lesson, where, module, words)
+        out.append({'id': lesson['id'], 'title': lesson['title'], 'level': lesson['level'],
+                    'n': '{}.{}'.format(number, i), 'body': body, 'minutes': reading_minutes(body) if body else None})
+    return out
+
+
+def lesson_meta(lesson, words):
+    length = (text(fill(words['minutes'], n=str(lesson['minutes']))) if lesson['body']
+              else '<span class="planned">{}</span>'.format(text(words['planned'])))
+    return '{} · {}'.format(text(words[lesson['level']]), length)
+
+
+def lesson_section(lesson, path, words):
+    lid = attr(lesson['id'])
+    head = ['    <div class="section-head">',
+            '      <p class="lesson-n">{}</p>'.format(text(fill(words['lesson'], n=lesson['n']))),
+            '      <h2 id="{}-title">{}</h2>'.format(lid, text(lesson['title'])),
+            '      <p class="lesson-meta">{}</p>'.format(lesson_meta(lesson, words))]
+    if lesson['body']:
+        head.append('      <button class="lesson-done" type="button" data-done="{}/{}" aria-pressed="false" hidden>{}</button>'.format(
+            attr(path), lid, text(words['done'])))
+    head.append('    </div>')
+    return (['<section class="section lesson" id="{0}" aria-labelledby="{0}-title">'.format(lid),
+             '  <div class="wrap section-grid">'] + head
+            + ['    <div class="section-body">'] + indent(lesson['body'] or [], 6) + ['    </div>', '  </div>', '</section>'])
+
+
+def module_summary(summary, words, page):
+    return (['<section class="section module-summary" id="summary" aria-labelledby="summary-title">',
+             '  <div class="wrap section-grid">',
+             '    <div class="section-head">',
+             '      <h2 id="summary-title">{}</h2>'.format(text(words['summary'])),
+             '    </div>',
+             '    <div class="section-body">',
+             '      <ul class="summary-list">']
+            + ['        <li>{}</li>'.format(inline(s, page)) for s in summary]
+            + ['      </ul>', '    </div>', '  </div>', '</section>'])
+
+
+def module_pager(hub, modules, number, words):
+    links = []
+    for rel, n in (('prev', number - 1), ('next', number + 1)):
+        if 1 <= n <= len(modules):
+            other = course_module(hub, modules[n - 1])
+            links.append('  <a class="pager-{0}" href="../{1}/" rel="{0}"><span class="pager-dir">{2}</span> '
+                         '<span class="pager-title">{3}: {4}</span></a>'.format(
+                             rel, attr(modules[n - 1]), text(words['previous' if rel == 'prev' else 'next']),
+                             text(fill(words['module'], n=str(n))), text(other.data['head']['heading'])))
+    return ['<nav class="wrap module-pager" aria-label="{}">'.format(attr(words['pager']))] + links + ['</nav>']
+
+
+def module_parts(page):
+    hub, modules, words = course_page(page)
+    checked_module(page)
+    path = page.name.split('/', 1)[1]
+    number = modules.index(path) + 1
+    lessons = module_lessons(page, number, words)
+    summary = page.data.get('summary')
+    if any(lesson['body'] for lesson in lessons) and (
+            not isinstance(summary, list) or not summary or not all(isinstance(s, str) and s for s in summary)):
+        page.fail('"summary" must list the lines that sum the module up, once any of its lessons is written')
+    trail = ['<p class="module-trail"><a href="../">{}</a> <span aria-hidden="true">/</span> {}</p>'.format(
+        text(hub.data['head']['heading']), text(fill(words['module'], n=str(number))))]
+    contents = (['<nav class="contents lesson-list" aria-label="{}">'.format(attr(words['contents'])), '  <ol>']
+                + ['    <li><a href="#{}">{}</a> <span class="meta">{}</span></li>'.format(
+                       attr(lesson['id']), text(lesson['title']), lesson_meta(lesson, words)) for lesson in lessons]
+                + ['  </ol>', '</nav>'])
+    parts = [page_head(page.data['head'], None, page, above=trail, below=contents)]
+    parts += [lesson_section(lesson, path, words) for lesson in lessons]
+    if summary:
+        parts.append(module_summary(summary, words, page))
+    parts.append(module_pager(hub, modules, number, words))
+    return parts
+
+
+def block_curriculum(b, page):
+    hub, modules, words = course_page(page)
+    out = ['<ol class="curriculum">']
+    for n, path in enumerate(modules, 1):
+        module = course_module(hub, path)
+        out += ['  <li>',
+                '    <h3 class="curriculum-module"><a href="{}/"><span class="curriculum-n">{}</span> {}</a></h3>'.format(
+                    attr(path), text(fill(words['module'], n=str(n))), text(module.data['head']['heading'])),
+                '    <p class="curriculum-desc">{}</p>'.format(text(module.data['description'])),
+                '    <ol class="curriculum-lessons">']
+        for lesson in module_lessons(module, n, words):
+            done = ' data-done="{}/{}"'.format(attr(path), attr(lesson['id'])) if lesson['body'] else ''
+            out.append('      <li{}><a href="{}/#{}">{}</a> <span class="meta">{}</span></li>'.format(
+                done, attr(path), attr(lesson['id']), text(lesson['title']), lesson_meta(lesson, words)))
+        out += ['    </ol>', '  </li>']
+    out.append('</ol>')
+    return out
+
+
 BLOCKS = {
     'p': block_p,
     'h3': block_h3,
@@ -707,6 +991,7 @@ BLOCKS = {
     'sumo-live': block_sumo_live,
     'zen': block_zen,
     'zen-index': block_zen_index,
+    'curriculum': block_curriculum,
 }
 
 
@@ -743,13 +1028,13 @@ def section(sec, page):
             + indent(body, 6) + ['    </div>', '  </div>', '</section>'])
 
 
-def page_head(head, archive, page):
-    out = ['<section class="page-head" aria-labelledby="page-title">',
-           '  <div class="wrap">',
-           '    <h1 id="page-title" class="page-title">{}</h1>'.format(text(head['heading']))]
+def page_head(head, archive, page, above=(), below=()):
+    out = (['<section class="page-head" aria-labelledby="page-title">', '  <div class="wrap">'] + indent(list(above), 4)
+           + ['    <h1 id="page-title" class="page-title">{}</h1>'.format(text(head['heading']))])
     if head.get('cmd'):
         out.append('    <p class="cmd" aria-hidden="true">{}</p>'.format(text(head['cmd'])))
     out += indent(blocks(head.get('blocks', []), page), 4)
+    out += indent(list(below), 4)
     if archive and archive.get('map'):
         out += [''] + indent(talk_map(archive, page), 4)
     if archive and archive.get('themes'):
@@ -1580,7 +1865,9 @@ def render_page(page):
         parts.append(hero(d['hero'], page))
     if d.get('game'):
         parts.append(game(d['game'], page))
-    if d.get('head'):
+    if '/' in page.name:
+        parts += module_parts(page)
+    elif d.get('head'):
         parts.append(page_head(d['head'], d.get('archive'), page))
     if d.get('archive'):
         parts += archive_sections(d['archive'], page)
@@ -1604,11 +1891,19 @@ def check_refs(html_text, page):
         page.fail('sources listed but never cited with [^n]: {}'.format(sorted(listed - cited)))
 
 
+def check_ids(html_text, page):
+    repeated = sorted(k for k, n in Counter(re.findall(r'(?<![\w-])id="([^"]*)"', html_text)).items() if n > 1)
+    if repeated:
+        page.fail('the page carries the id {} more than once; an id names the one element a link to '
+                  '#id lands on'.format(', '.join(repeated)))
+
+
 def check_lang_marks(html_text, page):
     stray = re.search(r'\{lang=[^}<\s]*\}?', html_text)
     if stray:
         page.fail(stray.group() + ' is not rendered as a language mark: write [text](url){lang=xx} '
-                  'with a two-letter lowercase code, right after the link, in a zen story or source')
+                  'with a two-letter lowercase code, right after the link, in a zen story or source, or in a lesson '
+                  'or the summary of a course module')
 
 
 def localize_links(html_text, page):
@@ -1722,7 +2017,7 @@ def check_pages(site_fail, names, langs):
     repeated = sorted(path for path, n in Counter(listed).items() if n > 1)
     if repeated:
         site_fail('"pages" lists {} more than once'.format(', '.join(repeated)))
-    pages = [name + '/' for name in names if name not in ('home', '404')]
+    pages = [name + '/' for name in names if name not in ('home', '404') and '/' not in name]
     missing = [path for path in pages if path not in listed]
     if missing:
         site_fail('"pages" does not list {}: every page needs a name and a line of text there, '
@@ -1732,17 +2027,54 @@ def check_pages(site_fail, names, langs):
         site_fail('"pages" lists {}, which has no content file'.format(', '.join(unknown)))
 
 
-def build(out):
+def page_names():
+    names = []
+    for entry in os.listdir(CONTENT):
+        path = os.path.join(CONTENT, entry)
+        if os.path.isdir(path):
+            if not os.path.isfile(path + '.json'):
+                raise BuildError('content/{0}/ holds pages served under /{0}/, which needs content/{0}.json'.format(entry))
+            names += [entry + '/' + f[:-5] for f in os.listdir(path) if f.endswith('.json')]
+        elif entry.endswith('.json') and entry != 'site.json':
+            names.append(entry[:-5])
+    return sorted(names)
+
+
+def check_modules(names):
+    hubs = {name.split('/')[0] for name in names if '/' in name}
+    hubs |= {name for name in names if '/' not in name and 'course' in read_content(name)}
+    for hub in sorted(hubs):
+        course = read_content(hub).get('course')
+        listed = course.get('modules') if isinstance(course, dict) else None
+        if not isinstance(listed, list) or not all(isinstance(path, str) for path in listed):
+            raise BuildError('content/{0}.json: content/{0}/ holds the modules of a course, so "course.modules" must '
+                             'list their paths in order'.format(hub))
+        files = [name.split('/', 1)[1] for name in names if name.startswith(hub + '/')]
+        unlisted = sorted(set(files) - set(listed))
+        if unlisted:
+            raise BuildError('content/{}.json: "course.modules" does not list {}, which content/{}/ holds'.format(
+                hub, ', '.join(unlisted), hub))
+        missing = [path for path in listed if path not in files]
+        if missing:
+            raise BuildError('content/{}.json: "course.modules" lists {}, which has no file in content/{}/'.format(
+                hub, ', '.join(missing), hub))
+
+
+def build(out, drafts=False):
     def site_fail(message):
         raise BuildError('content/site.json: {}'.format(message))
     langs = languages(site_fail)
-    names = sorted(f[:-5] for f in os.listdir(CONTENT) if f.endswith('.json') and f != 'site.json')
+    names = page_names()
     check_pages(site_fail, names, langs)
+    check_modules(names)
     written, not_found = [], []
 
     def write(target, html_text, page):
         check_refs(html_text, page)
         check_lang_marks(html_text, page)
+        # 404.html holds one copy of the page per language, so its ids repeat by design.
+        if target != '404.html':
+            check_ids(html_text, page)
         dest = os.path.join(out, target)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, 'w', encoding='utf-8') as f:
@@ -1754,7 +2086,7 @@ def build(out):
         check_strings(site_fail, 'ui', site.get('ui'))
         check_image(site_fail, site['image'])
         for name in names:
-            page = Page(name, load(name, langs, lang), site, lang)
+            page = Page(name, load(name, langs, lang), site, lang, drafts)
             stray = sorted(k for k in ('lang', 'ui') if k in page.data)
             if stray:
                 page.fail('{} belongs in site.json: every page is built in each language it lists'.format(
@@ -1773,9 +2105,16 @@ def build(out):
 def main():
     parser = argparse.ArgumentParser(description='Build the site from content/*.json and data/*.json.')
     parser.add_argument('--out', default=ROOT, help='directory to write the site into (default: in place)')
+    parser.add_argument('--drafts', action='store_true',
+                        help='preview a course with its planned lessons, which are only an id, a title and a level; '
+                             'any other build refuses them, and this one needs --out outside the site')
     args = parser.parse_args()
+    site = os.path.realpath(ROOT)
+    if args.drafts and os.path.commonpath([site, os.path.realpath(args.out)]) == site:
+        parser.error('--drafts writes planned lessons, which the committed pages must never carry, '
+                     'so it needs --out with a folder outside the site')
     try:
-        written = build(args.out)
+        written = build(args.out, args.drafts)
     except BuildError as err:
         sys.exit('build failed: {}'.format(err))
     print('built {} pages: {}'.format(len(written), ', '.join(written)))

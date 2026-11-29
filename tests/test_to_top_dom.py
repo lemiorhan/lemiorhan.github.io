@@ -53,7 +53,7 @@ class ToTopPage(HTMLParser):
 def setUpModule():
     tmp = tempfile.TemporaryDirectory()
     BUILT['tmp'] = tmp
-    result = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), '--out', tmp.name],
+    result = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), '--drafts', '--out', tmp.name],
                             capture_output=True, text=True)
     if result.returncode:
         raise AssertionError(result.stderr)
