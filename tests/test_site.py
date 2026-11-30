@@ -979,9 +979,17 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
                 self.assertRejected(self.edit('talks', unstated), 'content/talks.json: event {!r} needs "spoken"'.format(name))
 
     def test_a_lesson_citing_a_recording_of_an_event_that_states_no_spoken_language(self):
-        name = 'Devoxx Belgium 2022'
+        talks = [(ev, t) for _, evs in sorted(read_json(ROOT, 'content', 'talks.json')['archive']['events'].items(), reverse=True)
+                 for ev in evs for t in ev.get('talks', [])]
+        name, video = [(ev['name'], urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)['v'][0]) for ev, t in talks
+                       for url in ([t['video']] if isinstance(t.get('video'), str) else t.get('video', []))
+                       if url.startswith('https://www.youtube.com/watch?v=')][-1]
+        shown = next(b['count'] for s in read_json(ROOT, 'content', 'home.json')['sections']
+                     for b in s['blocks'] if isinstance(b, dict) and b.get('type') == 'latest-talks')
+        self.assertNotIn(name, [ev['name'] for ev, _ in talks[:shown]],
+                         'the home page builds before the course and would stop first on an event its latest talks show')
         cite = self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(
-            label='said', url='https://www.youtube.com/watch?v=6pim0Mbcteg&t=60s'))
+            label='said', url='https://www.youtube.com/watch?v={}&t=60s'.format(video)))
         unstated = self.edit('talks', lambda d: next(ev for ev in self.events(d) if ev['name'] == name).pop('spoken'))
         self.assertRejected(lambda site: (cite(site), unstated(site)), 'content/talks.json: event {!r} needs "spoken"'.format(name))
 
@@ -1231,6 +1239,11 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
                                     'https://www.youtube.com/watch?v=<id>&t=<seconds>s, nor a slide of a deck listed '
                                     'there, written <deck URL>?slide=<n>, nor a post listed in the "writing" section '
                                     'of content/sharing.json')
+
+    def test_a_source_seen_in_my_talks_that_links_a_post(self):
+        url = 'https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298'
+        self.assertRejected(self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(label='seen', url=url)),
+                            'lesson one-message, practice 1: {} is a post; a "seen" source links'.format(url))
 
     def test_a_source_told_in_the_interview_with_a_link(self):
         self.assertRejected(self.lesson(lambda lesson: lesson['practice'][2]['sources'][0].update(url='https://example.com')),
@@ -3885,14 +3898,6 @@ class BuiltSite(unittest.TestCase):
                                  (q['text'], '{}, {}{}'.format(q['by'], plain(q['cite']), mark)), m)
                 langs.add(q['lang'] == self.lang)
         self.assertEqual(langs, {True, False})
-
-    def test_a_source_seen_in_my_talks_links_a_recording_or_a_slide_as_the_hub_says(self):
-        modules, words, data = self.course()
-        seen = [src['url'] for m in modules for lesson in data[m]['lessons'] for item in lesson.get('practice', [])
-                for src in item['sources'] if src['label'] == 'seen']
-        self.assertGreater(len(seen), 0)
-        shape = re.compile(r'https://www\.youtube\.com/watch\?v=[\w-]+&t=\d+s|https://speakerdeck\.com/lemiorhan/[\w-]+\?slide=\d+')
-        self.assertEqual([url for url in seen if not shape.fullmatch(url)], [])
 
     def test_a_source_marks_the_language_of_the_event_or_talk_it_names(self):
         modules, words, data = self.course()

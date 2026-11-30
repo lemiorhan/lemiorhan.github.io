@@ -803,6 +803,8 @@ def lesson_source(src, where, page, words):
         return '{}: <a href="{}">{}, {}, {}</a>'.format(
             name, attr(url), title, year, text(fill(words['slide'], n=slide.group(2))))
     if url in posts:
+        if label == 'seen':
+            page.fail('{}: {} is a post; a "seen" source links what a recording or a slide shows'.format(where, url))
         post = posts[url]
         ran = ('<time datetime="{}">{}</time>'.format(attr(post['date']), page.month_year(post['date'])) if post.get('date')
                else text(post['kind']))
