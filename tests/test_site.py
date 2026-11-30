@@ -984,14 +984,21 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
         name, video = [(ev['name'], urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)['v'][0]) for ev, t in talks
                        for url in ([t['video']] if isinstance(t.get('video'), str) else t.get('video', []))
                        if url.startswith('https://www.youtube.com/watch?v=')][-1]
-        shown = next(b['count'] for s in read_json(ROOT, 'content', 'home.json')['sections']
-                     for b in s['blocks'] if isinstance(b, dict) and b.get('type') == 'latest-talks')
-        self.assertNotIn(name, [ev['name'] for ev, _ in talks[:shown]],
-                         'the home page builds before the course and would stop first on an event its latest talks show')
         cite = self.lesson(lambda lesson: lesson['practice'][0]['sources'][0].update(
             label='said', url='https://www.youtube.com/watch?v={}&t=60s'.format(video)))
         unstated = self.edit('talks', lambda d: next(ev for ev in self.events(d) if ev['name'] == name).pop('spoken'))
-        self.assertRejected(lambda site: (cite(site), unstated(site)), 'content/talks.json: event {!r} needs "spoken"'.format(name))
+        with tempfile.TemporaryDirectory() as tmp:
+            site = copy_site(tmp)
+            cite(site)
+            unstated(site)
+            out = os.path.join(tmp, 'out')
+            result = run_build(site, out)
+            written = sorted(os.path.relpath(os.path.join(folder, f), out) for folder, _, files in os.walk(out) for f in files)
+        self.assertNotEqual(result.returncode, 0, result.stdout)
+        self.assertIn('build failed: content/talks.json: event {!r} needs "spoken"'.format(name), result.stderr)
+        before = [f[:-5] for f in os.listdir(os.path.join(ROOT, 'content')) if f.endswith('.json') and f[:-5] < self.COURSE]
+        self.assertIn('home', before)
+        self.assertEqual(written, sorted(page_file(n) for n in before if n != '404'))
 
     def test_a_spoken_value_that_is_not_a_language_code(self):
         for name in ('IT Serbia Podcast', 'Devoxx Belgium 2022'):
