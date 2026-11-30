@@ -4,8 +4,8 @@
     "@tr": "Sorular, troller ve aksilikler, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "The shape of an answer, dealing with trolls, the things that will go wrong on stage and a plan B for when the slides don't come up.",
-    "@tr": "Bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler ve slaytlar açılmadığında B planı."
+    "@en": "Getting ready for the questions you may be asked, the shape of an answer, dealing with trolls, the things that will go wrong on stage and a plan B for when the slides don't come up.",
+    "@tr": "Sorulabilecek sorulara hazırlanmak, bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler ve slaytlar açılmadığında B planı."
   },
   "head": {
     "heading": {
@@ -18,13 +18,40 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "Not everything on stage goes to plan. Someone asks a question, someone tries to take over the room, the projector turns your slides sideways. This module is about how I answer, and what I do when things go wrong.",
-          "@tr": "Sahnede her şey plana göre gitmez. Biri soru sorar, biri salonu ele geçirmeye çalışır, projektör slaytlarını yan çevirir. Bu modül nasıl cevap verdiğimi ve işler ters gittiğinde ne yaptığımı anlatıyor."
+          "@en": "Not everything on stage goes to plan. Someone asks a question, someone tries to take over the room, the projector turns your slides sideways. This module is about how I get ready for questions and answer them, and what I do when things go wrong.",
+          "@tr": "Sahnede her şey plana göre gitmez. Biri soru sorar, biri salonu ele geçirmeye çalışır, projektör slaytlarını yan çevirir. Bu modül sorulara nasıl hazırlanıp nasıl cevap verdiğimi ve işler ters gittiğinde ne yaptığımı anlatıyor."
         }
       }
     ]
   },
   "lessons": [
+    {
+      "id": "prepare-for-questions",
+      "level": "beginner",
+      "title": {
+        "@en": "Get ready for the questions",
+        "@tr": "Sorulara hazırlan"
+      },
+      "principle": {
+        "@en": "Before the talk, list the questions you may be asked and think each one through.",
+        "@tr": "Konuşmadan önce sana sorulabilecek soruları çıkar ve her birinin üzerine düşün."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I list the questions I may be asked and think them through. Especially now that there is AI, I have it list those questions for me.",
+            "@tr": "Bana sorulabilecek soruları çıkarıp üzerlerine düşünüyorum. Özellikle yapay zekâyla birlikte bu soruları ona çıkartıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-30" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Give AI the outline of your talk and ask what the audience might ask. Pick the questions you would least like to hear, and think through your answer to each.",
+        "@tr": "Konuşmanın akışını yapay zekâya ver ve dinleyicinin neler sorabileceğini sor. Duymayı en az istediğin soruları seç ve her birinin cevabını düşün."
+      }
+    },
     {
       "id": "the-shape-of-an-answer",
       "level": "experienced",
@@ -130,8 +157,8 @@
         },
         {
           "text": {
-            "@en": "Once I started a talk with cameras recording, and the slides suddenly turned sideways. I didn't know what to do, so I pressed Escape and came out. In the end I changed the main display between the laptop and the projector and made my own screen the main one. This time my screen turned sideways, but the slides on the projector came right.",
-            "@tr": "Bir keresinde kameralar çekerken konuşmaya başladım ve sunum bir anda yan döndü. Ne yapacağımı bilemedim, Esc tuşuna basıp çıktım. Sonunda bilgisayarla projektör arasında ana ekranı değiştirdim, ana ekranı kendi ekranım yaptım. Bu sefer benim ekranım yan döndü, ama projektördeki sunum düzeldi."
+            "@en": "Once I started a talk with cameras recording, and the slides suddenly turned sideways. I didn't know what to do, so I pressed Escape and came out. In the end I swapped the main display between the laptop and the projector.",
+            "@tr": "Bir keresinde kameralar çekerken konuşmaya başladım ve sunum bir anda yan döndü. Ne yapacağımı bilemedim, Esc tuşuna basıp çıktım. Sonunda bilgisayarla projektör arasında ana ekranı değiştirdim."
           },
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=YTf9xrVWd6k&t=10183s" }
@@ -139,11 +166,11 @@
         },
         {
           "text": {
-            "@en": "It turned out my laptop had taken the projector for the monitor that stands sideways on my own desk.",
-            "@tr": "Meğer bilgisayarım projektörü, kendi masamda yan duran monitörüme benzetmiş."
+            "@en": "When I made the projector my laptop's main display, the slides on it came right. But this time my laptop screen turned sideways. At the time I had a monitor at home that stood sideways. I think my laptop took the projector for it.",
+            "@tr": "Projektörü bilgisayarımın ana ekranı yapınca oradaki sunum düzeldi. Ama bu sefer de bilgisayarımın ekranı yan döndü. O sıralar evde yan duran bir monitörüm vardı. Sanırım bilgisayarım projektörü onunla karıştırdı."
           },
           "sources": [
-            { "label": "told", "date": "2026-11-29" }
+            { "label": "told", "date": "2026-11-30" }
           ]
         },
         {
@@ -207,6 +234,10 @@
     }
   ],
   "summary": [
+    {
+      "@en": "Before the talk, list the questions you may be asked and think them through.",
+      "@tr": "Konuşmadan önce sorulabilecek soruları çıkar ve üzerlerine düşün."
+    },
     {
       "@en": "Give an answer a shape: your view, a story, a short closing line.",
       "@tr": "Cevaba bir şekil ver: görüşün, bir hikâye, kısa bir kapanış cümlesi."

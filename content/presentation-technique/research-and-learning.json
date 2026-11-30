@@ -48,8 +48,8 @@
         },
         {
           "text": {
-            "@en": "I take notes from what I research and put them into a mind map. Then I pass them on to someone, because I learn much better while passing them on.",
-            "@tr": "Araştırdıklarımdan notlar çıkarıyorum, notları zihin haritasına atıyorum. Sonra bunları birine aktarıyorum, çünkü aktarırken çok daha iyi öğreniyorum."
+            "@en": "I take notes from what I research and put them into a mind map. Then I pass them on to someone, because I learn much better while passing them on. People learn as they explain: if you want to learn something really well, you have to explain it to someone else.",
+            "@tr": "Araştırdıklarımdan notlar çıkarıyorum, notları zihin haritasına atıyorum. Sonra bunları birine aktarıyorum, çünkü aktarırken çok daha iyi öğreniyorum. İnsan anlatırken öğrenir: bir şeyi çok iyi öğrenmek istiyorsanız onu mutlaka başkasına anlatmanız gerekir."
           },
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3050s" }
@@ -375,6 +375,15 @@
       "practice": [
         {
           "text": {
+            "@en": "Lately I use AI to gather my ideas. I pour the ideas in my head into a notebook, and I write and write until it is a big text. Then I ask it to gather that text into a coherent ball of ideas, so that it takes shape in my head. It gathers them very well.",
+            "@tr": "Son dönemde yapay zekâyı fikirlerimi toparlaması için kullanıyorum. Kafamdaki fikirleri bir not defterine döküyorum, yazıyorum yazıyorum, kocaman bir metin oluyor. Sonra bu metni toparlamasını, tutarlı bir fikir yumağı haline getirmesini istiyorum ki kafamda şekillensin. Çok güzel toparlıyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=1334s" }
+          ]
+        },
+        {
+          "text": {
             "@en": "While I was preparing this talk, ChatGPT was right next to me. I kept asking it: has something like this happened, and how was it solved? It wrote me very nice stories, so nice that at times I thought they were real. But when I tried to check the references, I couldn't find those stories on the internet. They didn't exist.",
             "@tr": "Bu sunumu hazırlarken ChatGPT hemen yanımdaydı. Sürekli soruyordum: şöyle yaşanmış bir durum var mı, peki bu durum nasıl çözülmüş? Bana çok güzel hikâyeler yazdı. O kadar güzeldi ki zaman zaman gerçek olduğunu sandım. Ama referanslarını kontrol etmeye çalıştığımda o hikâyeleri internette bulamadım. O hikâyeler yoktu."
           },
@@ -423,8 +432,8 @@
       "@tr": "Bir konuşma aylar ve geceler ister. O zamanı takvimine koy."
     },
     {
-      "@en": "Check every story and reference AI gives you.",
-      "@tr": "Yapay zekânın verdiği her hikâyeyi ve kaynağı kontrol et."
+      "@en": "Let AI gather your ideas, but check every story and reference it gives you.",
+      "@tr": "Fikirlerini yapay zekâya toparlat, ama verdiği her hikâyeyi ve kaynağı kontrol et."
     }
   ]
 }
