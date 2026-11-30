@@ -4,19 +4,167 @@
     "@tr": "Başka bir dilde ve kültürde konuşmak, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "English slides with a Turkish talk, preparing for a talk in English, and advice for foreign speakers on a Turkish stage.",
-    "@tr": "İngilizce slaytlarla Türkçe konuşmak, İngilizce bir konuşmaya hazırlanmak ve Türkiye'de konuşacak yabancı konuşmacılara öneriler."
+    "@en": "Why my slides are in English when I speak Turkish, a month of English podcasts before an English talk, and what I wrote for foreign speakers coming to a Turkish stage.",
+    "@tr": "Türkçe konuşurken slaytlarımın neden İngilizce olduğu, İngilizce bir konuşmadan önce bir ay İngilizce podcast ve Türkiye'de sahneye çıkacak yabancı konuşmacılar için yazdıklarım."
   },
   "head": {
     "heading": {
       "@en": "Speaking in another language and culture",
       "@tr": "Başka bir dilde ve kültürde konuşmak"
     },
-    "cmd": "LANG=en git status"
+    "cmd": "LANG=en git status",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "Most of the talks on my talks page are in Turkish, some in English. This module is about language: the language of the slides, getting ready to think in English, and a Turkish room seen through the eyes of a speaker from abroad.",
+          "@tr": "Konuşmalar sayfamdaki konuşmaların çoğu Türkçe, bir kısmı İngilizce. Bu modül dil üzerine: slaytların dili, İngilizce düşünmeye hazırlanmak ve yurt dışından gelen bir konuşmacının gözünden bir Türk salonu."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "english-slides-turkish-speech", "level": "experienced", "title": { "@en": "Slides in English, speech in Turkish", "@tr": "Slaytlar İngilizce, konuşma Türkçe" } },
-    { "id": "english-podcasts-first", "level": "experienced", "title": { "@en": "A month of English podcasts before an English talk", "@tr": "İngilizce konuşmadan önce bir ay İngilizce podcast" } },
-    { "id": "foreign-speakers-in-turkey", "level": "experienced", "title": { "@en": "For foreign speakers on a Turkish stage", "@tr": "Türkiye'de konuşacak yabancı konuşmacılara" } }
+    {
+      "id": "english-slides-turkish-speech",
+      "level": "experienced",
+      "title": {
+        "@en": "Slides in English, speech in Turkish",
+        "@tr": "Slaytlar İngilizce, konuşma Türkçe"
+      },
+      "principle": {
+        "@en": "Even when you speak Turkish, prepare your slides in English, so that they reach more people.",
+        "@tr": "Türkçe konuşsan bile slaytlarını İngilizce hazırla ki daha çok kişiye ulaşsınlar."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "The reason my slides are in English is to reach more people.",
+            "@tr": "Slaytlarımın İngilizce olmasının nedeni daha çok kişiye erişebilmek."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I gave my Java Day Istanbul 2026 talk in Turkish, with English slides. The slide asks “Will clean code still be relevant?”, and I answer on stage in Turkish.",
+            "@tr": "Java Day Istanbul 2026 konuşmamı Türkçe yaptım, slaytlar İngilizceydi. Slayt «Will clean code still be relevant?» diye soruyor, ben sahnede Türkçe cevap veriyorum."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=66" },
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=EcBrbOEPclM&t=2177s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Take the slides of your last talk and ask: would someone who doesn't speak the language of the talk follow them? If not, translate the words on them.",
+        "@tr": "Son konuşmanın slaytlarını al ve sor: konuşmanın dilini bilmeyen biri bunları takip edebilir mi? Edemezse üzerlerindeki kelimeleri çevir."
+      }
+    },
+    {
+      "id": "english-podcasts-first",
+      "level": "experienced",
+      "title": {
+        "@en": "A month of English podcasts before an English talk",
+        "@tr": "İngilizce konuşmadan önce bir ay İngilizce podcast"
+      },
+      "principle": {
+        "@en": "Before a talk in English, listen to English for a month, so that you think in English on stage.",
+        "@tr": "İngilizce bir konuşmadan önce bir ay İngilizce dinle ki sahnede İngilizce düşünesin."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I have spoken at conferences abroad, and there the English barrier is a real problem. So that I can think in English, I start listening to English podcasts a month before, to hear a lot of English. Then, when I speak, I build my sentences thinking in English, not thinking in Turkish.",
+            "@tr": "Yurt dışındaki konferanslarda konuştum ve orada İngilizce bariyeri önemli bir problem. İngilizce düşünebilmek için bir ay öncesinden İngilizce podcast'ler dinlemeye başlıyorum ki çok İngilizce duyayım. Sonra konuşurken cümlelerimi Türkçe düşünerek değil, İngilizce düşünerek kuruyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2522s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "If you have a talk in another language, put a podcast in that language on your way to work every day for the month before it.",
+        "@tr": "Başka bir dilde konuşman varsa, ondan önceki bir ay boyunca her gün işe giderken o dilde bir podcast aç."
+      }
+    },
+    {
+      "id": "foreign-speakers-in-turkey",
+      "level": "experienced",
+      "title": {
+        "@en": "For foreign speakers on a Turkish stage",
+        "@tr": "Türkiye'de konuşacak yabancı konuşmacılara"
+      },
+      "principle": {
+        "@en": "If you speak in another country, know its room: speak slower, don't read silence as a bad sign, and make a connection with a local word.",
+        "@tr": "Başka bir ülkede konuşuyorsan oranın salonunu tanı: daha yavaş konuş, sessizliği kötüye yorma, yerel bir kelimeyle bağ kur."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Since 2008 I have been a frequent speaker and a regular attendee at local and international tech events. In 2025 I wrote ten tips for speakers who come to speak in a country not their own. Where a tip names a country, it is Turkey. The first: speak slower than you are used to. Even if your English is fluent, the people listening may not process it as fast.",
+            "@tr": "2008'den beri yerli ve yabancı teknoloji etkinliklerinde sık konuşan ve düzenli izleyen biriyim. 2025'te kendi ülkeleri dışında bir ülkede konuşmaya gelen konuşmacılar için on ipucu yazdım. İpuçlarında adı geçen ülke Türkiye. İlki: alıştığından daha yavaş konuş. İngilizcen akıcı olsa bile dinleyenler onu senin kadar hızlı işleyemeyebilir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Don't expect people to raise their hands when you ask a question. In Turkey it isn't always like that; don't take the silence as a bad sign. Asking people to stand up and talk to each other can backfire too.",
+            "@tr": "Bir soru sorduğunda insanların el kaldırmasını bekleme. Türkiye'de her zaman öyle olmuyor, sessizliği kötü bir işaret sanma. İnsanlardan ayağa kalkıp birbirleriyle konuşmalarını istemek de ters tepebilir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "If nobody laughs at your joke, don't panic, don't explain it, keep going. Jokes about culture, history or anything too local can easily miss, or offend.",
+            "@tr": "Esprine kimse gülmezse panik yapma, espriyi açıklama, devam et. Kültüre, tarihe ya da fazla yerel bir şeye dokunan espriler kolayca ıskalayabilir ya da kırabilir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Don't do live coding unless you are sure the audience wants it. If it isn't a very technical conference, don't show a lot of code; focus on stories, insights and the bigger picture.",
+            "@tr": "Dinleyicinin istediğinden emin değilsen canlı kodlama yapma. Çok teknik bir konferans değilse çok kod gösterme; hikâyelere, içgörülere ve büyük resme odaklan."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "A few local words help you click with the audience. Even a “merhaba” or a “teşekkürler” said with a smile makes people feel seen and respected.",
+            "@tr": "Birkaç yerel kelime dinleyiciyle bağ kurmana yardım eder. Gülümseyerek söylenen bir «merhaba» ya da «teşekkürler» bile insanlara görüldüklerini ve saygı duyulduklarını hissettirir."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "If you will speak in another country, tell your talk once to someone from there. Ask which joke and which example won't travel.",
+        "@tr": "Başka bir ülkede konuşacaksan, konuşmanı bir kez oradan birine anlat. Hangi esprinin ve hangi örneğin oraya geçmeyeceğini sor."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Slides in English reach more people, even when you speak Turkish.",
+      "@tr": "İngilizce slaytlar, Türkçe konuşsan bile daha çok kişiye ulaşır."
+    },
+    {
+      "@en": "Listen to English for a month before an English talk.",
+      "@tr": "İngilizce bir konuşmadan önce bir ay İngilizce dinle."
+    },
+    {
+      "@en": "On a foreign stage, speak slower and don't fear the silence.",
+      "@tr": "Yabancı bir sahnede daha yavaş konuş, sessizlikten korkma."
+    }
   ]
 }

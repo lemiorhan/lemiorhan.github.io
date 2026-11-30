@@ -4,24 +4,414 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide and a punchline split over two slides.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia ve iki slayta bölünen bir espri."
+    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, fonts you love, your name at the start and the end, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, âşık olduğun fontlar, başta ve sonda adın ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
       "@en": "Slides",
       "@tr": "Slaytlar"
     },
-    "cmd": "git add -p"
+    "cmd": "git add -p",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "The talk is ready in your head and on the mind map. Now come the slides. This module is about how I build them: what goes on a slide, what doesn't, and why.",
+          "@tr": "Konuşma kafanda ve zihin haritasında hazır. Şimdi sıra slaytlarda. Bu modül slaytları nasıl hazırladığımı anlatıyor: slayta ne girer, ne girmez ve neden."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "slides-after-the-scenario", "level": "beginner", "title": { "@en": "Slides come after the scenario", "@tr": "Slaytlar senaryodan sonra gelir" } },
-    { "id": "the-slide-supports-you", "level": "beginner", "title": { "@en": "The slide supports your sentence", "@tr": "Slayt senin cümleni destekler" } },
-    { "id": "no-bullet-lists", "level": "beginner", "title": { "@en": "No bullet lists", "@tr": "Madde işareti yok" } },
-    { "id": "one-claim-per-slide", "level": "experienced", "title": { "@en": "One claim per slide", "@tr": "Her slaytta tek bir iddia" } },
-    { "id": "two-slide-punchline", "level": "experienced", "title": { "@en": "A punchline in two slides", "@tr": "İki slaytlık espri" } },
-    { "id": "slides-per-minute", "level": "experienced", "title": { "@en": "Slides per minute", "@tr": "Dakikada kaç slayt" } },
-    { "id": "fonts-and-pixels", "level": "experienced", "title": { "@en": "Fonts and pixels", "@tr": "Fontlar ve pikseller" } },
-    { "id": "great-slides-by-others", "level": "beginner", "title": { "@en": "Great slides by others", "@tr": "Başkalarının iyi slaytları" } }
+    {
+      "id": "slides-after-the-scenario",
+      "level": "beginner",
+      "title": {
+        "@en": "Slides come after the scenario",
+        "@tr": "Slaytlar senaryodan sonra gelir"
+      },
+      "principle": {
+        "@en": "Don't open the slide program first. The mind map and the scenario come before the slides.",
+        "@tr": "Slayt programını ilk iş açma. Zihin haritası ve senaryo slaytlardan önce gelir."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "For Unlearn Unit Testing, for example, I sat down with a huge mind map and built a scenario in my head: how should my thoughts reach the other side? Asking how I can pass on the ideas I have come to accept, another mind map comes out. From the huge map come the ideas I need to pass on, and that is what I mostly turn into the talk.",
+            "@tr": "Unlearn Unit Testing için mesela devasa bir zihin haritasıyla oturdum ve kafamda bir senaryo kurdum: düşüncelerim karşı tarafa nasıl aktarılmalı? Doğruluğunu kabul ettiğim düşünceleri nasıl aktarabilirim diye sorunca orada başka bir zihin haritası çıkıyor. Devasa haritadan aktarım için gereken kendi fikirlerim çıkıyor, ben de çoğunlukla onu sunuma dönüştürüyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3073s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before you open the slide program, write the flow of your talk on paper or in a mind map, one sentence per section.",
+        "@tr": "Slayt programını açmadan önce konuşmanın akışını bir kâğıda ya da zihin haritasına yaz. Her bölüm için tek cümle."
+      }
+    },
+    {
+      "id": "the-slide-supports-you",
+      "level": "beginner",
+      "title": {
+        "@en": "The slide supports your sentence",
+        "@tr": "Slayt senin cümleni destekler"
+      },
+      "principle": {
+        "@en": "You tell the story. The slide supports the sentence you are saying.",
+        "@tr": "Hikâyeyi sen anlatırsın. Slayt o an söylediğin cümleyi destekler."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "When the slide behind me changes, the eyes of the people listening turn to it on their own. You have to reach that point with such a word, such a sentence, that the slide supports exactly that sentence. After the slide, everyone's eyes come back to you. You tell the story, not the slides.",
+            "@tr": "Arkamdaki slayt değiştiğinde dinleyenlerin gözü kendiliğinden ona döner. O noktaya öyle bir kelimeyle, öyle bir cümleyle gelmelisin ki slayt tam o cümleni desteklesin. Slayttan sonra herkesin gözü zaten sana geri döner. Hikâyeyi sen anlatıyorsun, slaytlar anlatmıyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4384s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "One temptation many speakers fall prey to is to use their slides as crutches.",
+          "@tr": "Birçok konuşmacının kapıldığı bir heves, slaytlarını koltuk değneği gibi kullanmak."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Scripting”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Scripting” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Take one of your slides. Say out loud what you will be saying at that moment, without looking at it. If the slide adds something to that sentence, keep it. If it only repeats it, change it.",
+        "@tr": "Slaytlarından birini al. O an ne söyleyeceğini slayta bakmadan yüksek sesle söyle. Slayt bu cümleye bir şey katıyorsa kalsın. Sadece tekrar ediyorsa değiştir."
+      }
+    },
+    {
+      "id": "no-bullet-lists",
+      "level": "beginner",
+      "title": {
+        "@en": "No bullet lists",
+        "@tr": "Madde işareti yok"
+      },
+      "principle": {
+        "@en": "Don't put a bulleted list on a slide. Keep the text on a slide short.",
+        "@tr": "Slayta madde işaretli liste koyma. Slayttaki yazı az olsun."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In my 2017 talk I put it on the list of things not to do: no bullet points.",
+            "@tr": "2017'deki konuşmamda bunu yapılmayacaklar listesine koymuştum: madde işareti yok."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=15" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "On the list of things to do in the same talk: practise, so that you need less text on your slides.",
+            "@tr": "Aynı konuşmada yapılacaklar listesinde de şu vardı: pratik yap ki slaytlarda daha az yazıya ihtiyacın olsun."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=16" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I still do it, and on purpose.",
+            "@tr": "Bugün de böyle yapıyorum, bilerek."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Those classic PowerPoint slide decks with a headline followed by multiple bullet points of long phrases are the surest single way to lose an audience’s attention altogether.",
+          "@tr": "Bir başlığın altında uzun cümlelerden oluşan bir sürü madde işareti dizilen o klasik PowerPoint sunumları, dinleyicinin dikkatini tamamen kaybetmenin en kesin yolu."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Visuals” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Take a slide of yours with bullet points. Move each point to a slide of its own, cut it down to a single phrase, or delete it.",
+        "@tr": "Madde işaretli bir slaytını al. Her maddeyi ya kendi slaytına taşı ya tek bir ifadeye indir ya da sil."
+      }
+    },
+    {
+      "id": "one-claim-per-slide",
+      "level": "experienced",
+      "title": {
+        "@en": "One claim per slide",
+        "@tr": "Her slaytta tek bir iddia"
+      },
+      "principle": {
+        "@en": "Put a single claim on a slide, written as one sentence.",
+        "@tr": "Bir slayta tek bir iddia koy, tek bir cümle olarak."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In Rebirth of Software Craftsmanship in the AI Era, my talk at Java Day Istanbul 2026, two slides follow each other. The first carries one sentence: “AI won't make you faster but make you much braver”. The next one carries one sentence too: “AI has no aim for sustainability”.",
+            "@tr": "Java Day Istanbul 2026'daki Rebirth of Software Craftsmanship in the AI Era konuşmamda iki slayt art arda geliyor. Birincisinde tek bir cümle var: «AI won't make you faster but make you much braver». Sonrakinde de tek cümle: «AI has no aim for sustainability»."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=30" },
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=31" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I do this on purpose.",
+            "@tr": "Bunu bilerek yapıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Maybe each bullet point becomes its own slide; many phrases are reduced to a single phrase; they’re replaced by an image; or they are deleted altogether.",
+          "@tr": "Belki her madde kendi slaytına dönüşür; birçok ifade tek bir ifadeye iner; yerlerine bir görsel gelir; ya da tamamen silinirler."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Visuals” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Read your slides one by one and ask what each one claims. If a slide makes two claims, split it into two slides.",
+        "@tr": "Slaytlarını tek tek oku ve her birinin ne iddia ettiğini sor. İki iddia taşıyan slaytı iki slayta böl."
+      }
+    },
+    {
+      "id": "two-slide-punchline",
+      "level": "experienced",
+      "title": {
+        "@en": "An answer in two slides",
+        "@tr": "İki slaytlık cevap"
+      },
+      "principle": {
+        "@en": "Split a striking answer over two slides: first the question alone, then the question with its answer.",
+        "@tr": "Vurucu bir cevabı iki slayta böl: önce yalnız soru, sonra soru ve cevabı."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In the same talk, one slide carries only the question: “Will clean code still be relevant?” On the next one, the answer comes under the same question: “Yes. But not in the same way.” On stage I say it like this: if you ask whether clean code principles are still valid, I answer yes, but in another way.",
+            "@tr": "Aynı konuşmada bir slaytta sadece soru var: «Will clean code still be relevant?» Sonraki slaytta aynı sorunun altına cevap geliyor: «Yes. But not in the same way.» Sahnede de şöyle söylüyorum: clean code prensipleri hâlâ geçerli mi derseniz, evet ama bir başka şekilde diye cevap veririm."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=65" },
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=66" },
+            { "label": "said", "url": "https://www.youtube.com/watch?v=EcBrbOEPclM&t=2177s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The talk opens the same way: “Why did I build this terminal tool?”, and on the next slide the answer: “Because I could”.",
+            "@tr": "Konuşmanın açılışı da aynı biçimde: «Why did I build this terminal tool?» Sonraki slaytta cevabı: «Because I could»."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=2" },
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=3" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "This one is deliberate too.",
+            "@tr": "Bu da bilerek."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”, Tom Rielly advises adding words and images to a slide click by click, so that the audience's attention is on one idea at a time. My two slides do the same job.",
+        "@tr": "Tom Rielly, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Visuals” bölümünde, dinleyicinin dikkati bir seferde tek bir fikirde kalsın diye kelimeleri ve görselleri slayta tıklama tıklama eklemeyi öneriyor. Benim iki slaytım da aynı işi görüyor."
+      },
+      "exercise": {
+        "@en": "Find the most important question in your talk. Put it alone on one slide and its answer on the next one. Rehearse saying the answer just before the slide changes.",
+        "@tr": "Konuşmandaki en önemli soruyu bul. Onu tek başına bir slayta, cevabını bir sonrakine koy. Cevabı slayt değişmeden hemen önce söylemeyi prova et."
+      }
+    },
+    {
+      "id": "fonts-and-pixels",
+      "level": "experienced",
+      "title": {
+        "@en": "Fonts and pixels",
+        "@tr": "Fontlar ve pikseller"
+      },
+      "principle": {
+        "@en": "Love your fonts. Don't use system fonts or PowerPoint.",
+        "@tr": "Fontlarına âşık ol. Sistem fontu ve PowerPoint kullanma."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "My 2017 list of things not to do had two rules on this: never use system fonts, and no PowerPoint.",
+            "@tr": "2017'deki yapılmayacaklar listemde bununla ilgili iki kural vardı: asla sistem fontu kullanma ve PowerPoint yok."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=15" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "On the visuals slide of the same talk I wrote: be in love with the fonts. You should spend a lot of time to have perfect pixels.",
+            "@tr": "Aynı konuşmanın görseller slaytına şunu yazmıştım: fontlara âşık ol. Mükemmel pikseller için çok zaman harcamalısın."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=19" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Both rules definitely still hold. I build my slides with Keynote on the Mac.",
+            "@tr": "İki kural da kesinlikle hâlâ geçerli. Slaytlarımı Mac'teki Keynote ile hazırlıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”, Tom Rielly recommends medium-weight sans-serif fonts like Helvetica or Arial. That is where we part: both come with the computer, and my rule is not to use system fonts.",
+        "@tr": "Tom Rielly, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Visuals” bölümünde Helvetica ya da Arial gibi orta kalınlıkta, tırnaksız (sans-serif) fontlar öneriyor. Burada ayrılıyoruz: ikisi de bilgisayarla birlikte gelen fontlar, benim kuralım sistem fontu kullanmamak."
+      },
+      "changed": {
+        "@en": "In 2017 I wrote that you should spend a lot of time on perfect pixels. Perfect pixels are still very important, and early on their effect is huge. But as you gain experience, you don't feel the need as much.",
+        "@tr": "2017'de mükemmel pikseller için çok zaman harcaman gerektiğini yazmıştım. Mükemmel pikseller hâlâ çok önemli, özellikle ilk dönemlerde etkisi çok büyük. Ama deneyim kazandıkça o kadar da gerek görmüyorsun."
+      },
+      "exercise": {
+        "@en": "Look at the fonts on your slides. If one came with your computer, find a font that suits the tone of your talk and use it on every slide.",
+        "@tr": "Slaytlarındaki fontlara bak. Bilgisayarınla gelen bir fontsa, konuşmanın tonuna uyan bir font bul ve bütün slaytlarda onu kullan."
+      }
+    },
+    {
+      "id": "your-name-at-the-start-and-end",
+      "level": "beginner",
+      "title": {
+        "@en": "Your name at the start and the end",
+        "@tr": "Adın başta ve sonda"
+      },
+      "principle": {
+        "@en": "Write your name on the first and the last slide. The slides in between belong to the topic.",
+        "@tr": "Adını ilk ve son slayta yaz. Aradaki slaytlar konuya ait."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I write my name only at the start and at the end. It isn't on the slides in between.",
+            "@tr": "Adımı sadece başta ve sonda yazıyorum. Aradaki slaytlarda yok."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In my Java Day Istanbul 2026 talk, my name is on the first slide under the title, and on the last slide beside the link to my slides.",
+            "@tr": "Java Day Istanbul 2026 konuşmamda adım ilk slaytta başlığın altında, son slaytta da slaytlarımın linkinin yanında."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=1" },
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=86" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} (17 February 2011), Serdar Kuzuloğlu advises a slide with your name, your e-mail and your website at the start and the end of the talk, kept up while you introduce yourself, take questions or leave the stage. I write only my name.",
+        "@tr": "Serdar Kuzuloğlu [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} yazısında (17 Şubat 2011) sunumun başına ve sonuna adının, e-posta adresinin ve varsa web sitenin yazdığı bir slayt koymayı öneriyor. Kendini tanıtırken, soruları alırken ya da sahneden inerken o slayt ekranda kalsın diyor. Ben sadece adımı yazıyorum."
+      },
+      "exercise": {
+        "@en": "Open your deck. Is your name on the first and the last slide? Take it off the slides in between.",
+        "@tr": "Deck'ini aç. Adın ilk ve son slaytta var mı? Aradaki slaytlardan kaldır."
+      }
+    },
+    {
+      "id": "great-slides-by-others",
+      "level": "beginner",
+      "title": {
+        "@en": "Great slides by others",
+        "@tr": "Başkalarının iyi slaytları"
+      },
+      "principle": {
+        "@en": "Look at good slides and good talks by others, and collect ideas from them.",
+        "@tr": "Başkalarının iyi slaytlarına ve iyi konuşmalarına bak, onlardan fikir topla."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "On the inspiration slide of my 2017 talk: search for great slides to inspire you, collect ideas from them. When you see a good font, search for it and use it.",
+            "@tr": "2017'deki konuşmamın ilham slaytında: sana ilham verecek harika slaytlar ara, onlardan fikir topla. İyi bir font gördüğünde onu ara ve kullan."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=17" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I still look at good talks and well-designed slides, and take notes.",
+            "@tr": "İyi konuşmalara ve iyi tasarlanmış slaytlara hâlâ bakarım, not alırım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Find three decks you like on Speaker Deck. From each, note one idea you will try on your own slides.",
+        "@tr": "Speaker Deck'te beğendiğin üç deck bul. Her birinden kendi slaytlarında deneyeceğin bir fikri not et."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "The mind map and the scenario first, the slides after.",
+      "@tr": "Önce zihin haritası ve senaryo, slaytlar sonra."
+    },
+    {
+      "@en": "You tell the story. The slide supports your sentence.",
+      "@tr": "Hikâyeyi sen anlatırsın. Slayt cümleni destekler."
+    },
+    {
+      "@en": "No bullet lists, and little text.",
+      "@tr": "Madde işareti yok, yazı az."
+    },
+    {
+      "@en": "One claim per slide, as one sentence.",
+      "@tr": "Her slaytta tek iddia, tek cümle."
+    },
+    {
+      "@en": "The question on one slide, its answer on the next.",
+      "@tr": "Soru bir slaytta, cevabı bir sonrakinde."
+    },
+    {
+      "@en": "Love your fonts. No system fonts, no PowerPoint.",
+      "@tr": "Fontlarına âşık ol. Sistem fontu yok, PowerPoint yok."
+    },
+    {
+      "@en": "Your name on the first and the last slide only.",
+      "@tr": "Adın sadece ilk ve son slaytta."
+    },
+    {
+      "@en": "Keep looking at good slides by others, and take notes.",
+      "@tr": "Başkalarının iyi slaytlarına bakmaya devam et, not al."
+    }
   ]
 }

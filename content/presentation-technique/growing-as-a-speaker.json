@@ -4,21 +4,266 @@
     "@tr": "Konuşmacı olarak büyümek, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Learning from good speakers, speaking in safe rooms first, chasing the chance to speak, and finding masters.",
-    "@tr": "İyi konuşmacılardan öğrenmek, önce güvenli salonlarda konuşmak, konuşma fırsatlarının peşine düşmek ve ustalar bulmak."
+    "@en": "Watching good speakers, practising in safe rooms first, going after the chance to speak, submitting again after rejections and finding masters.",
+    "@tr": "İyi konuşmacıları izlemek, önce güvenli salonlarda pratik yapmak, konuşma fırsatının peşine düşmek, reddedilince yeniden başvurmak ve ustalar bulmak."
   },
   "head": {
     "heading": {
       "@en": "Growing as a speaker",
       "@tr": "Konuşmacı olarak büyümek"
     },
-    "cmd": "git cherry-pick master"
+    "cmd": "git cherry-pick master",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "One talk doesn't make a speaker. This module is about how I grew as one: whom I watch, where I practised, how I went after the chance to speak, what rejections taught me and who my masters were.",
+          "@tr": "Bir konuşma insanı konuşmacı yapmaz. Bu modül konuşmacı olarak nasıl büyüdüğümü anlatıyor: kimi izlediğimi, nerede pratik yaptığımı, konuşma fırsatının peşine nasıl düştüğümü, reddedilmenin bana ne öğrettiğini ve ustalarımın kim olduğunu."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "learn-from-good-speakers", "level": "beginner", "title": { "@en": "Learn from good speakers", "@tr": "İyi konuşmacılardan öğren" } },
-    { "id": "safe-rooms-first", "level": "beginner", "title": { "@en": "Safe rooms first", "@tr": "Önce güvenli salonlar" } },
-    { "id": "chase-the-chance", "level": "beginner", "title": { "@en": "Chase the chance to speak", "@tr": "Konuşma fırsatının peşine düş" } },
-    { "id": "keep-submitting", "level": "experienced", "title": { "@en": "Keep submitting after rejections", "@tr": "Reddedilsen de başvurmaya devam et" } },
-    { "id": "find-masters", "level": "experienced", "title": { "@en": "Find masters", "@tr": "Ustalar bul" } }
+    {
+      "id": "learn-from-good-speakers",
+      "level": "beginner",
+      "title": {
+        "@en": "Learn from good speakers",
+        "@tr": "İyi konuşmacılardan öğren"
+      },
+      "principle": {
+        "@en": "To give good talks, watch people who give good talks and think about why they are good.",
+        "@tr": "İyi konuşmak için iyi konuşanları izle ve neden iyi olduklarını düşün."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Serdar Kuzuloğlu published a list of notes for anyone who wants to be a good speaker. From those notes I noticed this: a good restaurant owner should go to other good restaurants, and see why their food is good by tasting it. A good basketball player is also a good basketball watcher. He goes to the games, watches the best ones with excitement and analyses them. Then he plays his own game.",
+            "@tr": "Serdar Kuzuloğlu iyi bir konuşmacı olmak isteyenler için bir not listesi yayınladı. Bu notlardan şunu fark ettim: iyi bir restoran sahibi başka iyi restoranlara gitmeli ve oradaki yemeklerin neden iyi olduğunu tadarak görmeli. İyi bir basketbol oyuncusu aynı zamanda iyi bir basketbol izleyicisidir. Maçlara gider, en güzellerini heyecanla izler, analiz eder. Sonra kendi oyununu oynar."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=2676s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To prepare a good talk, you have to find good talks and think about why they are good. To give a good talk, you have to watch people who give good talks. I am a good watcher: I go to events, I watch, I take notes.",
+            "@tr": "İyi bir sunum hazırlamak için iyi sunumları bulup neden iyi olduklarını düşünmek gerekiyor. İyi sunum yapabilmek için de iyi sunum yapanları izlemek gerekiyor. Ben iyi bir izleyiciyim: etkinliklere katılıyorum, izliyorum, not alıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=2727s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Speakers were watching each other’s talks online and learning from each other, seeking to copy what was good, and then add their own unique innovations.",
+          "@tr": "Konuşmacılar birbirlerinin konuşmalarını internetten izliyor ve birbirlerinden öğreniyordu. İyi olanı kopyalamaya çalışıyor, sonra üstüne kendilerine özgü yenilikler ekliyorlardı."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Why This Matters”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Why This Matters” bölümü"
+        },
+        "lang": "en"
+      },
+      "book": {
+        "@en": "Diane Windingland, in Public Speaking Lessons from TED Talks (2014), set out to learn from the ten most-viewed TED talks by watching and analysing one a week for ten weeks. From them, she writes, you can learn both what to do and what not to do: even the best TED talk isn't perfect. I do the same at events: I watch, and I take notes.",
+        "@tr": "Diane Windingland, Public Speaking Lessons from TED Talks (2014) kitabında en çok izlenen on TED konuşmasından öğrenmek için on hafta boyunca haftada birini izleyip analiz etmiş. Ona göre bu konuşmalardan hem ne yapılacağını hem de ne yapılmayacağını öğrenebilirsin: en iyi TED konuşması bile kusursuz değil. Ben de etkinliklerde aynısını yapıyorum: izliyorum, not alıyorum."
+      },
+      "exercise": {
+        "@en": "This week, watch a talk by a speaker you admire. Take three notes on why it works, and try one of them in your own next talk.",
+        "@tr": "Bu hafta beğendiğin bir konuşmacının bir konuşmasını izle. Neden işe yaradığına dair üç not al, birini kendi bir sonraki konuşmanda dene."
+      }
+    },
+    {
+      "id": "safe-rooms-first",
+      "level": "beginner",
+      "title": {
+        "@en": "Safe rooms first",
+        "@tr": "Önce güvenli salonlar"
+      },
+      "principle": {
+        "@en": "Before the big stage, practise in safe rooms: talks inside your company, a weekly internal seminar.",
+        "@tr": "Büyük sahneden önce güvenli salonlarda pratik yap: şirket içi sunumlar, haftalık iç seminerler."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "This is how I built up the practice: I gave a lot of talks inside the companies I worked at, dozens of times, you wouldn't believe it. At Sony we had our brown bag sessions, and other companies had them too. I kept telling something, once a month, once every two months, sometimes more often.",
+            "@tr": "Pratiği şöyle geliştirdim: çalıştığım şirketlerin içinde çok sunum yaptım, onlarca kez, inanamazsın. Sony'de brown bag oturumlarımız vardı, başka şirketlerde de oldu. Sürekli bir şeyler anlatıyordum, ayda bir, iki ayda bir, bazen daha sık."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4086s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In one company we ran weekly internal trainings 112 times, and I led the organisation. For 112 weeks, someone from inside the company gave a training. I heard it from at least two people, and I clearly remember them saying: if I still work at this company, it is because I am curious what I will learn next Wednesday.",
+            "@tr": "Bir şirkette 112 kez haftalık iç eğitimler düzenledik, organizasyonun başında bendim. 112 hafta boyunca şirketin içinden biri eğitim verdi. En az iki kişiden duydum, çok net hatırlıyorum, şunu dediler: bu şirkette hâlâ çalışıyorsam, gelecek çarşamba ne öğreneceğimi merak ettiğim için."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=GnWbFTQPNHY&t=1940s" },
+            { "label": "said", "url": "https://www.youtube.com/watch?v=naq49KIEVls&t=4801s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Brown bag or lunch and learn sessions are held at Google, at Sony, at eBay. In every company I have been part of, we started a weekly series of internal seminars: a talk a week, on any subject. They are an important source of motivation.",
+            "@tr": "Google'da, Sony'de, eBay'de brown bag ya da lunch and learn denen oturumlar düzenleniyor. Bulunduğum bütün şirketlerde haftada bir iç seminer dizisi başlattık: herhangi bir konuda haftada bir konuşma. Bunlar önemli motivasyon kaynakları."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=l1DqBlddbeQ&t=2475s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "You can start with smaller steps. Even presentations at company meetings help a lot at the start.",
+          "@tr": "Daha küçük adımlarla başlayabilirsiniz. Şirket toplantılarındaki sunumlar bile başlangıçta çok yardımcı olur."
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "This month, offer your team or your company a 15-minute internal talk on something you learned recently.",
+        "@tr": "Bu ay ekibine ya da şirketine yakın zamanda öğrendiğin bir şey üzerine 15 dakikalık bir iç sunum öner."
+      }
+    },
+    {
+      "id": "chase-the-chance",
+      "level": "beginner",
+      "title": {
+        "@en": "Chase the chance to speak",
+        "@tr": "Konuşma fırsatının peşine düş"
+      },
+      "principle": {
+        "@en": "The chance to speak doesn't come by itself. Go after it, and take the first one that comes.",
+        "@tr": "Konuşma fırsatı kendiliğinden gelmez. Peşine düş ve gelen ilk fırsatı kaçırma."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2008 I was a speaker at a meetup for the first time. The same year I had my first chance to talk to students, at Marmara University. I loved talking, telling what I know and learning. To explain things well, of course, I had to learn a lot.",
+            "@tr": "2008'de ilk kez bir meetup'ta konuşmacı oldum. Aynı yıl Marmara Üniversitesi'nde ilk kez öğrencilerle konuşma fırsatım oldu. Konuşmak, bildiklerimi anlatmak ve öğrenmek çok hoşuma gitti. İyi anlatabilmek için de tabii ki çok fazla öğrenmem gerekiyordu."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=tVdaiOtraD4&t=3393s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Since 2008 I have been giving talks on all kinds of occasions, and I am eager for it: I go, I apply, I write calls for papers. I want to give talks, I want to pass things on.",
+            "@tr": "2008'den beri çeşitli vesilelerle sunum yapıyorum ve buna istekliyim: gidiyorum, başvuruyorum, CFP yazıyorum. Sunum yapmak, aktarmak istiyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4035s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "This month, offer a talk to a meetup, a university club or a community. If they say no, offer it to another one.",
+        "@tr": "Bu ay bir meetup'a, bir üniversite kulübüne ya da bir topluluğa konuşma öner. Hayır derlerse bir başkasına öner."
+      }
+    },
+    {
+      "id": "keep-submitting",
+      "level": "experienced",
+      "title": {
+        "@en": "Keep submitting after rejections",
+        "@tr": "Reddedilsen de başvurmaya devam et"
+      },
+      "principle": {
+        "@en": "Rejection is part of the road. Keep submitting.",
+        "@tr": "Reddedilmek yolun bir parçası. Başvurmaya devam et."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2017 I wrote on submissions: either people ask you to come, or you submit to a call for papers. Search for calls for papers on social media. I was rejected 7 times in one year.",
+            "@tr": "2017'de başvurular için şunu yazmıştım: ya insanlar seni davet eder ya da sen bir CFP'ye başvurursun. CFP'leri sosyal medyada ara. Bir yılda 7 kez reddedildim."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=18" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "That was in the 2010s. As I got accepted, I slowly worked out what works.",
+            "@tr": "Bu 2010'larda oldu. Kabul aldıkça neyin işe yaradığını yavaş yavaş çözdüm."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Open your last rejected submission. Rewrite its title and abstract the way a news headline is written, and send it to another event.",
+        "@tr": "Reddedilen son başvurunu aç. Başlığını ve özetini bir haber başlığı gibi yeniden yaz ve başka bir etkinliğe gönder."
+      }
+    },
+    {
+      "id": "find-masters",
+      "level": "experienced",
+      "title": {
+        "@en": "Find masters",
+        "@tr": "Ustalar bul"
+      },
+      "principle": {
+        "@en": "Find masters who can guide you.",
+        "@tr": "Sana yol gösterecek ustalar bul."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "On the same slide in 2017: have masters to have guidance.",
+            "@tr": "2017'de aynı slaytta: sana yol gösterecek ustaların olsun."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=18" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The best of my masters were Serdar Kuzuloğlu, the software guru Venkat Subramaniam and Robert Martin.",
+            "@tr": "Ustalarımın en iyileri Serdar Kuzuloğlu, yazılım gurusu Venkat Subramaniam ve Robert Martin'di."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Write to a speaker whose talks you admire. Send the video of your last talk and ask one thing: what would you do differently?",
+        "@tr": "Konuşmalarını beğendiğin bir konuşmacıya yaz. Son konuşmanın videosunu gönder ve tek bir şey sor: sen neyi farklı yapardın?"
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Watch good speakers, and think about why they are good.",
+      "@tr": "İyi konuşmacıları izle, neden iyi olduklarını düşün."
+    },
+    {
+      "@en": "Practise in safe rooms before the big stage.",
+      "@tr": "Büyük sahneden önce güvenli salonlarda pratik yap."
+    },
+    {
+      "@en": "Go after the chance to speak.",
+      "@tr": "Konuşma fırsatının peşine düş."
+    },
+    {
+      "@en": "Rejection is part of the road. Keep submitting.",
+      "@tr": "Reddedilmek yolun parçası. Başvurmaya devam et."
+    },
+    {
+      "@en": "Find masters who can guide you.",
+      "@tr": "Sana yol gösterecek ustalar bul."
+    }
   ]
 }

@@ -4,25 +4,427 @@
     "@tr": "Araştırmak ve öğrenmek, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "How I research a topic and how I learn: learning by explaining, reading the other side, going back to the sources, notes and mind maps.",
-    "@tr": "Bir konuyu nasıl araştırdığım ve nasıl öğrendiğim: anlatarak öğrenmek, karşı tarafı okumak, asıl kaynaklara dönmek, notlar ve zihin haritaları."
+    "@en": "Explaining to learn, the literature first, reading the other side and the original authors, months of notes and a mind map, cutting hard, collecting stories, the nights a talk takes and checking what AI gives you.",
+    "@tr": "Öğrenmek için anlatmak, önce literatür, karşı tarafı ve asıl yazarları okumak, aylarca not ve zihin haritası, acımadan kesmek, hikâye biriktirmek, bir konuşmanın aldığı geceler ve yapay zekânın verdiğini kontrol etmek."
   },
   "head": {
     "heading": {
       "@en": "Researching and learning",
       "@tr": "Araştırmak ve öğrenmek"
     },
-    "cmd": "git fetch --all"
+    "cmd": "git fetch --all",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "You have chosen the topic and set the date. This module is about the research: how I read, how I look for the other side, how I gather my notes and how much time all this takes.",
+          "@tr": "Konuyu seçtin, tarihi koydun. Bu modül araştırma dönemini anlatıyor: nasıl okuduğumu, karşı tarafı nasıl aradığımı, notlarımı nasıl topladığımı ve bunların ne kadar zaman aldığını."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "teach-to-learn", "level": "beginner", "title": { "@en": "Explain it to others to learn it", "@tr": "Öğrenmek için başkasına anlat" } },
-    { "id": "read-the-other-side", "level": "experienced", "title": { "@en": "Read the side that says you are wrong", "@tr": "Yanıldığını söyleyen tarafı oku" } },
-    { "id": "go-to-the-source", "level": "experienced", "title": { "@en": "Go back to the original authors", "@tr": "Asıl yazarlara dön" } },
-    { "id": "notes-then-a-mind-map", "level": "beginner", "title": { "@en": "Notes for months, then a mind map", "@tr": "Aylarca not, sonra zihin haritası" } },
-    { "id": "cut-hard", "level": "experienced", "title": { "@en": "Cut hard", "@tr": "Acımadan kes" } },
-    { "id": "ai-organises-you-check", "level": "experienced", "title": { "@en": "Let AI organise the notes, then check", "@tr": "Notları yapay zekâ düzenlesin, sen kontrol et" } },
-    { "id": "nights-and-hours", "level": "beginner", "title": { "@en": "Nights, and the hours a talk takes", "@tr": "Geceler ve bir konuşmanın aldığı saatler" } },
-    { "id": "literature-then-fundamentals", "level": "experienced", "title": { "@en": "The literature first, then the fundamentals", "@tr": "Önce literatür, sonra temeller" } },
-    { "id": "collect-stories", "level": "beginner", "title": { "@en": "Collect stories, read a lot", "@tr": "Hikâye biriktir, çok oku" } }
+    {
+      "id": "teach-to-learn",
+      "level": "beginner",
+      "title": {
+        "@en": "Explain it to others to learn it",
+        "@tr": "Öğrenmek için başkasına anlat"
+      },
+      "principle": {
+        "@en": "You learn something best by explaining it to others.",
+        "@tr": "Bir şeyi en iyi, onu başkasına anlatırken öğrenirsin."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "The goal I set myself for learning is usually to explain it to someone else. Learning something best is not only learning it and practising it. It also comes from passing the experience and the knowledge on to others. For me, passing it on is the highest goal.",
+            "@tr": "Öğrenmek için kendime koyduğum hedef çoğunlukla onu başkasına anlatmak. Çünkü bir şeyi en iyi öğrenmek sadece öğrenmek ve pratik yapmak değil. O deneyimi ve bilgiyi başkasına aktarmakla da oluyor. Benim için en üst seviye hedef başkasına aktarmak."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=467s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I take notes from what I research and put them into a mind map. Then I pass them on to someone, because I learn much better while passing them on.",
+            "@tr": "Araştırdıklarımdan notlar çıkarıyorum, notları zihin haritasına atıyorum. Sonra bunları birine aktarıyorum, çünkü aktarırken çok daha iyi öğreniyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3050s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "This week, explain the last thing you learned to your team in ten minutes. Note where you got stuck: those are the parts you haven't learned yet.",
+        "@tr": "Öğrendiğin son şeyi bu hafta ekibine on dakikada anlat. Takıldığın yerleri not et: oralar henüz öğrenmediğin yerler."
+      }
+    },
+    {
+      "id": "literature-then-fundamentals",
+      "level": "experienced",
+      "title": {
+        "@en": "The literature first, then the fundamentals",
+        "@tr": "Önce literatür, sonra temeller"
+      },
+      "principle": {
+        "@en": "On a new subject, first gather the literature and learn the fundamentals. Start slow, start early.",
+        "@tr": "Yeni bir konuda önce literatürü topla, temelleri öğren. Yavaş başla, erken başla."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "When I want to become an expert on a new concept, I first look at the literature: what have people said about it? I try to learn the fundamentals first.",
+            "@tr": "Yeni bir kavramda uzmanlaşmak istediğimde önce literatüre bakıyorum: insanlar o kavram hakkında neler demiş? Önce temelleri öğrenmeye çalışıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=6238s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Once I have set a topic, I make myself a timeline, and it starts with collecting the literature. What books are there, and what is written in them? What have people said about it at conferences and on podcasts? It is a long period of reading, listening and watching conference videos that lasts for weeks. If there is an event on the topic somewhere, I go and listen.",
+            "@tr": "Bir konu belirlediysem kendime bir zaman çizelgesi yapıyorum ve o çizelge literatür toplamakla başlıyor. Ne tür kitaplar var, o kitaplarda neler yazılmış? İnsanlar bu konuda konferanslarda, podcast'lerde neler demiş? Haftalarca süren bir okuma, dinleme ve konferans videosu izleme dönemi. Bir yerde bu konuda bir etkinlik varsa dinlemeye gidiyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=623s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "A slow start is always important to me. It doesn't lower my motivation and it doesn't raise my stress. If I start stressed, I don't think I will reach the end. So: start slow, start early.",
+            "@tr": "Yavaş bir giriş benim için hep önemli. Motivasyonumu düşürmüyor, stres seviyemi artırmıyor. Stresli başlarsam sonunun gelmeyeceğini düşünüyorum. O yüzden: yavaş başla, erken başla."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=712s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Make a reading list for your talk's subject: books, conference talks, podcasts. This week, finish only one item on it.",
+        "@tr": "Konuşmanın konusu için bir okuma listesi çıkar: kitaplar, konferans konuşmaları, podcast'ler. Bu hafta listeden sadece birini bitir."
+      }
+    },
+    {
+      "id": "read-the-other-side",
+      "level": "experienced",
+      "title": {
+        "@en": "Read the side that says you are wrong",
+        "@tr": "Yanıldığını söyleyen tarafı oku"
+      },
+      "principle": {
+        "@en": "Read those who say the exact opposite of what you believe. Everything depends on the context.",
+        "@tr": "İnandığın şeyin tam tersini söyleyenleri oku. Her şey duruma göre değişir."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "The first thing I look at is always breaking my own taboos. I have seen places where Scrum worked perfectly and Kanban fitted wonderfully. But the first thing I look at is where Scrum and Kanban did not work at all, and what people complain about.",
+            "@tr": "İlk baktığım şey her zaman kendi tabularımı yıkmak. Scrum'ın mükemmel çalıştığı, Kanban'ın harikulade oturduğu yerler gördüm. Ama ilk baktığım şey Scrum'ın ve Kanban'ın tamamen çalışmadığı yerler ve insanların şikâyetleri."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=2811s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "On any subject, I look for articles and books that claim the exact opposite of what I think, and I try to break my own view. Everything is both right and wrong depending on the situation and the conditions; people say “it depends”. This gives me a good chance to see that.",
+            "@tr": "Bir konu hakkında düşüncemin tam zıttını iddia eden makaleler, kitaplar buluyorum ve düşüncemi yıkmaya çalışıyorum. Her şey duruma, şarta göre hem doğrudur hem yanlıştır; «it depends» derler ya. Bu, bunu görebilmem için güzel bir fırsat oluyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=663s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "While I was working on the SOLID principles, there was a book saying SOLID is completely wrong. I went and bought it, read it to the last page and took notes all over it.",
+            "@tr": "SOLID prensipleri üzerine çalışırken SOLID'in tamamen yanlış olduğunu söyleyen bir kitap vardı. Gittim satın aldım, son sayfasına kadar okudum, her yerine not aldım."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=2887s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "My mind maps always have two or more sheets. On one, I build the subject the way I believe it. On the other, I put those who claim the exact opposite of my belief.",
+            "@tr": "Zihin haritalarımda her zaman iki ya da daha fazla sayfa olur. Birinde konuyu inandığım şekliyle kurarım. Öbüründe inancımın tam tersini iddia edenleri."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2755s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Find a book or a post that argues against the main idea of your talk. As you read it, note its three strongest arguments, and give each one an answer in your talk.",
+        "@tr": "Konuşmanın ana fikrine karşı çıkan bir kitap ya da yazı bul. Okurken en güçlü üç karşı argümanını not et ve konuşmanda her birine bir cevap ver."
+      }
+    },
+    {
+      "id": "go-to-the-source",
+      "level": "experienced",
+      "title": {
+        "@en": "Go back to the original authors",
+        "@tr": "Asıl yazarlara dön"
+      },
+      "principle": {
+        "@en": "Read an idea from those who first put it forward. Read what people say about it today afterwards.",
+        "@tr": "Bir fikri onu ilk ortaya koyanlardan oku. Bugün onun hakkında söylenenleri sonra oku."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Then I read what the authors of each SOLID principle had to say, Barbara Liskov, Larry Constantine. I found a book printed in 1972 and read those chapters. What did the people who found these ideas really say? Why do those who hate them today hate them? How are they used today?",
+            "@tr": "Sonra SOLID prensiplerinin her birinin yazarlarının, Barbara Liskov'un, Larry Constantine'in anlattıklarını okudum. 1972 basımı bir kitap buldum ve o bölümleri okudum. Gerçekte bunları bulanlar ne demiş? Bugün bunlardan nefret edenler neden nefret ediyor? Günümüzde nasıl kullanılıyor?"
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=2911s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Looking at that whole picture, I see both those who say it is completely wrong and those who say it is completely right. Then I can turn to my own projects and say: we do it this way, but we may be doing it wrong here. I have to tell my team and talk it over together. Almost all of my recent unlearn talks come out of research like this.",
+            "@tr": "Bütün bu çerçeveye baktığımda tamamen yanlış diyenleri de tamamen doğru diyenleri de görüyorum. Sonra kendi projelerime dönüp şunu diyebiliyorum: biz bunu böyle yapıyoruz, ama şurada yanlış yapıyor olabiliriz. Bunu ekibime anlatmam ve ekipçe üzerinde konuşmam gerekiyor. Son dönemdeki unlearn sunumlarımın neredeyse tamamı bu araştırmaların çıktısı."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=2941s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Find the source that first put forward a concept your talk rests on: a book, a paper or a talk. Read it, and write where it differs from what people say today.",
+        "@tr": "Konuşmanın dayandığı bir kavramı ilk ortaya koyan kaynağı bul: bir kitap, bir makale ya da bir konuşma. Onu oku ve bugün söylenenlerden nerede ayrıldığını yaz."
+      }
+    },
+    {
+      "id": "notes-then-a-mind-map",
+      "level": "beginner",
+      "title": {
+        "@en": "Notes for months, then a mind map",
+        "@tr": "Aylarca not, sonra zihin haritası"
+      },
+      "principle": {
+        "@en": "Take notes for months and write down the source of every note. Then gather the notes in a mind map.",
+        "@tr": "Aylarca not al ve her notun kaynağını yaz. Sonra notları bir zihin haritasında topla."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "This period takes long, and I take a lot of notes, hundreds of pages, you could say. I take them online and write down the reference for every one, so that I can later look deeper into the parts I am curious about.",
+            "@tr": "Bu dönem uzun sürüyor ve çok not çıkarıyorum, yüzlerce sayfa diyebiliriz. Notları online alıyorum ve hepsinin referansını yazıyorum, çünkü merak ettiğim konulara sonra derinlemesine bakabilmek istiyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=698s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Then I reach a moment, somewhere between two months and one month before the talk, when the notes have to be grouped systematically. There are lots of notes, voice recordings, pieces from videos, book chapters. I gather them in a mind map. Without mind maps I couldn't pull any idea together.",
+            "@tr": "Sonra bir ana geliyorum. Konuşmadan iki ay ile bir ay önce arasındaki bir dönemde artık bu notların sistematik bir şekilde gruplanması gerekiyor. Ortada bir sürü not, ses kaydı, videolardan parçalar, kitap bölümleri var. Bunları bir zihin haritasında topluyorum. Zihin haritası olmasaydı hiçbir fikri toparlayamazdım."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=742s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Mind maps are something I can't do without. Without a mind map, hundreds or thousands of ideas don't turn into one picture.",
+            "@tr": "Zihin haritaları benim vazgeçilmezim. Zihin haritası olmadan yüzlerce, binlerce fikir bir resme dönüşmüyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=2990s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "This week, take a note from everything you read, with its source. At the end of the week, group the notes in a mind map.",
+        "@tr": "Bu hafta okuduğun her şeyden kaynağıyla birlikte bir not çıkar. Hafta sonunda notları bir zihin haritasında grupla."
+      }
+    },
+    {
+      "id": "cut-hard",
+      "level": "experienced",
+      "title": {
+        "@en": "Cut hard",
+        "@tr": "Acımadan kes"
+      },
+      "principle": {
+        "@en": "Most of what you research doesn't go into the talk. Cut hard.",
+        "@tr": "Araştırdıklarının çoğu konuşmaya girmez. Acımadan kes."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I have made talks out of more than half of my mind maps. A talk is made from about thirty percent of what is in the mind map. The mind map holds two or three times more than what ends up in the talk.",
+            "@tr": "Zihin haritalarımın yarısından fazlasıyla sunum hazırladım. Bir sunum, zihin haritasındaki içeriğin yüzde otuzu kadarıyla yapılıyor. Zihin haritasında, konuşmada kalanın iki üç katı içerik var."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2681s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "It’s a simple equation. Overstuffed equals underexplained.",
+          "@tr": "Basit bir denklem. Fazla doldurulmuş, eksik açıklanmış demektir."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “The Throughline”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “The Throughline” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Mark the branches of your mind map that will go into the talk. If you have marked more than a third of the map, cut again.",
+        "@tr": "Zihin haritanda konuşmaya girecek dalları işaretle. Haritanın üçte birinden fazlasını işaretlediysen bir kez daha kes."
+      }
+    },
+    {
+      "id": "collect-stories",
+      "level": "beginner",
+      "title": {
+        "@en": "Collect stories, read a lot",
+        "@tr": "Hikâye biriktir, çok oku"
+      },
+      "principle": {
+        "@en": "Collect stories every day, not only when you prepare a talk. Read a lot.",
+        "@tr": "Hikâyeleri sadece konuşma hazırlarken değil, her gün biriktir. Çok oku."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I wrote it in my 2017 talk: collect stories in your life. Read, read a lot.",
+            "@tr": "2017'deki konuşmamda yazmıştım: hayatındaki hikâyeleri biriktir. Oku, çok oku."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=17" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I still do it today: I take notes and collect stories.",
+            "@tr": "Bugün de yapıyorum: not alıyorum, hikâyeleri biriktiriyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Start a note for stories on your phone. This week, write down one thing that happened to you that could be told in a talk.",
+        "@tr": "Telefonunda hikâyeler için bir not aç. Bu hafta başına gelen ve bir konuşmada anlatılabilecek bir şeyi oraya yaz."
+      }
+    },
+    {
+      "id": "nights-and-hours",
+      "level": "beginner",
+      "title": {
+        "@en": "Nights, and the hours a talk takes",
+        "@tr": "Geceler ve bir konuşmanın aldığı saatler"
+      },
+      "principle": {
+        "@en": "A good talk takes months and many hours. Put that time in your calendar.",
+        "@tr": "İyi bir konuşma aylar ve saatler ister. O zamanı takvimine koy."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I can give two or three talks a year, and when one is done I start preparing the next. Sometimes I prepare for about four months. Even preparing the slides takes weeks, because I have built my own system and work on them iteratively, again and again.",
+            "@tr": "Yılda iki ya da üç sunum yapabiliyorum, biri bitince öbürüne hazırlanıyorum. Yaklaşık dört ay hazırlandığım oluyor. Slaytları hazırlamam bile haftalar sürüyor, çünkü kendime bir sistem geliştirdim ve üzerinde iteratif olarak tekrar tekrar çalışıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=rLR9bdSc1AE&t=191s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "At least two nights a week, I sit down at eleven and sometimes stay up until one or two. I read, I watch, I take notes, I write.",
+            "@tr": "Haftada en az iki gecemi buna ayırıyorum. Gece on birde oturuyorum, bazen bire, ikiye kadar okuyorum, izliyorum, not alıyorum, yazıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aHhWUFW8Ec8&t=6427s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Object-oriented programming and the SOLID principles took me months of reading. It was like military service: for five months I read almost every night.",
+            "@tr": "Nesne yönelimli programlama ve SOLID prensipleri benim aylarca okuma yaptığım konulardı. Askerlik gibiydi: beş ay boyunca neredeyse her gece okudum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=2978s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Put two evenings a week in your calendar for the next four weeks. On those evenings, only read and take notes for your talk.",
+        "@tr": "Önümüzdeki dört hafta için takvimine haftada iki akşam koy. O akşamlar sadece konuşman için oku ve not al."
+      }
+    },
+    {
+      "id": "check-what-ai-gives-you",
+      "level": "experienced",
+      "title": {
+        "@en": "Check what AI gives you",
+        "@tr": "Yapay zekânın verdiğini kontrol et"
+      },
+      "principle": {
+        "@en": "AI can help while you prepare. But check every story and every reference it gives you against a real source.",
+        "@tr": "Yapay zekâ hazırlanırken yardım edebilir. Ama verdiği her hikâyeyi ve her kaynağı gerçek bir kaynaktan kontrol et."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "While I was preparing this talk, ChatGPT was right next to me. I kept asking it: has something like this happened, and how was it solved? It wrote me very nice stories, so nice that at times I thought they were real. But when I tried to check the references, I couldn't find those stories on the internet. They didn't exist.",
+            "@tr": "Bu sunumu hazırlarken ChatGPT hemen yanımdaydı. Sürekli soruyordum: şöyle yaşanmış bir durum var mı, peki bu durum nasıl çözülmüş? Bana çok güzel hikâyeler yazdı. O kadar güzeldi ki zaman zaman gerçek olduğunu sandım. Ama referanslarını kontrol etmeye çalıştığımda o hikâyeleri internette bulamadım. O hikâyeler yoktu."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=D3vVJWyBqn8&t=2977s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Take a story or a quote that AI gave you. Before you put it in your talk, find its real source. If you can't find one, don't use it.",
+        "@tr": "Yapay zekânın sana verdiği bir hikâyeyi ya da alıntıyı al. Konuşmana koymadan önce gerçek kaynağını bul. Bulamazsan kullanma."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Explain what you learn to others: that is how you learn it best.",
+      "@tr": "Öğrendiğini başkasına anlat. En iyi böyle öğrenirsin."
+    },
+    {
+      "@en": "Gather the literature first. Start slow, start early.",
+      "@tr": "Önce literatürü topla. Yavaş başla, erken başla."
+    },
+    {
+      "@en": "Read those who say the opposite of what you believe.",
+      "@tr": "İnandığının tersini söyleyenleri oku."
+    },
+    {
+      "@en": "Go back to the people who first put the idea forward.",
+      "@tr": "Fikri ilk ortaya koyanlara dön."
+    },
+    {
+      "@en": "Take notes with their sources, then gather them in a mind map.",
+      "@tr": "Kaynağıyla not al, sonra notları bir zihin haritasında topla."
+    },
+    {
+      "@en": "Most of the map stays out of the talk. Cut hard.",
+      "@tr": "Haritanın çoğu konuşmaya girmez. Acımadan kes."
+    },
+    {
+      "@en": "Collect stories every day and read a lot.",
+      "@tr": "Her gün hikâye biriktir, çok oku."
+    },
+    {
+      "@en": "A talk takes months and nights. Put the time in your calendar.",
+      "@tr": "Bir konuşma aylar ve geceler ister. O zamanı takvimine koy."
+    },
+    {
+      "@en": "Check every story and reference AI gives you.",
+      "@tr": "Yapay zekânın verdiği her hikâyeyi ve kaynağı kontrol et."
+    }
   ]
 }

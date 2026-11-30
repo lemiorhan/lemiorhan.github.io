@@ -4,21 +4,224 @@
     "@tr": "Sorular, troller ve aksilikler, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "How to answer a question, dealing with trolls, and preparing for what will go wrong.",
-    "@tr": "Bir soruyu nasıl cevaplarım, trollerle nasıl başa çıkarım ve ters gidecek şeylere nasıl hazırlanırım."
+    "@en": "The shape of an answer, dealing with trolls, the things that will go wrong on stage and a plan B for when the slides don't come up.",
+    "@tr": "Bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler ve slaytlar açılmadığında B planı."
   },
   "head": {
     "heading": {
       "@en": "Questions, trolls and mishaps",
       "@tr": "Sorular, troller ve aksilikler"
     },
-    "cmd": "git reflog"
+    "cmd": "git reflog",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "Not everything on stage goes to plan. Someone asks a question, someone tries to take over the room, the projector turns your slides sideways. This module is about how I answer, and what I do when things go wrong.",
+          "@tr": "Sahnede her şey plana göre gitmez. Biri soru sorar, biri salonu ele geçirmeye çalışır, projektör slaytlarını yan çevirir. Bu modül nasıl cevap verdiğimi ve işler ters gittiğinde ne yaptığımı anlatıyor."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "the-shape-of-an-answer", "level": "experienced", "title": { "@en": "The shape of an answer", "@tr": "Bir cevabın şekli" } },
-    { "id": "trolls", "level": "experienced", "title": { "@en": "Trolls", "@tr": "Troller" } },
-    { "id": "expect-things-to-go-wrong", "level": "beginner", "title": { "@en": "Expect things to go wrong", "@tr": "Bir şeylerin ters gideceğini bil" } },
-    { "id": "a-plan-b", "level": "beginner", "title": { "@en": "A plan B", "@tr": "B planı" } },
-    { "id": "prepare-for-questions", "level": "beginner", "title": { "@en": "Prepare for questions", "@tr": "Sorulara hazırlan" } }
+    {
+      "id": "the-shape-of-an-answer",
+      "level": "experienced",
+      "title": {
+        "@en": "The shape of an answer",
+        "@tr": "Bir cevabın şekli"
+      },
+      "principle": {
+        "@en": "Give a question an answer with a shape: your own view, carried by a story, and a short line to close it.",
+        "@tr": "Bir soruya şekli olan bir cevap ver: kendi görüşün, onu taşıyan bir hikâye ve kapatan kısa bir cümle."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "My answers have this shape on purpose. I accept the question, reframe it if needed and split the term into its parts. Then I give my own view, add a metaphor or a story, add a caveat and close with a short line.",
+            "@tr": "Cevaplarımın bu şekli bilerek böyle. Soruyu kabul ederim, gerekirse yeniden çerçevelerim, kavramı parçalarına ayırırım. Sonra kendi görüşümü söylerim, bir benzetme ya da hikâye katarım, bir çekince eklerim ve kısa bir cümleyle kapatırım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "After my Software Craftsmanship Culture talk at Türkiye Java Community 2022, I was asked which book I wish I had read first. I began with my own story: I met Domain-Driven Design very late, and its blue book felt heavy. Then I defined the term: it is a software design book, design within the frame of a domain. And I closed with one line: don't be as late as I was; the earlier you go to it, the more you gain.",
+            "@tr": "Türkiye Java Community 2022'deki Software Craftsmanship Culture konuşmamdan sonra, keşke önce okusaydım dediğim kitap soruldu. Önce kendi hikâyemle başladım: Domain-Driven Design ile çok geç tanıştım, mavi kitabı bana ağır geldi. Sonra kavramı tanımladım: bu bir yazılım tasarımı kitabı, bir domain çerçevesinde tasarım. Ve tek bir cümleyle kapattım: siz benim kadar geç kalmayın, ne kadar erken giderseniz o kadar faydalanırsınız."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=aHhWUFW8Ec8&t=7582s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Write down three questions you expect after your talk. For each, write the story you will tell and the one line you will close with.",
+        "@tr": "Konuşmandan sonra gelmesini beklediğin üç soruyu yaz. Her biri için anlatacağın hikâyeyi ve kapanıştaki tek cümleyi yaz."
+      }
+    },
+    {
+      "id": "trolls",
+      "level": "experienced",
+      "title": {
+        "@en": "Trolls",
+        "@tr": "Troller"
+      },
+      "principle": {
+        "@en": "Stay kind to a troll. Don't let them take the room's time, and say “it depends”.",
+        "@tr": "Trole karşı kibar kal. Salonun zamanını almasına izin verme ve «duruma göre değişir» de."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2017 I wrote three rules for trolls: always be nice. Don't allow people to consume a lot of time. Say “it depends”.",
+            "@tr": "2017'de troller için üç kural yazmıştım: her zaman kibar ol. İnsanların çok fazla zaman harcamasına izin verme. «It depends» de."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=13" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I still handle them the same way.",
+            "@tr": "Bugün de aynı şekilde davranıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Think of the most provocative question someone could ask about your talk. Write a kind, two-sentence answer that ends by offering to talk after the session.",
+        "@tr": "Konuşman hakkında sorulabilecek en kışkırtıcı soruyu düşün. Ona kibar, iki cümlelik bir cevap yaz ve cevabı konuşmadan sonra sohbet etmeyi önererek bitir."
+      }
+    },
+    {
+      "id": "expect-things-to-go-wrong",
+      "level": "beginner",
+      "title": {
+        "@en": "Expect things to go wrong",
+        "@tr": "Bir şeylerin ters gideceğini bil"
+      },
+      "principle": {
+        "@en": "Something will go wrong on stage. Go on knowing that.",
+        "@tr": "Sahnede bir şey mutlaka ters gidecek. Bunu bilerek çık."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2017 I gave mishaps four slides. The technical ones: your slides are not displayed well, the audio system flickers, your machine cannot be connected, you forgot your Mac adapter.",
+            "@tr": "2017'de aksiliklere dört slayt ayırmıştım. Teknik olanlar: slaytların düzgün görünmüyor, ses sistemi gidip geliyor, makinen bağlanamıyor, Mac adaptörünü unutmuşsun."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=20" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The ones about the room and the time: people join after the talk starts, the audience doesn't want interaction, the audience is very different from what you expected. The previous speaker spoke too long; time is up and you have 25 slides left.",
+            "@tr": "Salonla ve zamanla ilgili olanlar: insanlar konuşma başladıktan sonra geliyor, dinleyici etkileşim istemiyor, dinleyicinin profili beklediğinden çok farklı. Önceki konuşmacı çok uzun konuştu; süre bitti ama daha 25 slaytın var."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=21" },
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=22" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Once I started a talk with cameras recording, and the slides suddenly turned sideways. I didn't know what to do, so I pressed Escape and came out. In the end I changed the main display between the laptop and the projector and made my own screen the main one. This time my screen turned sideways, but the slides on the projector came right.",
+            "@tr": "Bir keresinde kameralar çekerken konuşmaya başladım ve sunum bir anda yan döndü. Ne yapacağımı bilemedim, Esc tuşuna basıp çıktım. Sonunda bilgisayarla projektör arasında ana ekranı değiştirdim, ana ekranı kendi ekranım yaptım. Bu sefer benim ekranım yan döndü, ama projektördeki sunum düzeldi."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=YTf9xrVWd6k&t=10183s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "It turned out my laptop had taken the projector for the monitor that stands sideways on my own desk.",
+            "@tr": "Meğer bilgisayarım projektörü, kendi masamda yan duran monitörüme benzetmiş."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Another time I went on stage in front of about 550 people, with a live stream running. I said welcome, started talking and turned around: they were showing the wrong deck. Everyone was looking at me. I walked to the computer, put the right deck up and carried on from where I had left off.",
+            "@tr": "Bir başka sefer yaklaşık 550 kişinin önüne çıktım, canlı yayın da var. Hoş geldiniz dedim, anlatmaya başladım, arkama bir döndüm: yanlış sunumu göstermişler. Herkes bana bakıyor. Bilgisayara gittim, doğru sunumu açtım ve kaldığım yerden devam ettim."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=YTf9xrVWd6k&t=10252s" },
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=23" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before your next talk, write down five things that could go wrong. Next to each, write what you will do in that moment.",
+        "@tr": "Bir sonraki konuşmandan önce ters gidebilecek beş şeyi yaz. Her birinin yanına o an ne yapacağını yaz."
+      }
+    },
+    {
+      "id": "a-plan-b",
+      "level": "beginner",
+      "title": {
+        "@en": "A plan B",
+        "@tr": "B planı"
+      },
+      "principle": {
+        "@en": "You should be able to give the talk even if the slides never come up.",
+        "@tr": "Slaytlar hiç açılmasa da konuşmayı yapabilmelisin."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I should be able to talk without the slides. It happened to me at the Dokuz Eylül University event in İzmir.",
+            "@tr": "Sunum olmadan konuşabilmeliyim. İzmir'de Dokuz Eylül Üniversitesi'nin etkinliğinde başıma geldi."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Have a backup plan. If you’re worried about things going wrong, plan a few backup moves.",
+          "@tr": "Bir yedek planın olsun. Bir şeylerin ters gitmesinden endişeleniyorsan birkaç yedek hamle planla."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Mental Prep”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Mental Prep” bölümü"
+        },
+        "lang": "en"
+      },
+      "book": {
+        "@en": "In [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} (17 February 2011), Serdar Kuzuloğlu advises always carrying a backup of your deck, and since a USB stick can get lost too, mailing it to yourself as an attachment. My plan B is not a copy of the file. It is being able to talk without the slides.",
+        "@tr": "Serdar Kuzuloğlu [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} yazısında (17 Şubat 2011) sunum dosyanın bir yedeğini hep yanında taşımayı öneriyor. USB bellek de kaybolabileceği için dosyayı kendine e-posta eki olarak da göndermeyi. Benim B planım dosyanın bir kopyası değil. Slaytlar olmadan konuşabilmek."
+      },
+      "exercise": {
+        "@en": "Rehearse your talk once without the slides, with only a list of its sections in your hand.",
+        "@tr": "Konuşmanı bir kez slaytlar olmadan, elinde sadece bölümlerinin listesiyle prova et."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Give an answer a shape: your view, a story, a short closing line.",
+      "@tr": "Cevaba bir şekil ver: görüşün, bir hikâye, kısa bir kapanış cümlesi."
+    },
+    {
+      "@en": "Stay kind to a troll, and don't give them the room's time.",
+      "@tr": "Trole karşı kibar kal, salonun zamanını ona verme."
+    },
+    {
+      "@en": "Something will go wrong. Go on stage knowing it.",
+      "@tr": "Bir şey ters gidecek. Sahneye bunu bilerek çık."
+    },
+    {
+      "@en": "Be able to give the talk without the slides.",
+      "@tr": "Konuşmayı slaytlar olmadan da yapabil."
+    }
   ]
 }

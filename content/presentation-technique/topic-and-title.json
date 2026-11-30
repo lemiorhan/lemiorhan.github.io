@@ -4,20 +4,240 @@
     "@tr": "Konu, başlık ve CFP, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Choosing a topic you have lived, setting yourself a real deadline, announcing the talk and writing its title.",
-    "@tr": "Yaşadığın bir konuyu seçmek, kendine gerçek bir tarih koymak, konuşmayı duyurmak ve başlığını yazmak."
+    "@en": "Choosing a topic you have lived, setting yourself a real date months ahead, announcing the talk before you are ready and writing a title that catches interest.",
+    "@tr": "Yaşadığın bir konuyu seçmek, kendine aylar sonrasına gerçek bir tarih koymak, hazır olmadan konuşmayı duyurmak ve ilgi çeken bir başlık yazmak."
   },
   "head": {
     "heading": {
       "@en": "Topic, title and CFP",
       "@tr": "Konu, başlık ve CFP"
     },
-    "cmd": "git switch -c topic"
+    "cmd": "git switch -c topic",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "A talk starts with choosing a topic. This module tells how I choose what to talk about, how I set myself a date, and how I write the title and the abstract of a call-for-papers (CFP) submission.",
+          "@tr": "Bir konuşma konu seçmekle başlar. Bu modül neyi anlatacağımı nasıl seçtiğimi, kendime nasıl tarih koyduğumu ve konuşma başvurusunun (CFP) başlığını ve özetini nasıl yazdığımı anlatıyor."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "a-topic-you-lived", "level": "beginner", "title": { "@en": "A topic you have lived", "@tr": "Yaşadığın bir konu" } },
-    { "id": "a-real-deadline", "level": "beginner", "title": { "@en": "A real deadline months ahead", "@tr": "Aylar sonrasına gerçek bir tarih" } },
-    { "id": "announce-it-first", "level": "experienced", "title": { "@en": "Announce the talk first", "@tr": "Önce konuşmayı duyur" } },
-    { "id": "title-and-abstract", "level": "beginner", "title": { "@en": "The title and the CFP abstract", "@tr": "Başlık ve CFP özeti" } }
+    {
+      "id": "a-topic-you-lived",
+      "level": "beginner",
+      "title": {
+        "@en": "A topic you have lived",
+        "@tr": "Yaşadığın bir konu"
+      },
+      "principle": {
+        "@en": "Don't speak on a topic you haven't lived. Pick one that excites you and that you have stories about.",
+        "@tr": "Yaşamadığın bir konuyu anlatma. Seni heyecanlandıran, hakkında hikâyelerin olan bir konu seç."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I never go into topics where I have no experience, nothing I have lived. On topics I start from zero, I can't be that brave.",
+            "@tr": "Deneyimimin, bir yaşanmışlığımın olmadığı konulara hiçbir zaman girmiyorum. Sıfırdan başladığım konularda bu kadar cesur olamıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=604s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I try not to go much into topics I haven't experienced and won't experience, topics that won't add anything to my life.",
+            "@tr": "Tecrübe etmediğim, deneyimlemeyeceğim, hayatıma bir şey katmayacak konulara çok girmemeye çalışıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=953s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In my 2017 talk I wrote it as two rules: select the topic that excites you most, and select a topic you have stories about.",
+            "@tr": "2017'deki konuşmamda bunu iki kural olarak yazmıştım: seni en çok heyecanlandıran konuyu seç, hakkında hikâyelerin olan bir konuyu seç."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=7" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Do I know enough about this to make a talk worth the audience’s time?",
+          "@tr": "Bu konuda dinleyenin zamanına değecek bir konuşma yapacak kadar şey biliyor muyum?"
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “The Throughline”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “The Throughline” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Write down three things you have lived through on the topic you have in mind. If you can't find three, rethink the topic.",
+        "@tr": "Aklındaki konuyla ilgili yaşadığın üç olayı yaz. Üç tane bulamıyorsan konuyu yeniden düşün."
+      }
+    },
+    {
+      "id": "a-real-deadline",
+      "level": "beginner",
+      "title": {
+        "@en": "A real deadline months ahead",
+        "@tr": "Aylar sonrasına gerçek bir tarih"
+      },
+      "principle": {
+        "@en": "Set yourself a real date months ahead, then plan towards it.",
+        "@tr": "Kendine aylar sonrasına gerçek bir tarih koy, sonra o tarihe göre plan yap."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "To keep myself motivated, I set a target date: a conference talk five months away, or a meeting six months away. I give myself a deadline, and a real one. By that date I must know the subject incredibly well.",
+            "@tr": "İç motivasyonumu sağlamak için bir hedef tarih koyuyorum: beş ay sonraki bir konferans konuşması ya da altı ay sonraki bir toplantı olabilir. Kendime bir deadline koyuyorum, ama gerçek bir deadline. O tarihe kadar konuyu inanılmaz iyi bilmem gerekiyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3456s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Once the date is set, I am at ease: now I have a goal. I have to plan for it. I split the months: this period goes to this, that period goes to that.",
+            "@tr": "Tarihi koyduktan sonra içim rahat, artık bir hedefim var. O hedefe göre plan yapmak zorundayım. Ayları bölüyorum: şu dönem şuna eğilecek, bu dönem buna."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3480s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In 2015 or 2016 I wanted to learn the SOLID principles really well, from their history on. With nothing ready, I announced a meetup a month ahead. I worked very hard that month, and on the last day I worked twenty hours straight. In the end I had to cancel the event a few hours before it started.",
+            "@tr": "2015 ya da 2016'da SOLID prensiplerini, tarihçesinden itibaren çok iyi öğrenmek istedim. Hiçbir şey hazır değilken bir ay sonrasına bir meetup duyurdum. O bir ay çok yoğun çalıştım, son gün yirmi saat aralıksız çalıştım. Sonunda etkinliği birkaç saat kala iptal etmek zorunda kaldım."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2135s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I didn't give up. Later I gave a talk on SOLID, and I am very proud of it: behind it are dozens of books, hundreds of web pages, hundreds of talks I watched and the code I wrote.",
+            "@tr": "Vazgeçmedim. Sonra SOLID üzerine bir sunum yaptım ve onunla çok gurur duyuyorum. Arkasında onlarca kitap, yüzlerce web sayfası, izlediğim yüzlerce sunum ve yazdığım kodlar var."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2207s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "We want people’s talks to be in final form at least a month before the event.",
+          "@tr": "Konuşmacıların konuşmalarının etkinlikten en az bir ay önce son hâlini almasını istiyoruz."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "“How to Give a Killer Presentation”, Harvard Business Review, June 2013",
+          "@tr": "“How to Give a Killer Presentation”, Harvard Business Review, Haziran 2013"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Write down the date of your next talk. Split the months between today and that date into research, scenario, slides and rehearsal, and give each a few weeks.",
+        "@tr": "Bir sonraki konuşmanın tarihini yaz. Bugünle o tarih arasındaki ayları araştırma, senaryo, slaytlar ve prova diye böl. Her birine birkaç hafta ver."
+      }
+    },
+    {
+      "id": "announce-it-first",
+      "level": "experienced",
+      "title": {
+        "@en": "Announce the talk first",
+        "@tr": "Önce konuşmayı duyur"
+      },
+      "principle": {
+        "@en": "If you want to learn a subject from scratch, announce the talk first. The date makes you work.",
+        "@tr": "Bir konuyu sıfırdan öğrenmek istiyorsan önce konuşmayı duyur. Tarih seni çalıştırır."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I was at a point where I wanted to learn the object-oriented programming concepts we have worked with for years from scratch, because something wasn't sitting right. I announced a meetup two or three months ahead and set the topic. The meetup was on, I was the speaker, and I had done no work at all.",
+            "@tr": "Yıllardır uğraştığımız nesne yönelimli programlama kavramlarını sıfırdan öğrenmek istediğim bir noktadaydım, çünkü bir şeyler kafama oturmuyordu. İki üç ay sonrasına bir meetup duyurdum, konuyu da belirledim. Meetup var, konuşmacı benim ve hiçbir çalışmam yok."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=491s" },
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To get it ready I worked so hard that I don't even remember which was night and which was day. I reaped the fruit of that work for years.",
+            "@tr": "Onu yetiştirmek için o kadar çalıştım ki gece miydi gündüz müydü, hatırlamıyorum bile. O çalışmanın meyvelerini senelerce yedim."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=514s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Pick a subject you want to learn but don't know yet. Offer your team or a meetup a talk on it two or three months from now.",
+        "@tr": "Öğrenmek istediğin ama henüz bilmediğin bir konu seç. Ekibine ya da bir meetup'a iki üç ay sonrası için o konuda bir konuşma öner."
+      }
+    },
+    {
+      "id": "title-and-abstract",
+      "level": "beginner",
+      "title": {
+        "@en": "The title and the CFP abstract",
+        "@tr": "Başlık ve CFP özeti"
+      },
+      "principle": {
+        "@en": "The title and the CFP abstract should catch the interest of someone hearing them for the first time, just like a news headline.",
+        "@tr": "Başlık ve CFP özeti, onu ilk kez duyanın ilgisini çekmeli. Tıpkı bir haber başlığı gibi."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "A title and a CFP abstract have to catch interest the first time someone hears them, just like in the news.",
+            "@tr": "Başlık ve CFP özeti, ilk duyanda ilgi çekecek şekilde olmalı. Tıpkı haberlerdeki gibi."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I wrote it in my 2017 talk too: titles are very important, work on them. The abstract should be well defined. Learn how to write good CFP abstracts.",
+            "@tr": "2017'deki konuşmamda da yazmıştım: başlıklar çok önemli, üzerinde çalış. Özet iyi tanımlanmış olmalı. İyi CFP özeti yazmayı öğren."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=7" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Write five titles for your talk. Read them to someone who doesn't know the subject and ask which talk they would want to hear.",
+        "@tr": "Konuşman için beş başlık yaz. Konuyu bilmeyen birine oku ve hangi konuşmayı dinlemek istediğini sor."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Speak on a topic you have lived and have stories about.",
+      "@tr": "Yaşadığın ve hikâyeleri olan bir konuyu anlat."
+    },
+    {
+      "@en": "Set a real date months ahead and split the months up.",
+      "@tr": "Aylar sonrasına gerçek bir tarih koy, ayları böl."
+    },
+    {
+      "@en": "To learn something from scratch, announce the talk first.",
+      "@tr": "Bir şeyi sıfırdan öğrenmek için önce konuşmayı duyur."
+    },
+    {
+      "@en": "Write the title and the abstract like a news headline.",
+      "@tr": "Başlığı ve özeti bir haber başlığı gibi yaz."
+    }
   ]
 }

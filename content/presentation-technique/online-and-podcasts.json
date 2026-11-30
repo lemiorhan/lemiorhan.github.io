@@ -4,17 +4,99 @@
     "@tr": "Online konuşmalar, podcast'ler ve röportajlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Speaking when what faces you is an empty screen, not a room.",
-    "@tr": "Karşında salon değil boş bir ekran olduğunda konuşmak."
+    "@en": "Speaking when what faces you is an empty screen, not a room, and the microphone and camera I use.",
+    "@tr": "Karşında salon değil boş bir ekran olduğunda konuşmak ve kullandığım mikrofon ile kamera."
   },
   "head": {
     "heading": {
       "@en": "Online talks, podcasts and interviews",
       "@tr": "Online konuşmalar, podcast'ler ve röportajlar"
     },
-    "cmd": "git remote add"
+    "cmd": "git remote add",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "Not every talk has a room. Some happen on a screen, in a podcast or in an interview. This module is short: what changes when no one is in front of you, and the microphone and camera I use.",
+          "@tr": "Her konuşmanın bir salonu yok. Bazıları bir ekranda, bir podcast'te ya da bir röportajda olur. Bu modül kısa: karşında kimse olmadığında neyin değiştiği ve kullandığım mikrofon ile kamera."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "an-empty-screen", "level": "experienced", "title": { "@en": "Talking to an empty screen", "@tr": "Boş bir ekrana konuşmak" } }
+    {
+      "id": "an-empty-screen",
+      "level": "experienced",
+      "title": {
+        "@en": "Talking to an empty screen",
+        "@tr": "Boş bir ekrana konuşmak"
+      },
+      "principle": {
+        "@en": "Online, you talk without seeing anyone, as if into a void. Know this before you start.",
+        "@tr": "Online konuşmada kimseyi görmeden, boşluğa konuşur gibi konuşursun. Bunu başlamadan bil."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "One of the things I like least about remote work is feeling alone. I am talking to you, but I don't see anyone; it is as if I were talking into a void. On Zoom at least I see lots of heads in front of me. They may look asleep, but at least someone is there.",
+            "@tr": "Uzaktan çalışmanın en sevmediğim yanlarından biri yalnız hissetmek. Size doğru konuşuyorum ama kimseyi görmüyorum, boşluğa konuşuyor gibiyim. Zoom'da en azından karşımda bir sürü kafa görüyorum. Uyuyor gibi de olabilirler, ama en azından birileri orada."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=FFYDNTWG-JI&t=3654s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "When I make a joke and laugh at it myself, I remember the talks of the pandemic, spent looking at an empty screen.",
+            "@tr": "Espri yapıp kendi kendime gülünce, pandemi döneminde boş ekrana bakarak geçirdiğim sunumlar aklıma geliyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=yQMG-bwFXUY&t=3684s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before your next online talk, ask two friends to join with their cameras on. Talk to their faces.",
+        "@tr": "Bir sonraki online konuşmandan önce iki arkadaşından kameraları açık katılmalarını iste. Onların yüzüne konuş."
+      }
+    },
+    {
+      "id": "a-good-microphone",
+      "level": "beginner",
+      "title": {
+        "@en": "A good microphone",
+        "@tr": "İyi bir mikrofon"
+      },
+      "principle": {
+        "@en": "Online, a good microphone matters a great deal.",
+        "@tr": "Online konuşmada iyi bir mikrofon çok önemli."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "A good microphone is very important. I have a Blue Yeti. My camera is a Logitech that records in 4K.",
+            "@tr": "İyi mikrofon çok önemli. Benim bir Blue Yeti'm var. Kameram da Logitech, 4K çekiyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Record yourself for one minute with the setup you will use, and listen back. If your voice sounds muffled or echoes, change the microphone first.",
+        "@tr": "Kullanacağın düzenle kendini bir dakika kaydet ve dinle. Sesin boğuk ya da yankılı geliyorsa önce mikrofonu değiştir."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Online, you talk into a void. Know it before you start.",
+      "@tr": "Online konuşmada boşluğa konuşursun. Bunu başlamadan bil."
+    },
+    {
+      "@en": "Get a good microphone.",
+      "@tr": "İyi bir mikrofon edin."
+    }
   ]
 }

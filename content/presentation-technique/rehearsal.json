@@ -4,19 +4,165 @@
     "@tr": "Prova, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Rehearsing in front of the slides rather than a mirror, and how rehearsal saves you on stage.",
-    "@tr": "Aynanın değil slaytların karşısında prova ve provanın sahnede seni nasıl kurtardığı."
+    "@en": "Rehearsing in front of the slides rather than a mirror, how rehearsal saved me on the TEDx stage, and rehearsing in front of my team.",
+    "@tr": "Aynanın değil slaytların karşısında prova, provanın TEDx sahnesinde beni nasıl kurtardığı ve ekibimin önünde prova."
   },
   "head": {
     "heading": {
       "@en": "Rehearsal",
       "@tr": "Prova"
     },
-    "cmd": "git commit --dry-run"
+    "cmd": "git commit --dry-run",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "The slides are ready. Now it is time to rehearse. This module is about how I rehearse, and how rehearsal saves me on stage.",
+          "@tr": "Slaytlar hazır. Şimdi prova zamanı. Bu modül nasıl prova ettiğimi ve provanın sahnede beni nasıl kurtardığını anlatıyor."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "rehearse-at-the-slides", "level": "beginner", "title": { "@en": "Rehearse in front of the slides, not a mirror", "@tr": "Aynanın değil, slaytların karşısında prova" } },
-    { "id": "rehearsal-saves-you", "level": "beginner", "title": { "@en": "Rehearsal saves you", "@tr": "Prova seni kurtarır" } },
-    { "id": "rehearse-in-front-of-people", "level": "beginner", "title": { "@en": "Rehearse in front of people", "@tr": "İnsanların önünde prova" } }
+    {
+      "id": "rehearse-at-the-slides",
+      "level": "beginner",
+      "title": {
+        "@en": "Rehearse in front of the slides, not a mirror",
+        "@tr": "Aynanın değil, slaytların karşısında prova"
+      },
+      "principle": {
+        "@en": "Rehearse in front of your slides. Decide what you will say on each slide and which word takes you to the next one.",
+        "@tr": "Slaytlarının karşısında prova et. Her slaytta ne söyleyeceğine ve seni bir sonrakine hangi kelimenin götüreceğine karar ver."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Don't think that I prepare the slides, prepare the talk, go on stage and tell it. I rehearse dozens of times. But I don't tell it in front of a mirror. I sit in front of the slides for two or three hours: on this slide I will talk about this, I will say this sentence. In the transition to the next slide I will use this word, and after that word the new sentence will start like this.",
+            "@tr": "Slaytları hazırlıyorum, konuşmayı hazırlıyorum, çıkıp anlatıyorum sanmayın. Onlarca kez prova yapıyorum. Ama aynanın karşısına geçip anlatmıyorum. İki saat, üç saat boyunca slaytın karşısına geçiyorum: bu slaytta şundan bahsedeceğim, şu cümleyi kuracağım. Sonraki slayta geçişte şu kelimeyi kullanacağım, o kelimeden sonra yeni cümle böyle başlayacak."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4349s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Slides help, of course, but rehearsing the transitions is especially important.",
+          "@tr": "Slaytlar elbette yardımcı olur, ama geçişleri prova etmek özellikle önemli."
+        },
+        "by": "Clay Shirky",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Run-Throughs”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Run-Throughs” bölümü"
+        },
+        "lang": "en"
+      },
+      "book": {
+        "@en": "In [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} (17 February 2011), Serdar Kuzuloğlu advises rehearsing the whole talk at your computer, in front of a friend if you don't mind, and if you can, watching yourself in a full-length mirror or recording yourself on camera. I sit in front of the slides, not a mirror.",
+        "@tr": "Serdar Kuzuloğlu [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} yazısında (17 Şubat 2011) sunumu bilgisayarın karşısında baştan sona prova etmeyi öneriyor. Çekinmezsen bir arkadaşının karşısında, mümkünse bir boy aynasında kendini seyrederek ya da kendini kameraya kaydederek. Ben aynanın değil slaytların karşısına geçiyorum."
+      },
+      "exercise": {
+        "@en": "Open your deck and, for each slide, write the last word you will say before moving to the next one. Then rehearse the talk once, out loud, using those words.",
+        "@tr": "Deck'ini aç ve her slayt için bir sonrakine geçmeden önce söyleyeceğin son kelimeyi yaz. Sonra konuşmayı bu kelimelerle bir kez yüksek sesle prova et."
+      }
+    },
+    {
+      "id": "rehearsal-saves-you",
+      "level": "beginner",
+      "title": {
+        "@en": "Rehearsal saves you",
+        "@tr": "Prova seni kurtarır"
+      },
+      "principle": {
+        "@en": "When something goes wrong on stage, your rehearsals carry you through.",
+        "@tr": "Sahnede bir şey ters gittiğinde seni provaların taşır."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "It happened to me in a TEDx talk. Cameras were recording, and the talk would be published on the TEDx site. They put a tablet in front of me that counted down from 18 minutes. I started, a minute passed, and the tablet's battery died. At 18 minutes they cut you sharply. For a moment I was thrown and I stammered: how would I know when I reached 18 minutes? I spoke for 18 minutes entirely on the strength of my rehearsals, and I finished in 18 minutes.",
+            "@tr": "TEDx konuşmamda başıma geldi. Kamera kayıtları alınıyor, konuşma TEDx sitesinde yayınlanacak. Önüme 18 dakikadan geri sayan bir tablet koydular. Başladım, bir dakika geçti, tabletin şarjı bitti. 18 dakikada sert kesiyorlar. Bir an afalladım, kekeledim: 18 dakikaya geldiğimi nereden bileceğim? Tamamen yaptığım provalar üzerinden 18 dakika konuştum ve 18 dakikada bitirdim."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4592s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "By the time you are ready to give your talk, you should have rehearsed it so many times that you feel as if you could do it in your sleep, and in front of any audience.",
+          "@tr": "Konuşmanı yapmaya hazır olduğunda onu o kadar çok prova etmiş olmalısın ki uykunda bile, her dinleyicinin önünde yapabilecekmiş gibi hissetmelisin."
+        },
+        "by": "Susan Solomon",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Run-Throughs”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Run-Throughs” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Rehearse your talk once without looking at a clock. When you finish, look at the time. Repeat until you finish within a minute of your slot.",
+        "@tr": "Konuşmanı bir kez saate hiç bakmadan prova et. Bitince süreye bak. Sana ayrılan sürenin bir dakika yakınında bitirene kadar tekrarla."
+      }
+    },
+    {
+      "id": "rehearse-in-front-of-people",
+      "level": "beginner",
+      "title": {
+        "@en": "Rehearse in front of people",
+        "@tr": "İnsanların önünde prova"
+      },
+      "principle": {
+        "@en": "Tell the talk to a few people before the day. That is a rehearsal too.",
+        "@tr": "Konuşmayı büyük günden önce birkaç kişiye anlat. Bu da bir provadır."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I tell it to my team first. The rehearsal happens there.",
+            "@tr": "Önce ekibime anlatıyorum. Prova orada olmuş oluyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Practice your speech in front of someone who knows nothing about your work.",
+          "@tr": "Konuşmanı, işin hakkında hiçbir şey bilmeyen birinin önünde prova et."
+        },
+        "by": "Rachel Botsman",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Run-Throughs”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Run-Throughs” bölümü"
+        },
+        "lang": "en"
+      },
+      "book": {
+        "@en": "Rachel Botsman goes on to tell her own mistake: she ran through her talk with people who knew her and her work very well. My rehearsal happens in front of my team, people who know my work.",
+        "@tr": "Rachel Botsman devamında kendi hatasını anlatıyor: konuşmasını kendisini ve işini çok iyi tanıyan insanlarla prova etmiş. Benim provam ekibimin önünde, yani işimi bilen insanların önünde oluyor."
+      },
+      "exercise": {
+        "@en": "Tell your talk to your team or to two friends a week before the day. Ask them where they lost the thread.",
+        "@tr": "Konuşmanı büyük günden bir hafta önce ekibine ya da iki arkadaşına anlat. Nerede ipin ucunu kaçırdıklarını sor."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Rehearse in front of the slides, down to the word on each transition.",
+      "@tr": "Slaytların karşısında, her geçişteki kelimeye kadar prova et."
+    },
+    {
+      "@en": "When things go wrong on stage, your rehearsals carry you.",
+      "@tr": "Sahnede işler ters gidince seni provaların taşır."
+    },
+    {
+      "@en": "Tell the talk to people before the day.",
+      "@tr": "Konuşmayı büyük günden önce insanlara anlat."
+    }
   ]
 }

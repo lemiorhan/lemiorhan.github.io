@@ -4,20 +4,250 @@
     "@tr": "Konuşma günü ve sahne, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "What I do before a talk, talking to the room as if to close friends, the watch, and finishing on time.",
-    "@tr": "Konuşmadan önce yaptıklarım, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat ve zamanında bitirmek."
+    "@en": "What I do before a talk, talking to the room as if to close friends, the watch, and looking people in the eye.",
+    "@tr": "Konuşmadan önce yaptıklarım, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat ve insanların gözüne bakmak."
   },
   "head": {
     "heading": {
       "@en": "The day and the stage",
       "@tr": "Konuşma günü ve sahne"
     },
-    "cmd": "git push"
+    "cmd": "git push",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "The day has come. This module is about the hours before the talk and the minutes on stage: what I do before I go on, how I think of the room, how I keep track of the time and where I look.",
+          "@tr": "Büyük gün geldi. Bu modül konuşmadan önceki saatleri ve sahnedeki dakikaları anlatıyor: çıkmadan önce ne yaptığımı, salonu nasıl düşündüğümü, zamanı nasıl takip ettiğimi ve nereye baktığımı."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "before-the-talk", "level": "beginner", "title": { "@en": "Before the talk", "@tr": "Konuşmadan önce" } },
-    { "id": "talk-to-close-friends", "level": "beginner", "title": { "@en": "As if to close friends", "@tr": "Yakın arkadaşlarınla konuşur gibi" } },
-    { "id": "the-watch-and-time", "level": "beginner", "title": { "@en": "The watch, and finishing on time", "@tr": "Saat ve zamanında bitirmek" } },
-    { "id": "eye-contact", "level": "beginner", "title": { "@en": "Eye contact", "@tr": "Göz teması" } }
+    {
+      "id": "before-the-talk",
+      "level": "beginner",
+      "title": {
+        "@en": "Before the talk",
+        "@tr": "Konuşmadan önce"
+      },
+      "principle": {
+        "@en": "Don't come tired. Go to the toilet beforehand, and don't load your head with too much.",
+        "@tr": "Yorgun gelme. Öncesinde tuvalete git, kafanı fazla yükleme."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In my 2017 talk I wrote for the time before a talk: don't come tired. Go to the toilet beforehand. Don't load your brain too much before the talk. Concentrate.",
+            "@tr": "2017'deki konuşmamda konuşmadan öncesi için şunları yazmıştım: yorgun gelme. Öncesinde tuvalete git. Konuşmadan önce beynini çok yükleme. Konsantre ol."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=10" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I get so excited that I need the toilet badly. So before a talk in person, I always go to the toilet, more than once. Out of excitement I don't drink water, and I go on with an empty stomach, because you never know what excitement will do.",
+            "@tr": "Heyecandan tuvaletim sıkışacak noktaya geliyorum. O yüzden yüz yüze sunumlarda öncesinde mutlaka bolca tuvalete gidiyorum. Heyecandan su içmiyorum ve kesinlikle aç karnına çıkıyorum, çünkü heyecanla ne olacağı belli olmaz."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2463s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I do it on purpose: so that I don't need the toilet on stage, and so that I don't feel heavy.",
+            "@tr": "Bunu bilerek yapıyorum: tuvaletim sıkışmasın, ağırlık çökmesin diye."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Mental Prep”, Chris Anderson advises drinking a third of a bottle of water five minutes before you go on, and eating something healthy an hour before, because an empty stomach can make anxiety worse. I do the opposite of both. The same page tells how Salman Khan drank his water too early and had to rush to the men's room just before his introduction, which is exactly what I want to avoid.",
+        "@tr": "Chris Anderson, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Mental Prep” bölümünde sahneye çıkmadan beş dakika önce bir şişe suyun üçte birini içmeyi öneriyor. Bir saat önce de sağlıklı bir şey yemeyi, çünkü aç karın kaygıyı artırabilirmiş. Ben ikisinin de tersini yapıyorum. Aynı sayfa suyunu erken içen Salman Khan'ın, tanıtımından hemen önce tuvalete koşmak zorunda kaldığını anlatıyor. Benim kaçındığım şey tam da bu."
+      },
+      "exercise": {
+        "@en": "Write the plan for the day of your next talk: when you wake up, what you eat and when, and what you do in the last half hour before you go on.",
+        "@tr": "Bir sonraki konuşmanın günü için bir plan yaz: kaçta uyanacaksın, ne zaman ne yiyeceksin, sahneye çıkmadan önceki son yarım saatte ne yapacaksın."
+      }
+    },
+    {
+      "id": "talk-to-close-friends",
+      "level": "beginner",
+      "title": {
+        "@en": "As if to close friends",
+        "@tr": "Yakın arkadaşlarınla konuşur gibi"
+      },
+      "principle": {
+        "@en": "Think of the room as friends who came to your home, not as people waiting to catch your mistakes.",
+        "@tr": "Salondakileri hatanı yakalamayı bekleyen insanlar olarak değil, evine gelmiş arkadaşların olarak düşün."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In my 2017 talk, one of the ways I wrote for dealing with stress: think as if you are talking to your close friends.",
+            "@tr": "2017'deki konuşmamda stresle başa çıkmak için yazdıklarımdan biri: yakın arkadaşlarınla konuşuyormuş gibi düşün."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=11" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Once the talk starts, the person in front of me is a friend visiting my home. I tell it the way I would tell a friend sitting with me at a café. The people in front of me are not people who know better than me, waiting for me to say something wrong. They are people who want to hear even the simplest thing from me. Thinking this way relaxes me a lot.",
+            "@tr": "Sunum başladığında karşımdaki artık evime ziyarete gelmiş arkadaşımdır. Kafede yanımda oturan bir arkadaşıma anlatır gibi anlatıyorum. Karşımdaki insanlar benden daha iyi bilen, yanlış söylememi bekleyen insanlar değil. En basit şeyi bile benden duymak isteyen insanlar. Böyle düşünmek beni çok rahatlatıyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2479s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Find “friends” in the audience. Early on in the talk, look out for faces that seem sympathetic.",
+          "@tr": "Dinleyicilerin arasında «arkadaşlar» bul. Konuşmanın başında sana sıcak bakan yüzleri ara."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Mental Prep”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Mental Prep” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Before your next talk, picture two friends who would enjoy the topic. Rehearse the opening once as if telling it to them across a café table.",
+        "@tr": "Bir sonraki konuşmandan önce bu konuyu dinlemekten keyif alacak iki arkadaşını düşün. Açılışı bir kez, onlara bir kafe masasında anlatır gibi prova et."
+      }
+    },
+    {
+      "id": "the-watch-and-time",
+      "level": "beginner",
+      "title": {
+        "@en": "The watch, and finishing on time",
+        "@tr": "Saat ve zamanında bitirmek"
+      },
+      "principle": {
+        "@en": "Look at your watch regularly, and finish on time.",
+        "@tr": "Saatine düzenli bak ve zamanında bitir."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "My first rule on timing in 2017: use your watch to check the timing.",
+            "@tr": "2017'de zamanlama için ilk kuralım: zamanlamayı kontrol etmek için saatini kullan."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "About every five minutes I look at my watch. I keep making this move. People may not have noticed, or maybe they have. I look to see where I am.",
+            "@tr": "Her beş dakikada bir falan saatime bakıyorum. Sürekli bu hareketi yapıyorum. İnsanlar fark etmemiş olabilir ya da fark etmişlerdir. Neredeyim acaba diye bakıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4563s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Overrunning the clock is stealing time from the speakers who follow you.",
+          "@tr": "Süreyi aşmak, senden sonra konuşacakların zamanını çalmaktır."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Run-Throughs”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Run-Throughs” bölümü"
+        },
+        "lang": "en"
+      },
+      "gap": {
+        "@en": "What I fear most has happened to me a few times: in the middle of a talk I had no idea which minute I was in, and caught myself wondering whether the talk had started at eleven. It is a nightmare.",
+        "@tr": "En çok korktuğum şey birkaç kez başıma geldi: konuşmanın ortasında kaçıncı dakikada olduğuma dair hiçbir fikrim yoktu. Sunum 11'de mi başlamıştı diye düşünürken buldum kendimi. Kâbustur."
+      },
+      "exercise": {
+        "@en": "Before your next talk, write the time you should reach three slides at. On stage, glance at your watch at each of them.",
+        "@tr": "Bir sonraki konuşmandan önce üç slayta hangi dakikada varman gerektiğini yaz. Sahnede her birinde saatine bir göz at."
+      }
+    },
+    {
+      "id": "eye-contact",
+      "level": "beginner",
+      "title": {
+        "@en": "Eye contact",
+        "@tr": "Göz teması"
+      },
+      "principle": {
+        "@en": "Look people in the eye while you talk.",
+        "@tr": "Konuşurken insanların gözüne bak."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2017 it was on my list of things to do: look at people's eyes while talking.",
+            "@tr": "2017'de yapılacaklar listemdeydi: konuşurken insanların gözüne bak."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=16" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In 2025 I wrote it for speakers coming from abroad too: people may drift away if you talk as if having a monologue with yourself. Look around, make eye contact and check whether people are still with you. That connection really matters.",
+            "@tr": "2025'te yurt dışından gelen konuşmacılar için de yazdım: kendi kendine monolog yapar gibi konuşursan insanlar kopabilir. Etrafına bak, göz teması kur ve insanların hâlâ seninle olup olmadığını kontrol et. O bağ gerçekten önemli."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I look into the eyes of the people in the room, but in a hazy way. I can't make out whom I'm looking at.",
+            "@tr": "Katılımcıların gözünün içine bakıyorum, ama puslu bir şekilde. Kime baktığımı anlayamıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "At TED, our number-one advice to speakers on the day of their talk is to make regular eye contact with members of the audience.",
+          "@tr": "TED'de konuşmacılara konuşma günü verdiğimiz bir numaralı tavsiye, dinleyicilerle düzenli olarak göz teması kurmaları."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Connection”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Connection” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "In your next rehearsal in front of people, look at a different part of the room with each new slide. Afterwards, ask them whether they felt you were talking to them.",
+        "@tr": "İnsanların önündeki bir sonraki provanda her yeni slaytta salonun başka bir yerine bak. Sonra onlara, kendileriyle konuştuğunu hissedip hissetmediklerini sor."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Don't come tired, and go to the toilet beforehand.",
+      "@tr": "Yorgun gelme, öncesinde tuvalete git."
+    },
+    {
+      "@en": "Talk to the room as if to close friends.",
+      "@tr": "Salona yakın arkadaşlarınla konuşur gibi konuş."
+    },
+    {
+      "@en": "Look at your watch every few minutes, and finish on time.",
+      "@tr": "Birkaç dakikada bir saatine bak, zamanında bitir."
+    },
+    {
+      "@en": "Look people in the eye.",
+      "@tr": "İnsanların gözüne bak."
+    }
   ]
 }

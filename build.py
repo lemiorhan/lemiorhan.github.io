@@ -758,10 +758,16 @@ def course_module(hub, path):
     return checked_module(Page(name, hub.load(name), hub.site, hub.lang, hub.drafts))
 
 
+def writing_links(sharing):
+    writing = {'sections': [s for s in sharing['sections'] if s.get('id') == 'writing']}
+    return {item['url']: item for b in blocks_in(writing, 'entries') for item in b['items']}
+
+
 def course_links(page):
     if page.lang not in _course_links:
         talks = Page('talks', page.load('talks'), page.site, page.lang)
-        _course_links[page.lang] = (talks.data['archive'], talk_links('recordings', talks), talk_links('decks', talks))
+        _course_links[page.lang] = (talks, talk_links('recordings', talks), talk_links('decks', talks),
+                                    writing_links(page.load('sharing')))
     return _course_links[page.lang]
 
 
@@ -783,12 +789,12 @@ def lesson_source(src, where, page, words):
     url = src.get('url')
     if sorted(src) != ['label', 'url'] or not isinstance(url, str):
         page.fail('{}: a "{}" source gives only "url"'.format(where, label))
-    archive, recordings, decks = course_links(page)
+    talks, recordings, decks, posts = course_links(page)
     at, slide = RECORDING_AT.fullmatch(url), DECK_SLIDE.fullmatch(url)
     if at and at.group(1) in recordings:
         year, ev = recordings[at.group(1)][0][:2]
-        spoken = ev['spoken']
-        mark = ' ({})'.format(text(archive['spoken'][spoken])) if spoken != page.lang else ''
+        spoken, spoken_label = event_spoken(ev, talks.data['archive'], talks)
+        mark = ' ({})'.format(text(spoken_label)) if spoken != page.lang else ''
         return '{}: <a href="{}" hreflang="{}">{}, {}, {}</a>{}'.format(
             name, attr(url), attr(spoken), page.marked(ev['name'], ev.get('lang')), year, clock(int(at.group(2))), mark)
     if slide and slide.group(1) in decks:
@@ -796,9 +802,14 @@ def lesson_source(src, where, page, words):
         title = page.marked(talk['title'], talk.get('lang')) if talk.get('title') else page.marked(ev['name'], ev.get('lang'))
         return '{}: <a href="{}">{}, {}, {}</a>'.format(
             name, attr(url), title, year, text(fill(words['slide'], n=slide.group(2))))
+    if url in posts:
+        post = posts[url]
+        ran = ('<time datetime="{}">{}</time>'.format(attr(post['date']), page.month_year(post['date'])) if post.get('date')
+               else text(post['kind']))
+        return '{}: <a href="{}">{}, {}</a>'.format(name, attr(url), page.marked(post['title'], post.get('lang')), ran)
     page.fail('{}: {} is neither the moment in a recording listed in content/talks.json, written '
               'https://www.youtube.com/watch?v=<id>&t=<seconds>s, nor a slide of a deck listed there, written '
-              '<deck URL>?slide=<n>'.format(where, url))
+              '<deck URL>?slide=<n>, nor a post listed in the "writing" section of content/sharing.json'.format(where, url))
 
 
 def lesson_quote(q, where, page, words):
@@ -1363,7 +1374,7 @@ def place_of(ev, archive, page):
             'point': point, 'label': label, 'flag': flag(code, page)}
 
 
-def spoken_badge(ev, archive, page):
+def event_spoken(ev, archive, page):
     if 'spoken' not in ev:
         page.fail('event {!r} needs "spoken", a language code such as "tr"'.format(ev['name']))
     code = ev['spoken']
@@ -1372,7 +1383,11 @@ def spoken_badge(ev, archive, page):
     label = archive.get('spoken', {}).get(code)
     if not label:
         page.fail('event {!r} is in language {!r}, which archive.spoken gives no label for'.format(ev['name'], code))
-    return '<span class="spoken">{}</span>'.format(text(label))
+    return code, label
+
+
+def spoken_badge(ev, archive, page):
+    return '<span class="spoken">{}</span>'.format(text(event_spoken(ev, archive, page)[1]))
 
 
 MAP_LEVELS = (3, 10)

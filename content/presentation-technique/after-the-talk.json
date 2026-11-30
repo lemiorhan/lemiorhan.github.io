@@ -4,20 +4,213 @@
     "@tr": "Konuşmadan sonra, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Sharing the deck and the video, asking for feedback, and giving a talk again to grow it.",
-    "@tr": "Slaytları ve videoyu paylaşmak, geri bildirim istemek ve bir konuşmayı yeniden yapıp büyütmek."
+    "@en": "Sharing the deck and the video, staying for the chats, asking people you trust for negative feedback, asking yourself what went wrong, and giving a talk again with something new in it.",
+    "@tr": "Slaytları ve videoyu paylaşmak, sohbete kalmak, güvendiğin insanlardan olumsuz geri bildirim istemek, kendine neyin ters gittiğini sormak ve bir konuşmayı içine yeni bir şey katarak yeniden yapmak."
   },
   "head": {
     "heading": {
       "@en": "After the talk",
       "@tr": "Konuşmadan sonra"
     },
-    "cmd": "git tag -a"
+    "cmd": "git tag -a",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "The talk is over, but the work isn't. This module is about what I do after a talk: what I share, whom I talk to, what I ask myself and how a talk grows when I give it again.",
+          "@tr": "Konuşma bitti, ama iş bitmedi. Bu modül konuşmadan sonra yaptıklarımı anlatıyor: neyi paylaştığımı, kiminle konuştuğumu, kendime ne sorduğumu ve bir konuşmanın yeniden yapıldığında nasıl büyüdüğünü."
+        }
+      }
+    ]
   },
   "lessons": [
-    { "id": "share-the-deck-and-video", "level": "beginner", "title": { "@en": "Share the deck and the video", "@tr": "Slaytları ve videoyu paylaş" } },
-    { "id": "stay-and-ask", "level": "beginner", "title": { "@en": "Stay for the chats, ask for negative feedback", "@tr": "Sohbete kal, olumsuz geri bildirim iste" } },
-    { "id": "ask-what-went-wrong", "level": "beginner", "title": { "@en": "Ask what went wrong", "@tr": "Neyin ters gittiğini sor" } },
-    { "id": "give-it-again", "level": "experienced", "title": { "@en": "Give a talk again and grow it", "@tr": "Konuşmayı yeniden yap ve büyüt" } }
+    {
+      "id": "share-the-deck-and-video",
+      "level": "beginner",
+      "title": {
+        "@en": "Share the deck and the video",
+        "@tr": "Slaytları ve videoyu paylaş"
+      },
+      "principle": {
+        "@en": "Share everything you presented, and tell people where to find it.",
+        "@tr": "Sunduğun her şeyi paylaş ve insanlara nerede bulacaklarını söyle."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "One of my 2017 rules for after the talk: share all the content you present.",
+            "@tr": "2017'de konuşma sonrası için yazdığım kurallardan biri: sunduğun bütün içeriği paylaş."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=24" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "At the end of a talk I say it out loud: if you have comments, please write to me. You can see my other slides on Speaker Deck, and if you search on YouTube you can find their videos too.",
+            "@tr": "Konuşmanın sonunda bunu yüksek sesle söylüyorum: yorumlarınız olursa lütfen bana yazın. Diğer slaytları Speaker Deck'te görebilirsiniz, YouTube'da aratırsanız videolarına da ulaşabilirsiniz."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=yQMG-bwFXUY&t=6593s" },
+            { "label": "said", "url": "https://www.youtube.com/watch?v=D3vVJWyBqn8&t=449s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The address of my slides is on the last slide too: speakerdeck.com/lemiorhan.",
+            "@tr": "Slaytlarımın adresi son slaytımda da duruyor: speakerdeck.com/lemiorhan."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=86" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Upload the deck of your last talk the same day, and put its address on the last slide of your next talk.",
+        "@tr": "Son konuşmanın slaytlarını aynı gün yükle. Adresini de bir sonraki konuşmanın son slaytına koy."
+      }
+    },
+    {
+      "id": "stay-and-ask",
+      "level": "beginner",
+      "title": {
+        "@en": "Stay for the chats, ask for negative feedback",
+        "@tr": "Sohbete kal, olumsuz geri bildirim iste"
+      },
+      "principle": {
+        "@en": "Stay around for the chats after your talk. Ask someone whose negative feedback you trust.",
+        "@tr": "Konuşmandan sonra sohbet için orada kal. Olumsuz geri bildirimine güvendiğin birine sor."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2017 I wrote for after the talk: always be available for chats after your talk. Ask feedback from someone whose negative feedback you trust. Anyone gives good feedback; collect the negative ones as well.",
+            "@tr": "2017'de konuşma sonrası için şunları yazmıştım: konuşmandan sonra sohbet için her zaman ulaşılabilir ol. Olumsuz geri bildirimine güvendiğin birinden geri bildirim iste. İyi geri bildirimi herkes verir, olumsuzları da topla."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=24" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In 2025 I wrote it for speakers coming from abroad too: not every audience is comfortable asking questions in public, and sometimes not taking questions is better. If you want to take questions, offer to chat after your talk instead.",
+            "@tr": "2025'te yurt dışından gelen konuşmacılar için de yazdım: her dinleyici herkesin önünde soru sormaktan rahat etmez, bazen soru almamak daha iyidir. Soru almak istiyorsan, onun yerine konuşmadan sonra sohbet etmeyi teklif et."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "After a talk I talk especially with one or two people on my team whose comments I trust.",
+            "@tr": "Sunumdan sonra özellikle ekibimden yorumlarına güvendiğim bir iki kişiyle konuşuyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before your next talk, choose one person whose criticism you trust. Ask them in advance to tell you, after the talk, the one thing that worked least.",
+        "@tr": "Bir sonraki konuşmandan önce eleştirisine güvendiğin bir kişi seç. Konuşmadan sonra en az işe yarayan tek şeyi söylemesini ondan önceden iste."
+      }
+    },
+    {
+      "id": "ask-what-went-wrong",
+      "level": "beginner",
+      "title": {
+        "@en": "Ask what went wrong",
+        "@tr": "Neyin ters gittiğini sor"
+      },
+      "principle": {
+        "@en": "After every talk, ask yourself what you did wrong. Try something new in the next one.",
+        "@tr": "Her konuşmadan sonra kendine neyi yanlış yaptığını sor. Bir sonrakinde yeni bir şey dene."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "After every talk I ask what I did wrong and what I can do better. What can I get the person in front of me to listen to? How can I give this message? How can I connect what I show on the screen with what I say? I try new things in every talk. Some work and some don't. I drop the ones that don't, and think harder about the ones that do.",
+            "@tr": "Her sunumumdan sonra neyi yanlış yaptığımı, neyi daha iyi yapabileceğimi soruyorum. Karşımdaki kişiye neyi dinletebilirim? Bu mesajı nasıl verebilirim? Ekranda gösterdiğimle sözle söylediğim arasındaki bağlantıyı nasıl kurabilirim? Her sunumumda yeni şeyler deniyorum. Bazıları tutuyor, bazıları tutmuyor. Tutmayanları eliyorum, tutanların üzerine biraz daha kafa yoruyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4047s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "The day after your talk, write three lines: what you did wrong, what you could have done better, and what you will try next time.",
+        "@tr": "Konuşmandan sonraki gün üç satır yaz: neyi yanlış yaptın, neyi daha iyi yapabilirdin, bir sonrakinde neyi deneyeceksin."
+      }
+    },
+    {
+      "id": "give-it-again",
+      "level": "experienced",
+      "title": {
+        "@en": "Give a talk again and grow it",
+        "@tr": "Konuşmayı yeniden yap ve büyüt"
+      },
+      "principle": {
+        "@en": "When you give a talk again, always add something new to it.",
+        "@tr": "Bir konuşmayı yeniden yaptığında ona her zaman yeni bir şey kat."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Always add new things to the talk you have, and improve it.",
+            "@tr": "Her zaman mevcut sunuma yeni şeyler kat, iyileştirmeler yap."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I gave Unlearn Unit Testing at DevFest Istanbul 2022 and again at DevFest İzmir 2025. In both, there is the moment where I say I regret what I taught about tests for years.",
+            "@tr": "Unlearn Unit Testing'i DevFest Istanbul 2022'de anlattım, DevFest İzmir 2025'te yeniden anlattım. İkisinde de testler hakkında yıllarca anlattıklarım için pişmanlığımı söylediğim an var."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=pjx06exON7g&t=848s" },
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=QzbSRiru4gg&t=1007s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The 2025 version has examples the 2022 one doesn't: a bank that answers in half a second on average and one day decides to answer in 60 seconds, and Kent Beck's newspaper answer to the question of how many tests to write.",
+            "@tr": "2025'teki versiyonda 2022'dekinde olmayan örnekler var: ortalama yarım saniyede cevap veren bir bankanın bir gün 60 saniyede cevap vermeye karar vermesi ve Kent Beck'in ne kadar test yazmalıyım sorusuna verdiği gazete cevabı."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=QzbSRiru4gg&t=678s" },
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=QzbSRiru4gg&t=793s" }
+          ]
+        }
+      ],
+      "changed": {
+        "@en": "In 2017 my list of things not to do said: never use exactly the same presentation twice. Today I do give a talk again, but never the same one: each time I add something new and improve it.",
+        "@tr": "2017'deki yapılmayacaklar listemde şu yazıyordu: aynı sunumu asla iki kez kullanma. Bugün bir konuşmayı yeniden yapıyorum, ama hiçbir zaman aynısını değil: her seferinde yeni bir şey katıyor, iyileştiriyorum."
+      },
+      "exercise": {
+        "@en": "Take a talk you have given before. Add one new example to it and cut one that didn't work.",
+        "@tr": "Daha önce yaptığın bir konuşmayı al. Ona yeni bir örnek ekle, işe yaramamış bir örneği çıkar."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Share the deck and the video, and say where they are.",
+      "@tr": "Slaytları ve videoyu paylaş, nerede olduklarını söyle."
+    },
+    {
+      "@en": "Stay for the chats, and ask someone you trust for the negative.",
+      "@tr": "Sohbete kal, güvendiğin birinden olumsuzu iste."
+    },
+    {
+      "@en": "Ask what went wrong, and try something new next time.",
+      "@tr": "Neyin ters gittiğini sor, bir dahakine yeni bir şey dene."
+    },
+    {
+      "@en": "Give a talk again, never the same way.",
+      "@tr": "Konuşmayı yeniden yap, ama hiçbir zaman aynı şekilde değil."
+    }
   ]
 }
