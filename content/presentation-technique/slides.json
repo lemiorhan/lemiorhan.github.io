@@ -4,8 +4,8 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, fonts you love, your name at the start and the end, and the good slides of others.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, âşık olduğun fontlar, başta ve sonda adın ve başkalarının iyi slaytları."
+    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, fonts you love, a tool you know inside out, your name at the start and the end, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, âşık olduğun fontlar, avucunun içi gibi bildiğin bir araç, başta ve sonda adın ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
@@ -303,6 +303,55 @@
       }
     },
     {
+      "id": "know-your-tool",
+      "level": "experienced",
+      "title": {
+        "@en": "Know your tool inside out",
+        "@tr": "Aracını avucunun içi gibi bil"
+      },
+      "principle": {
+        "@en": "Know the features of the tool you present with very well.",
+        "@tr": "Sunum için kullandığın aracın özelliklerini çok iyi bil."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Transition animations between slides are very impressive. If you learn Keynote's Magic Move well, you can build very sophisticated transitions.",
+            "@tr": "Slaytlar arası geçiş animasyonları çok etkileyici oluyor. Keynote'un Magic Move'unu iyi öğrenirsen çok sofistike geçişler oluşturabiliyorsun."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Of course I use other animations too; I don't use Magic Move all the time. Too much of anything does harm: pictures, text and animations alike.",
+            "@tr": "Tabii başka animasyonları da kullanıyorum, hep Magic Move kullanmıyorum. Çünkü resmin de, yazının da, animasyonların da fazlası zarar."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To know Keynote like the palm of my hand, I keep trying its new features and practising with them.",
+            "@tr": "Keynote'u avucumun içi gibi bilebilmek için sürekli yeni özelliklerini deniyorum ve çalışıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”, Tom Rielly says to avoid nearly all transitions. He likes only two: a plain cut, and a dissolve shorter than half a second. A transition, he writes, should never call attention to itself. That is where we part: I find transition animations very impressive, and I build them with Magic Move.",
+        "@tr": "Tom Rielly, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Visuals” bölümünde geçişlerin neredeyse hepsinden kaçınmanı söylüyor. Sadece iki geçişi seviyor: hiç geçiş olmadan doğrudan kesme ve yarım saniyeden kısa bir dissolve. Ona göre geçiş asla dikkati kendine çekmemeli. Burada ayrılıyoruz: ben geçiş animasyonlarını çok etkileyici buluyorum ve onları Magic Move ile kuruyorum."
+      },
+      "exercise": {
+        "@en": "Pick a feature of your presentation tool you have never tried, and build one slide with it this week. If you use Keynote, try Magic Move.",
+        "@tr": "Sunum aracında daha önce hiç denemediğin bir özellik seç ve bu hafta onunla bir slayt hazırla. Keynote kullanıyorsan Magic Move'u dene."
+      }
+    },
+    {
       "id": "your-name-at-the-start-and-end",
       "level": "beginner",
       "title": {
@@ -404,6 +453,10 @@
     {
       "@en": "Love your fonts. No system fonts, no PowerPoint.",
       "@tr": "Fontlarına âşık ol. Sistem fontu yok, PowerPoint yok."
+    },
+    {
+      "@en": "Know your presentation tool inside out, and keep trying its new features.",
+      "@tr": "Sunum aracını avucunun içi gibi bil, yeni özelliklerini denemeye devam et."
     },
     {
       "@en": "Your name on the first and the last slide only.",
