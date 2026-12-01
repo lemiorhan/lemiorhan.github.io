@@ -108,7 +108,7 @@
           "type": "quote",
           "text": {
             "@en": "In the beginner's mind there are many possibilities, but in the expert's there are few.",
-            "@tr": "Başlangıç zihninde pek çok olasılık vardır, uzmanınkinde ise çok az."
+            "@tr": "Yeni başlayanın zihninde pek çok olasılık vardır, uzmanınkinde ise çok az."
           },
           "caption": {
             "@en": "Shunryu Suzuki, “Zen Mind, Beginner's Mind”, 1970[^1]",
@@ -121,7 +121,7 @@
           "type": "p",
           "text": {
             "@en": "A few lines later Suzuki writes that the goal of practice is always to keep our beginner's mind[^1]. Unlearn asks for the same mind in software.",
-            "@tr": "Suzuki birkaç satır sonra “The goal of practice is always to keep our beginner's mind” (pratiğin amacı her zaman başlangıç zihnimizi korumaktır) diye yazıyor[^1]. Unlearn de yazılımda aynı zihni istiyor."
+            "@tr": "Suzuki birkaç satır sonra “The goal of practice is always to keep our beginner's mind” (pratiğin amacı her zaman yeni başlayanın zihnini korumaktır) diye yazıyor[^1]. Unlearn de yazılımda aynı zihni istiyor."
           }
         },
         {
