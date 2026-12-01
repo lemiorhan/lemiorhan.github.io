@@ -4,8 +4,8 @@
     "@tr": "Konuşmayı kurmak, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Building a talk from your notes: one message, a story, the level of the room, the length of the slot, a scenario, the opening and the close, a talk-show plan and slides you can stretch or skip.",
-    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı ve uzatılıp atlanabilen slaytlar."
+    "@en": "Building a talk from your notes: one message, a story, the level of the room, the length of the slot, a scenario, the opening and the close, a talk-show plan, slides you can stretch or skip, and going over the whole talk pass after pass.",
+    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı, uzatılıp atlanabilen slaytlar ve konuşmanın üzerinden tur tur geçmek."
   },
   "head": {
     "heading": {
@@ -481,6 +481,42 @@
         "@en": "Pick two slides in your talk: one you could talk about for five more minutes, one you could pass in a single sentence. Try both in rehearsal.",
         "@tr": "Konuşmanda iki slayt seç: biri gerekirse beş dakika daha konuşabileceğin, öbürü gerekirse tek cümleyle geçebileceğin. İkisini de provada dene."
       }
+    },
+    {
+      "id": "the-whole-first-then-passes",
+      "level": "beginner",
+      "title": {
+        "@en": "The whole first, then pass after pass",
+        "@tr": "Önce tamamı, sonra tur tur"
+      },
+      "principle": {
+        "@en": "Prepare your talk iteratively: build the whole of it first, then go over it again and again until it feels ready.",
+        "@tr": "Sunumu iteratif hazırla: önce tamamını kur, sonra hazır hissedene kadar üzerinden tekrar tekrar geç."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Work iteratively when you prepare a talk. Build the whole of it first. Then go over it and fix it. Then once more. Then once more. Until you feel fully ready.",
+            "@tr": "Sunum hazırlarken iteratif git. Önce tamamını oluştur. Sonra üzerinden geç ve düzelt. Sonra bir kez daha. Sonra bir kez daha. Ta ki tam olarak hazır hissedene dek."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I said it in 2023 too: even preparing the slides takes weeks, because I work on them iteratively, again and again.",
+            "@tr": "2023'te de söylemiştim: slaytları hazırlamam bile haftalar sürüyor, çünkü üzerlerinde iteratif olarak tekrar tekrar çalışıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=rLR9bdSc1AE&t=197s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Build a first version of your talk from start to end, rough as it is, without getting stuck on any one slide. Then go over it, and after each pass write one line on what you fixed. When a pass finds nothing to fix, you are close to ready.",
+        "@tr": "Konuşmanın ilk hâlini, kaba da olsa, baştan sona çıkar. Tek bir slayta takılma. Sonra üzerinden geç ve her turdan sonra neyi düzelttiğini bir satırla yaz. Bir tur düzeltecek bir şey bulamıyorsa hazır olmaya yakınsın."
+      }
     }
   ],
   "summary": [
@@ -523,6 +559,10 @@
     {
       "@en": "Put in slides you can stretch and slides you can move through quickly.",
       "@tr": "Uzatabileceğin ve hızla geçebileceğin slaytlar koy."
+    },
+    {
+      "@en": "Build the whole talk first, then go over it until it feels ready.",
+      "@tr": "Önce konuşmanın tamamını kur, sonra hazır hissedene kadar üzerinden geç."
     }
   ]
 }
