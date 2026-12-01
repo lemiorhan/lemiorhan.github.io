@@ -3875,21 +3875,17 @@ class BuiltSite(unittest.TestCase):
         self.assertEqual(hub, marks)
 
     def test_a_source_names_the_recording_or_the_slide_and_marks_a_recording_in_another_language(self):
-        sources = {p.find(lambda n: n.tag == 'a')[0].attrs['href'] if p.find(lambda n: n.tag == 'a') else None: p
+        sources = {p.find(lambda n: n.tag == 'a')[0].attrs['href']: p
                    for p in self.trees[self.COURSE + '/shaping-the-talk'].find(has_class('lesson-sources'))}
-        said, told = {'en': ('Said or written by me', 'Told in the interview, Nov 2026'),
-                      'tr': ('Söyledim ya da yazdım', 'Görüşmede anlattım, Kas 2026')}[self.lang]
         turkish = {'en': ' (Turkish)', 'tr': ''}[self.lang]
         slide = {'en': 'slide 12', 'tr': 'slayt 12'}[self.lang]
         recording = sources['https://www.youtube.com/watch?v=0c3WJuUIypo&t=4302s']
-        self.assertEqual(recording.all_text(), '{}: Tütsü Sektör, 2024, 1:11:42{}'.format(said, turkish))
+        self.assertEqual(recording.all_text(), 'Tütsü Sektör, 2024, 1:11:42{}'.format(turkish))
         self.assertEqual(recording.find(lambda n: n.tag == 'a')[0].attrs.get('hreflang'), 'tr')
         self.assertEqual(sources['https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2430s'].all_text(),
-                         '{}: Junior Bile Değil #7, 2021, 40:30{}'.format(said, turkish))
+                         'Junior Bile Değil #7, 2021, 40:30{}'.format(turkish))
         self.assertEqual(sources['https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12'].all_text(),
-                         "{}: Lemi's Way About Preparing and Presenting Talks, 2017, {}".format(said, slide))
-        self.assertEqual(sources[None].all_text(), told)
-        self.assertEqual([t.attrs.get('datetime') for t in sources[None].find(lambda n: n.tag == 'time')], ['2026-11-29'])
+                         "Lemi's Way About Preparing and Presenting Talks, 2017, {}".format(slide))
 
     def test_a_lesson_quote_is_marked_as_a_translation_only_on_a_page_in_another_language(self):
         modules, words, data = self.course()
@@ -3959,7 +3955,14 @@ class BuiltSite(unittest.TestCase):
 
     def test_a_written_lesson_shows_its_number_principle_practice_and_notes_in_order(self):
         modules, words, data, trees = self.drafted_course()
-        kinds, planned = set(), 0
+        kinds, planned, unlinked, mixed, several = set(), 0, 0, 0, 0
+
+        def source_line(p):
+            links = p.find(lambda n: n.tag == 'a')
+            pieces = p.all_text().split('; ')
+            lined_up = len(pieces) == len(links) and all(piece.startswith(a.all_text()) for piece, a in zip(pieces, links))
+            return [a.attrs['href'] for a in links], lined_up
+
         for n, m in enumerate(modules, 1):
             tree = trees[self.COURSE + '/' + m]
             for i, lesson in enumerate(data[m]['lessons'], 1):
@@ -3971,11 +3974,17 @@ class BuiltSite(unittest.TestCase):
                     self.assertEqual(parts, [], lesson['id'])
                     planned += 1
                     continue
-                paragraphs = [(p.attrs.get('class'), None if p.attrs.get('class') == 'lesson-sources' else p.all_text())
+                paragraphs = [(p.attrs.get('class'), source_line(p) if p.attrs.get('class') == 'lesson-sources' else p.all_text())
                               for p in parts if p.tag == 'p']
                 want = [('lesson-principle', plain(lesson['principle']))]
                 for item in lesson['practice']:
-                    want += [(None, plain(item['text'])), ('lesson-sources', None)]
+                    want.append((None, plain(item['text'])))
+                    urls = [s['url'] for s in item['sources'] if s['label'] != 'told']
+                    if urls:
+                        want.append(('lesson-sources', (urls, True)))
+                    unlinked += not urls
+                    mixed += bool(urls) and len(urls) < len(item['sources'])
+                    several += len(urls) > 1
                 self.assertEqual(paragraphs, want, lesson['id'])
                 notes = [(c.tag, c.classes(), c.find(lambda x: x.tag == 'h3')[0].all_text(), c.find(lambda x: x.tag == 'p')[0].all_text())
                          for c in parts if 'lesson-note' in c.classes()]
@@ -3984,6 +3993,9 @@ class BuiltSite(unittest.TestCase):
                 kinds |= {k for k in ('book', 'changed', 'gap', 'exercise') if k in lesson}
         self.assertLessEqual({'book', 'gap', 'exercise'}, kinds)
         self.assertGreater(planned, 0)
+        self.assertGreater(unlinked, 0)
+        self.assertGreater(mixed, 0)
+        self.assertGreater(several, 0)
 
     def test_a_lesson_shows_the_same_level_and_reading_time_in_its_head_the_module_list_and_the_hub(self):
         modules, words, data = self.course()
@@ -4000,9 +4012,9 @@ class BuiltSite(unittest.TestCase):
             self.assertEqual([li.find(has_class('meta'))[0].all_text() for li in items], metas, m)
             heads += metas
         self.assertEqual(hub, heads)
-        one_message = {'en': 'Beginner · 2 min read', 'tr': 'Başlangıç · 1 dk okuma'}[self.lang]
-        section, = [s for s in self.trees[self.COURSE + '/shaping-the-talk'].find(has_class('lesson')) if s.attrs['id'] == 'one-message']
-        self.assertEqual(section.find(has_class('lesson-meta'))[0].all_text(), one_message)
+        before_the_talk = {'en': 'Beginner · 2 min read', 'tr': 'Başlangıç · 1 dk okuma'}[self.lang]
+        section, = [s for s in self.trees[self.COURSE + '/on-the-day'].find(has_class('lesson')) if s.attrs['id'] == 'before-the-talk']
+        self.assertEqual(section.find(has_class('lesson-meta'))[0].all_text(), before_the_talk)
 
     def test_the_hub_names_each_module_with_its_number_heading_and_description(self):
         modules, words, data = self.course()

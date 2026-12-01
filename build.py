@@ -704,7 +704,7 @@ LESSON_KEYS = ('id', 'title', 'level', 'principle', 'practice', 'quote', 'book',
 LESSON_NOTES = ('book', 'changed', 'gap', 'exercise')
 PLANNED = ('id', 'level', 'title')
 COURSE_TEMPLATES = ('lesson', 'module', 'minutes', 'slide')
-COURSE_WORDS = COURSE_LEVELS + SOURCE_LABELS + LESSON_NOTES + COURSE_TEMPLATES + (
+COURSE_WORDS = COURSE_LEVELS + LESSON_NOTES + COURSE_TEMPLATES + (
     'contents', 'summary', 'pager', 'previous', 'next', 'done', 'planned')
 READING_WORDS_PER_MINUTE = 200
 RECORDING_AT = re.compile(r'https://www\.youtube\.com/watch\?v=([\w-]{11})&t=(\d+)s')
@@ -780,12 +780,11 @@ def lesson_source(src, where, page, words):
     label = src.get('label') if isinstance(src, dict) else None
     if label not in SOURCE_LABELS:
         page.fail('{}: every source needs a "label", one of {}'.format(where, ', '.join(SOURCE_LABELS)))
-    name = '<span class="source-label">{}</span>'.format(text(words[label]))
     if label == 'told':
         if sorted(src) != ['date', 'label'] or not iso_day(src['date']):
             page.fail('{}: a "told" source gives only "date", the YYYY-MM-DD day of the interview it was told in; '
                       'the interview has no link'.format(where))
-        return '{}, <time datetime="{}">{}</time>'.format(name, attr(src['date']), text(page.month_year(src['date'])))
+        return None
     url = src.get('url')
     if sorted(src) != ['label', 'url'] or not isinstance(url, str):
         page.fail('{}: a "{}" source gives only "url"'.format(where, label))
@@ -795,20 +794,19 @@ def lesson_source(src, where, page, words):
         year, ev = recordings[at.group(1)][0][:2]
         spoken, spoken_label = event_spoken(ev, talks.data['archive'], talks)
         mark = ' ({})'.format(text(spoken_label)) if spoken != page.lang else ''
-        return '{}: <a href="{}" hreflang="{}">{}, {}, {}</a>{}'.format(
-            name, attr(url), attr(spoken), page.marked(ev['name'], ev.get('lang')), year, clock(int(at.group(2))), mark)
+        return '<a href="{}" hreflang="{}">{}, {}, {}</a>{}'.format(
+            attr(url), attr(spoken), page.marked(ev['name'], ev.get('lang')), year, clock(int(at.group(2))), mark)
     if slide and slide.group(1) in decks:
         year, ev, talk = decks[slide.group(1)][0][:3]
         title = page.marked(talk['title'], talk.get('lang')) if talk.get('title') else page.marked(ev['name'], ev.get('lang'))
-        return '{}: <a href="{}">{}, {}, {}</a>'.format(
-            name, attr(url), title, year, text(fill(words['slide'], n=slide.group(2))))
+        return '<a href="{}">{}, {}, {}</a>'.format(attr(url), title, year, text(fill(words['slide'], n=slide.group(2))))
     if url in posts:
         if label == 'seen':
             page.fail('{}: {} is a post; a "seen" source links what a recording or a slide shows'.format(where, url))
         post = posts[url]
         ran = ('<time datetime="{}">{}</time>'.format(attr(post['date']), page.month_year(post['date'])) if post.get('date')
                else text(post['kind']))
-        return '{}: <a href="{}">{}, {}</a>'.format(name, attr(url), page.marked(post['title'], post.get('lang')), ran)
+        return '<a href="{}">{}, {}</a>'.format(attr(url), page.marked(post['title'], post.get('lang')), ran)
     page.fail('{}: {} is neither the moment in a recording listed in content/talks.json, written '
               'https://www.youtube.com/watch?v=<id>&t=<seconds>s, nor a slide of a deck listed there, written '
               '<deck URL>?slide=<n>, nor a post listed in the "writing" section of content/sharing.json'.format(where, url))
@@ -842,10 +840,12 @@ def lesson_body(lesson, where, page, words):
         at = '{}, practice {}'.format(where, i)
         if (not isinstance(item, dict) or sorted(item) != ['sources', 'text'] or not isinstance(item['text'], str)
                 or not item['text'] or not isinstance(item['sources'], list) or not item['sources']):
-            page.fail('{}: says what I do as "text" with its "sources", at least one, so that every claim shows '
+            page.fail('{}: says what I do as "text" with its "sources", at least one, so that every claim records '
                       'where it comes from'.format(at))
         out.append('<p>{}</p>'.format(inline(item['text'], page)))
-        out.append('<p class="lesson-sources">{}</p>'.format('; '.join(lesson_source(s, at, page, words) for s in item['sources'])))
+        links = [link for link in (lesson_source(s, at, page, words) for s in item['sources']) if link]
+        if links:
+            out.append('<p class="lesson-sources">{}</p>'.format('; '.join(links)))
     if 'quote' in lesson:
         out += lesson_quote(lesson['quote'], where, page, words)
     for kind in LESSON_NOTES:

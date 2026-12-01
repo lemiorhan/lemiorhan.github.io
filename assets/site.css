@@ -1722,7 +1722,6 @@ a:hover { text-decoration-color: var(--accent); }
 }
 .lesson-sources { margin: -0.4rem 0 1.5rem; font-size: 0.9rem; color: var(--ink-soft); }
 .lesson-sources a { color: var(--ink); }
-.source-label { font-weight: 650; }
 
 .lesson-note { margin: 2rem 0 0; padding-left: clamp(1rem, 3vw, 1.5rem); border-left: 3px solid var(--rule); }
 .lesson-note h3 { margin: 0 0 0.4rem; font-size: 1rem; font-weight: 700; }
