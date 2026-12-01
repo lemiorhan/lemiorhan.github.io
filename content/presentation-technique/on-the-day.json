@@ -185,8 +185,8 @@
         },
         {
           "text": {
-            "@en": "Time management matters a lot. You must keep track of the time. Decide beforehand which minute you should be at on which slide. Then you can choose to speed up or to slow down.",
-            "@tr": "Zaman yönetimi çok önemli. Saati mutlaka takip etmelisin. Hangi slaytta kaçıncı dakikada olman gerektiğini önceden belirlemelisin. Böylece hızlanmayı ya da yavaşlamayı seçebilirsin."
+            "@en": "Time management matters a lot. You must keep track of the time. Decide beforehand which minute you should be at on which slide. Then you can choose to speed up or to slow down. There are no page numbers on my slides: while you prepare, Keynote shows you the number of each slide.",
+            "@tr": "Zaman yönetimi çok önemli. Saati mutlaka takip etmelisin. Hangi slaytta kaçıncı dakikada olman gerektiğini önceden belirlemelisin. Böylece hızlanmayı ya da yavaşlamayı seçebilirsin. Slaytlarımda sayfa numarası yok: slaytın kaçıncı slayt olduğunu Keynote'ta hazırlanırken görebiliyorsun."
           },
           "sources": [
             { "label": "told", "date": "2026-12-01" }
