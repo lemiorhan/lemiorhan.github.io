@@ -395,12 +395,12 @@
       "id": "your-name-at-the-start-and-end",
       "level": "beginner",
       "title": {
-        "@en": "Your name at the start and the end",
-        "@tr": "Adın başta ve sonda"
+        "@en": "Your name at the start and the end, only the topic in between",
+        "@tr": "Adın başta ve sonda, arada sadece konu"
       },
       "principle": {
-        "@en": "Write your name on the first and the last slide. The slides in between belong to the topic.",
-        "@tr": "Adını ilk ve son slayta yaz. Aradaki slaytlar konuya ait."
+        "@en": "Write your name on the first and the last slide. The slides in between belong to the topic: don't put a common header, footer or page number on them.",
+        "@tr": "Adını ilk ve son slayta yaz. Aradaki slaytlar konuya ait: onlara ortak bir header, footer ya da sayfa numarası koyma."
       },
       "practice": [
         {
@@ -421,6 +421,15 @@
             { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=1" },
             { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=86" }
           ]
+        },
+        {
+          "text": {
+            "@en": "Don't put a common header, footer, page number, confidentiality notice, company or employee name and the like on every slide. It gives the talk the air of documentation.",
+            "@tr": "Her slaytta ortak bir header, footer, sayfa numarası, gizlilik metni, şirket ya da çalışan ismi gibi şeyler ekleme. Sunuma dökümantasyon havası katar."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
         }
       ],
       "book": {
@@ -428,8 +437,8 @@
         "@tr": "Serdar Kuzuloğlu [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} yazısında (17 Şubat 2011) sunumun başına ve sonuna adının, e-posta adresinin ve varsa web sitenin yazdığı bir slayt koymayı öneriyor. Kendini tanıtırken, soruları alırken ya da sahneden inerken o slayt ekranda kalsın diyor. Ben sadece adımı yazıyorum."
       },
       "exercise": {
-        "@en": "Open your deck. Is your name on the first and the last slide? Take it off the slides in between.",
-        "@tr": "Deck'ini aç. Adın ilk ve son slaytta var mı? Aradaki slaytlardan kaldır."
+        "@en": "Open your deck. Is your name on the first and the last slide? Take your name, the header, the footer and the page number off the slides in between.",
+        "@tr": "Deck'ini aç. Adın ilk ve son slaytta var mı? Aradaki slaytlardan adını, header'ı, footer'ı ve sayfa numarasını kaldır."
       }
     },
     {
@@ -503,8 +512,8 @@
       "@tr": "Sunum aracını avucunun içi gibi bil, yeni özelliklerini denemeye devam et."
     },
     {
-      "@en": "Your name on the first and the last slide only.",
-      "@tr": "Adın sadece ilk ve son slaytta."
+      "@en": "Your name on the first and the last slide only. No header, footer or page number in between.",
+      "@tr": "Adın sadece ilk ve son slaytta. Aradakilerde header, footer, sayfa numarası yok."
     },
     {
       "@en": "Keep looking at good slides by others, and take notes.",
