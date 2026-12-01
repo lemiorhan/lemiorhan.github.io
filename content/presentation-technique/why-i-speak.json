@@ -4,8 +4,8 @@
     "@tr": "Neden konuşuyorum, korkuyla nasıl yaşıyorum, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Why I go on stage, how I broke my stage fright, why I don't tell the room I am nervous and what a speaker is not there to prove.",
-    "@tr": "Neden sahneye çıkıyorum, sahne korkumu nasıl kırdım, heyecanımı neden salona söylemiyorum ve bir konuşmacı orada neyi kanıtlamak için bulunmuyor."
+    "@en": "Why I go on stage, how speaking brings me people, how I broke my stage fright, why I don't tell the room I am nervous, what a speaker is not there to prove, and why I stay humble on stage.",
+    "@tr": "Neden sahneye çıkıyorum, konuşmak beni insanlarla nasıl tanıştırıyor, sahne korkumu nasıl kırdım, heyecanımı neden salona söylemiyorum, bir konuşmacı orada neyi kanıtlamak için bulunmuyor ve sahnede neden alçak gönüllü kalıyorum."
   },
   "head": {
     "heading": {
@@ -128,6 +128,51 @@
       "exercise": {
         "@en": "Write in one sentence why you want to give this talk. If the sentence is about you, rewrite it so that it is about the people listening.",
         "@tr": "Bu konuşmayı neden yapmak istediğini tek bir cümleyle yaz. Cümle senin hakkındaysa, dinleyenler hakkında olacak şekilde yeniden yaz."
+      }
+    },
+    {
+      "id": "you-tell-and-they-tell-you",
+      "level": "beginner",
+      "title": {
+        "@en": "You tell, and they tell you",
+        "@tr": "Sen anlattıkça sana da anlatırlar"
+      },
+      "principle": {
+        "@en": "Speaking brings you people. When you tell, others tell you too, and your network grows as never before.",
+        "@tr": "Konuşmak seni insanlarla tanıştırır. Sen anlattığında başkaları da sana anlatır ve network'ün hiç olmadığı kadar genişler."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "One of the benefits of giving talks is meeting people. When you tell, others will tell you too. Your network grows as never before.",
+            "@tr": "Konuşma yapmanın faydalarından biri de insanlarla tanışmak. Sen anlattığında başkaları da sana anlatacaktır. Network'ün hiç olmadığı kadar genişler."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "For a while I worked a lot in communities. Listening to what people told there, being together at those events, in that networking, motivated me enormously.",
+            "@tr": "Bir dönem topluluklarda çok çalıştım. Topluluklarda insanların anlattıklarını dinlemek, o etkinlikte, o networking ortamında beraber bulunmak beni inanılmaz motive etti."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4951s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "When the pandemic came, we did not move the Software Craftsmanship Turkey events online. What matters most at those events is meeting face to face: talking and getting to know each other before, during and after the event. How people talk with each other and with the speaker is very valuable to us.",
+            "@tr": "Pandemi gelince Software Craftsmanship Turkey etkinliklerini online yapmadık. Bu etkinliklerin en büyük özelliği yüz yüze bir network: etkinlik öncesinde, arasında ve sonrasında tartışmak, tanışmak. İnsanların birbiriyle ve konuşmacıyla iletişimi bizim için çok değerli."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=9SxmASl_Wpc&t=4625s" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "After your next talk, write down the names of the people who come to talk to you and what they told you. Within a week, write to one of them and carry the conversation on.",
+        "@tr": "Bir sonraki konuşmandan sonra seninle konuşmaya gelenlerin adını ve sana ne anlattıklarını not al. Bir hafta içinde birine yaz ve sohbeti sürdür."
       }
     },
     {
@@ -315,6 +360,64 @@
       }
     },
     {
+      "id": "humble-on-stage",
+      "level": "beginner",
+      "title": {
+        "@en": "Humble on stage",
+        "@tr": "Sahnede alçak gönüllü ol"
+      },
+      "principle": {
+        "@en": "Be humble on stage. Let people feel that you can make mistakes and that this is normal. That is not the same as telling the room you are nervous.",
+        "@tr": "Sahnede alçak gönüllü ol. Hata yapabileceğini ve bunun normal olduğunu hissettir. Bu, heyecanını salona söylemek demek değil."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "When you tell people something on stage, you need to be humble. You should let them feel that you can make mistakes and that this is normal. Otherwise you look down on everyone, and that shows at once. They may take you for a stuck-up snob.",
+            "@tr": "İnsanların önünde sahnede bir şey anlatırken alçak gönüllü olman gerekir. Hata yapabileceğini ve bunun normal olduğunu hissettirmelisin. Yoksa herkese üstten bakmış olursun ve bu hemen anlaşılır. Seni burnu büyük bir züppe zannedebilirler."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In my GrowIT Conference 2018 talk, when I came to commit messages, I said the audience must have seen the best practices in the talk of the hour before. I gave my own suggestion only as a humble piece of advice.",
+            "@tr": "GrowIT Conference 2018'deki konuşmamda commit mesajlarına gelince, en iyi uygulamaları bir önceki saatteki sunumda görmüş olmaları gerektiğini söyledim. Kendi önerimi de sadece mütevazı bir tavsiye olarak verdim."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=X3QZ_nY5ufU&t=1963s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In Unlearn Unit Testing I say on stage that I regret what I taught about tests for years.",
+            "@tr": "Unlearn Unit Testing'de testler hakkında yıllarca anlattıklarım için pişman olduğumu sahnede söylüyorum."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=pjx06exON7g&t=848s" },
+            { "label": "seen", "url": "https://www.youtube.com/watch?v=QzbSRiru4gg&t=1007s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "They sound condescending or full of themselves, and the audience shuts down.",
+          "@tr": "Küçümseyici ya da kendini beğenmiş konuşurlar ve dinleyici kendini kapatır."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "“How to Give a Killer Presentation”, Harvard Business Review, June 2013",
+          "@tr": "“How to Give a Killer Presentation”, Harvard Business Review, Haziran 2013"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Find a moment in your talk where you were wrong or changed your mind, and tell the room about it. Then read your slides and take out words that can make the audience feel small, such as “everyone knows”, “it's simple” or “obviously”.",
+        "@tr": "Konuşmanda yanıldığın ya da fikrini değiştirdiğin bir anı bul ve salona anlat. Sonra slaytlarını oku ve dinleyiciyi küçük düşürebilecek ifadeleri çıkar: «herkes bilir», «çok basit», «tabii ki» gibi."
+      }
+    },
+    {
       "id": "dont-announce-your-nerves",
       "level": "beginner",
       "title": {
@@ -401,6 +504,10 @@
       "@tr": "Neden konuştuğunu bil. Benimki iz bırakmak."
     },
     {
+      "@en": "When you tell, others tell you too, and your network grows.",
+      "@tr": "Sen anlattıkça sana da anlatırlar, network'ün genişler."
+    },
+    {
       "@en": "Stage fright is everyone's fear, and it breaks when you go at it.",
       "@tr": "Sahne korkusu herkesin korkusu. Üstüne gidince kırılır."
     },
@@ -411,6 +518,10 @@
     {
       "@en": "Nobody came to hear how well you know the subject.",
       "@tr": "Kimse konuyu ne kadar iyi bildiğini duymaya gelmedi."
+    },
+    {
+      "@en": "Be humble on stage, and let people feel you can make mistakes.",
+      "@tr": "Sahnede alçak gönüllü ol, hata yapabileceğini hissettir."
     },
     {
       "@en": "Being nervous is normal. Don't tell the room.",
