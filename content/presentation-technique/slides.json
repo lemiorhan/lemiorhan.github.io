@@ -4,8 +4,8 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, fonts you love, a tool you know inside out, your name at the start and the end, and the good slides of others.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, âşık olduğun fontlar, avucunun içi gibi bildiğin bir araç, başta ve sonda adın ve başkalarının iyi slaytları."
+    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, curiosity instead of an agenda, fonts you love, a tool you know inside out, your name at the start and the end, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, avucunun içi gibi bildiğin bir araç, başta ve sonda adın ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
@@ -250,6 +250,46 @@
       }
     },
     {
+      "id": "no-agenda-slide",
+      "level": "beginner",
+      "title": {
+        "@en": "No agenda slide",
+        "@tr": "Ajanda slaytı yok"
+      },
+      "principle": {
+        "@en": "Don't put up an agenda or a table of contents. Let every slide make people curious about the next.",
+        "@tr": "Ajanda ya da içindekiler slaytı koyma. Her slayt bir sonrakine merak uyandırsın."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Don't add a slide that looks like an agenda or a table of contents. If you do, people feel they are about to listen to a technical document and start getting bored at the very beginning.",
+            "@tr": "Ajanda ya da içindekiler tadında bir slayt ekleme. Eklersen insanlar bir teknik döküman dinleyecekleri hissine kapılıp en başta sıkılmaya başlarlar."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "On every slide you need to make people curious about the next one. Those who come should know the topic, but not what they will meet in the talk.",
+            "@tr": "Her slaytta bir sonrakine merak uyandırman gerekli. Gelenler konuyu bilmeli ama konuşmada ne ile karşılaşacaklarını bilmemeli."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Open and Close”, Chris Anderson writes that even when you tease, you should show where you are going: you don't have to show the shark, but people need to know it is coming. Every talk, he says, needs a map. That is where we part: I don't give that map with an agenda slide. Those who come know the topic, but not what they will meet in the talk.",
+        "@tr": "Chris Anderson, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Open and Close” bölümünde, merak uyandırırken bile nereye gittiğini göstermen gerektiğini yazıyor: köpekbalığını göstermek zorunda değilsin ama geldiğini bilmeliler. Ona göre her konuşmanın bir haritası olmalı. Burada ayrılıyoruz: ben o haritayı bir ajanda slaytıyla vermiyorum. Gelenler konuyu bilir ama konuşmada ne ile karşılaşacaklarını bilmez."
+      },
+      "exercise": {
+        "@en": "If your talk has an agenda slide, delete it. Then go through your slides in order and ask of each one what makes people curious about the next.",
+        "@tr": "Konuşmanda bir ajanda slaytı varsa sil. Sonra slaytlarını sırayla geç ve her birinde kendine sor: bu slayt bir sonrakine nasıl merak uyandırıyor?"
+      }
+    },
+    {
       "id": "fonts-and-pixels",
       "level": "experienced",
       "title": {
@@ -449,6 +489,10 @@
     {
       "@en": "The question on one slide, its answer on the next.",
       "@tr": "Soru bir slaytta, cevabı bir sonrakinde."
+    },
+    {
+      "@en": "No agenda slide. Every slide makes people curious about the next.",
+      "@tr": "Ajanda slaytı yok. Her slayt bir sonrakine merak uyandırsın."
     },
     {
       "@en": "Love your fonts. No system fonts, no PowerPoint.",
