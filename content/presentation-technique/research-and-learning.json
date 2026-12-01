@@ -4,8 +4,8 @@
     "@tr": "Araştırmak ve öğrenmek, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Explaining to learn, the literature first, reading the other side and the original authors, months of notes and a mind map, cutting hard, collecting stories, the nights a talk takes and checking what AI gives you.",
-    "@tr": "Öğrenmek için anlatmak, önce literatür, karşı tarafı ve asıl yazarları okumak, aylarca not ve zihin haritası, acımadan kesmek, hikâye biriktirmek, bir konuşmanın aldığı geceler ve yapay zekânın verdiğini kontrol etmek."
+    "@en": "Explaining to learn, the literature first, refreshing the fundamentals, reading the other side and the original authors, months of notes and a mind map, cutting hard, collecting stories, the nights a talk takes and checking what AI gives you.",
+    "@tr": "Öğrenmek için anlatmak, önce literatür, temelleri tazelemek, karşı tarafı ve asıl yazarları okumak, aylarca not ve zihin haritası, acımadan kesmek, hikâye biriktirmek, bir konuşmanın aldığı geceler ve yapay zekânın verdiğini kontrol etmek."
   },
   "head": {
     "heading": {
@@ -104,6 +104,33 @@
       "exercise": {
         "@en": "Make a reading list for your talk's subject: books, conference talks, podcasts. This week, finish only one item on it.",
         "@tr": "Konuşmanın konusu için bir okuma listesi çıkar: kitaplar, konferans konuşmaları, podcast'ler. Bu hafta listeden sadece birini bitir."
+      }
+    },
+    {
+      "id": "refresh-the-fundamentals",
+      "level": "experienced",
+      "title": {
+        "@en": "Refresh the fundamentals",
+        "@tr": "Temelleri tazele"
+      },
+      "principle": {
+        "@en": "Even if you are an expert on your subject, read its most basic concepts again.",
+        "@tr": "Anlatacağın konuda uzman olsan bile en temel kavramları yeniden oku."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Even if you are an expert on the subject you will talk about, read the most basic concepts again and refresh what you know. A good speaker is one who knows the basic concepts very well.",
+            "@tr": "Anlatacağın konuda uzman olsan bile en temel kavramları yeniden oku ve bilgini tazele. İyi bir anlatıcı, temel kavramları çok iyi bilenlerden oluyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Write down three basic concepts your talk rests on. Try to explain each in two sentences to someone who has never heard of it. Read the one you stumble on again.",
+        "@tr": "Konuşmanın dayandığı üç temel kavramı yaz. Her birini, onu hiç duymamış birine iki cümleyle anlatmayı dene. Takıldığın kavramı yeniden oku."
       }
     },
     {
@@ -406,6 +433,10 @@
     {
       "@en": "Gather the literature first. Start slow, start early.",
       "@tr": "Önce literatürü topla. Yavaş başla, erken başla."
+    },
+    {
+      "@en": "Even as an expert, read the basic concepts again.",
+      "@tr": "Uzman olsan bile temel kavramları yeniden oku."
     },
     {
       "@en": "Read those who say the opposite of what you believe.",
