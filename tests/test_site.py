@@ -1475,7 +1475,7 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr)
             pages = {}
             for lang in LANGS:
-                with open(os.path.join(tmp, 'out', lang_dir(lang), self.COURSE, 'after-the-talk', 'index.html'), encoding='utf-8') as f:
+                with open(os.path.join(tmp, 'out', lang_dir(lang), self.COURSE, 'questions-and-mishaps', 'index.html'), encoding='utf-8') as f:
                     pages[lang] = f.read()
         for lang, month in (('en', 'Oct 2025'), ('tr', 'Eki 2025')):
             with self.subTest(lang=lang):

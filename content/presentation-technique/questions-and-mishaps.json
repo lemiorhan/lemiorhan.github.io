@@ -4,8 +4,8 @@
     "@tr": "Sorular, troller ve aksilikler, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Getting ready for the questions you may be asked, the shape of an answer, dealing with trolls, the things that will go wrong on stage and a plan B for when the slides don't come up.",
-    "@tr": "Sorulabilecek sorulara hazırlanmak, bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler ve slaytlar açılmadığında B planı."
+    "@en": "Answering one to one instead of a Q&A, getting ready for the questions you may be asked, the shape of an answer, dealing with trolls, the things that will go wrong on stage and a plan B for when the slides don't come up.",
+    "@tr": "Soru-cevap yerine birebir cevaplamak, sorulabilecek sorulara hazırlanmak, bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler ve slaytlar açılmadığında B planı."
   },
   "head": {
     "heading": {
@@ -25,6 +25,64 @@
     ]
   },
   "lessons": [
+    {
+      "id": "one-to-one-instead-of-q-and-a",
+      "level": "beginner",
+      "title": {
+        "@en": "One to one instead of Q&A",
+        "@tr": "Soru-cevap yerine birebir"
+      },
+      "principle": {
+        "@en": "Don't hold a Q&A at the end of your talk. Leave the stage quickly, and answer the people who come to you closely and in detail, somewhere that doesn't disturb the other talks.",
+        "@tr": "Konuşmanın sonunda soru-cevap yapma. Sahneyi hızla bırak, yanına gelenlerin sorularını diğer sunumları etkilemeyecek bir yerde, yakından ve detaylı cevapla."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I prefer not to hold a Q&A when a talk ends, because the questions may not interest everyone. But the moment it ends, I give my full attention to those who come up to me, and I try to answer their questions as clearly and in as much detail as I can.",
+            "@tr": "Konuşma bitiminde soru-cevap yapmayı tercih etmiyorum, çünkü sorular herkesi ilgilendirmeyebilir. Ama biter bitmez yanıma gelenlerle çok yakından ilgileniyorum. Sorularını olabildiği kadar net ve detaylı cevaplamaya çalışıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "While you do this, don't steal the next speaker's time. Leave the stage as quickly as you can, and answer the questions somewhere that won't affect the other talks.",
+            "@tr": "Bunu yaparken bir sonraki konuşmacının süresini çalmamalısın. Sahneyi olabildiği kadar hızlı terk etmeli, gelen soruları diğer sunumları etkilemeyecek bir yerde cevaplamalısın."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "At the end of my talk at GrowIT Conference 2018, I said thank you and told the room that I was there for anyone who had a question or wanted to chat.",
+            "@tr": "GrowIT Conference 2018'deki konuşmamın sonunda teşekkür ettim ve sorusu olan ya da sohbet etmek isteyen için orada olduğumu söyledim."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=X3QZ_nY5ufU&t=2519s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In 2025 I wrote it for speakers coming from abroad too: not every audience is comfortable asking questions in public, and sometimes not taking questions is better. If you want to take questions, offer to chat after your talk instead.",
+            "@tr": "2025'te yurt dışından gelen konuşmacılar için de yazdım: her dinleyici herkesin önünde soru sormaktan rahat etmez, bazen soru almamak daha iyidir. Soru almak istiyorsan, onun yerine konuşmadan sonra sohbet etmeyi teklif et."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        }
+      ],
+      "gap": {
+        "@en": "This is a preference. When the organiser puts a Q&A at the end of the talk, as at many online events, I answer the questions there too.",
+        "@tr": "Bu bir tercih. Organizatör konuşmanın sonuna soru-cevap koyduğunda, birçok online etkinlikte olduğu gibi, soruları orada da cevaplıyorum."
+      },
+      "exercise": {
+        "@en": "Prepare one sentence for the end of your talk that tells people where you will be for their questions: outside the room, at the coffee area, in the foyer. Rehearse leaving the stage too: can you pack your laptop and cables in a minute?",
+        "@tr": "Konuşmanın sonu için, sorusu olanları nerede bekleyeceğini söyleyen bir cümle hazırla: salonun dışında, kahve alanında, fuayede. Sahneden inişini de prova et: bilgisayarını ve kablolarını bir dakikada toplayabiliyor musun?"
+      }
+    },
     {
       "id": "prepare-for-questions",
       "level": "beginner",
@@ -243,6 +301,10 @@
     }
   ],
   "summary": [
+    {
+      "@en": "No Q&A on stage: leave quickly, and answer those who come to you one to one.",
+      "@tr": "Sahnede soru-cevap yapma: sahneyi hızla bırak, yanına gelenleri birebir cevapla."
+    },
     {
       "@en": "Before the talk, list the questions you may be asked and think them through.",
       "@tr": "Konuşmadan önce sorulabilecek soruları çıkar ve üzerlerine düşün."
