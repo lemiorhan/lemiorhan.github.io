@@ -4017,7 +4017,7 @@ class BuiltSite(unittest.TestCase):
             self.assertEqual([li.find(has_class('meta'))[0].all_text() for li in items], metas, m)
             heads += metas
         self.assertEqual(hub, heads)
-        before_the_talk = {'en': 'Beginner · 2 min read', 'tr': 'Başlangıç · 1 dk okuma'}[self.lang]
+        before_the_talk = {'en': 'Beginner · 2 min read', 'tr': 'Yeni başlayan · 1 dk okuma'}[self.lang]
         section, = [s for s in self.trees[self.COURSE + '/on-the-day'].find(has_class('lesson')) if s.attrs['id'] == 'before-the-talk']
         self.assertEqual(section.find(has_class('lesson-meta'))[0].all_text(), before_the_talk)
 

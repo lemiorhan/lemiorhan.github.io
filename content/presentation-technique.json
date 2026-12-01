@@ -41,7 +41,7 @@
       "another-language"
     ],
     "text": {
-      "beginner": { "@en": "Beginner", "@tr": "Başlangıç" },
+      "beginner": { "@en": "Beginner", "@tr": "Yeni başlayan" },
       "experienced": { "@en": "Experienced", "@tr": "Deneyimli" },
       "book": { "@en": "What others advise, what I do", "@tr": "Başkası ne diyor, ben ne yapıyorum" },
       "changed": { "@en": "I changed my mind", "@tr": "Fikrimi değiştirdim" },
@@ -74,7 +74,7 @@
       "blocks": [
         {
           "@en": "Each lesson starts with a principle, then tells how I apply it. Each lesson has a level: beginner lessons are for people preparing their first talks, experienced lessons for people who have been on stage a few times.",
-          "@tr": "Her ders bir ilkeyle başlar, sonra o ilkeyi nasıl uyguladığımı anlatır. Her dersin bir seviyesi var. Başlangıç dersleri ilk konuşmalarına hazırlananlar için, deneyimli dersleri sahneye birkaç kez çıkmış olanlar için."
+          "@tr": "Her ders bir ilkeyle başlar, sonra o ilkeyi nasıl uyguladığımı anlatır. Her dersin bir seviyesi var. Yeni başlayan dersleri ilk konuşmalarına hazırlananlar için, deneyimli dersleri sahneye birkaç kez çıkmış olanlar için."
         },
         {
           "@en": "The links under the sentences about what I do go to where I said, wrote or showed it: the moment in a recording, a slide of mine or a post I wrote.",
