@@ -4,8 +4,8 @@
     "@tr": "Konuşmayı kurmak, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Building a talk from your notes: one message, a story, the level of the room, a scenario, the opening and the close, a talk-show plan and slides you can stretch or skip.",
-    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, senaryo, açılış ve kapanış, talk show planı ve uzatılıp atlanabilen slaytlar."
+    "@en": "Building a talk from your notes: one message, a story, the level of the room, the length of the slot, a scenario, the opening and the close, a talk-show plan and slides you can stretch or skip.",
+    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı ve uzatılıp atlanabilen slaytlar."
   },
   "head": {
     "heading": {
@@ -159,6 +159,54 @@
       "exercise": {
         "@en": "Before your next talk, ask the organisers who will be in the room: students, new graduates, or people who have done this work for years. Pick the level of your talk from the answer.",
         "@tr": "Bir sonraki konuşmandan önce organizatöre salonda kimlerin olacağını sor: öğrenciler mi, yeni mezunlar mı, yıllardır bu işi yapanlar mı? Konuşmanın seviyesini cevaba göre seç."
+      }
+    },
+    {
+      "id": "the-length-of-the-slot",
+      "level": "beginner",
+      "title": {
+        "@en": "The length of the slot",
+        "@tr": "Konuşmanın süresi"
+      },
+      "principle": {
+        "@en": "The length of the slot changes the dynamics of a talk. In 15 to 20 minutes, go straight to the message and keep to the time.",
+        "@tr": "Konuşmanın süresi dinamiğini değiştirir. 15-20 dakikalık bir konuşmada hemen mesaja gir ve süreye uy."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "A 15-minute talk, a 45-minute talk and a 60-minute training each have their own dynamics.",
+            "@tr": "15 dakikalık bir sunum, 45 dakikalık bir sunum ve 60 dakikalık bir eğitim farklı dinamiklere sahiptir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In a talk of 15 to 20 minutes, the main point is to get to the message right away. Keeping to the time limit is very hard, but very important. You have to deliver the message like a pill, without stretching it.",
+            "@tr": "15-20 dakikalık sunumlarda ana nokta hemen mesaja girmektir. Zaman kısıtına uymak çok zordur ama çok önemlidir. Mesajı uzatmadan, hap gibi anlatmak zorundasın."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Plan your talk. Then cut it by half.",
+          "@tr": "Konuşmanı planla. Sonra yarıya indir."
+        },
+        "by": "Brené Brown",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “The Throughline”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “The Throughline” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Cut your talk down to fit 15 minutes: take out every slide that doesn't carry the message. Then write down what you would add back for a 45-minute version.",
+        "@tr": "Konuşmanı 15 dakikaya sığacak kadar kısalt: mesajı taşımayan her slaytı çıkar. Sonra aynı konuşmanın 45 dakikalık hâline neleri geri ekleyeceğini yaz."
       }
     },
     {
@@ -447,6 +495,10 @@
     {
       "@en": "If you don't know the level of the room, don't give a 101 talk.",
       "@tr": "Salonun seviyesini bilmiyorsan 101 anlatma."
+    },
+    {
+      "@en": "In a 15 to 20-minute talk, go straight to the message and keep it tight.",
+      "@tr": "15-20 dakikalık konuşmada hemen mesaja gir, hap gibi anlat."
     },
     {
       "@en": "Opening, development, conclusion: that is the talk's scenario, and the slides support it.",
