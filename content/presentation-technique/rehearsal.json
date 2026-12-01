@@ -4,8 +4,8 @@
     "@tr": "Prova, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Rehearsing in front of the slides rather than a mirror, how rehearsal saved me on the TEDx stage, and rehearsing in front of my team.",
-    "@tr": "Aynanın değil slaytların karşısında prova, provanın TEDx sahnesinde beni nasıl kurtardığı ve ekibimin önünde prova."
+    "@en": "Rehearsing in front of the slides rather than a mirror, how rehearsal saved me on the TEDx stage, the faster pace of a rehearsal, and rehearsing in front of my team.",
+    "@tr": "Aynanın değil slaytların karşısında prova, provanın TEDx sahnesinde beni nasıl kurtardığı, provada daha hızlı konuşmak ve ekibimin önünde prova."
   },
   "head": {
     "heading": {
@@ -103,8 +103,35 @@
         "lang": "en"
       },
       "exercise": {
-        "@en": "Rehearse your talk once without looking at a clock. When you finish, look at the time. Repeat until you finish within a minute of your slot.",
-        "@tr": "Konuşmanı bir kez saate hiç bakmadan prova et. Bitince süreye bak. Sana ayrılan sürenin bir dakika yakınında bitirene kadar tekrarla."
+        "@en": "Rehearse your talk once without looking at a clock. When you finish, look at the time and add 20–25%: that is roughly how long you will take on stage. Repeat until that fits your slot.",
+        "@tr": "Konuşmanı bir kez saate hiç bakmadan prova et. Bitince süreye bak ve %20-25 ekle: sahnede aşağı yukarı bu kadar süreceksin. Bu süre sana ayrılan süreye sığana kadar tekrarla."
+      }
+    },
+    {
+      "id": "rehearsal-runs-fast",
+      "level": "beginner",
+      "title": {
+        "@en": "You speak faster in rehearsal",
+        "@tr": "Provada daha hızlı konuşursun"
+      },
+      "principle": {
+        "@en": "Plan your timing while you rehearse. Count on speaking 20–25% faster in rehearsal than in the real talk.",
+        "@tr": "Prova yaparken zaman planlaması yap. Provada gerçek sunumdan %20-25 daha hızlı konuştuğunu hesaba kat."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Plan your timing while you rehearse. You speak faster in rehearsals. Make your plan assuming you speak 20–25% faster in rehearsal than in the real talk.",
+            "@tr": "Prova yaparken zaman planlaması yap. Provalarda daha hızlı konuşursun. Provada gerçek sunumdan %20-25 daha hızlı konuştuğunu düşünerek planını yap."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "At your next talk, note how long your last rehearsal took and how long the talk took on stage. Work out the difference: that is your own ratio. Plan your next talk with it.",
+        "@tr": "Bir sonraki konuşmanda son provanın ne kadar sürdüğünü ve konuşmanın sahnede ne kadar sürdüğünü not et. Aradaki farkı hesapla: senin oranın bu. Bir sonraki konuşmanın planını bu orana göre yap."
       }
     },
     {
@@ -159,6 +186,10 @@
     {
       "@en": "When things go wrong on stage, your rehearsals carry you.",
       "@tr": "Sahnede işler ters gidince seni provaların taşır."
+    },
+    {
+      "@en": "You speak 20–25% faster in rehearsal. Plan for it.",
+      "@tr": "Provada %20-25 daha hızlı konuşursun. Planını buna göre yap."
     },
     {
       "@en": "Tell the talk to people before the day.",
