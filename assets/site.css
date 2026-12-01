@@ -1682,6 +1682,7 @@ a:hover { text-decoration-color: var(--accent); }
 .module-trail { margin: 0 0 1rem; font-size: 0.95rem; color: var(--ink-soft); }
 .module-trail a { color: var(--ink-soft); text-decoration-color: var(--rule); }
 .module-trail a:hover { color: var(--ink); }
+.course-stats { margin: 1rem 0 0; font-size: 0.95rem; color: var(--ink-soft); }
 
 .lesson-list ol { display: grid; gap: 0.45rem; }
 .lesson-list .meta { margin-left: 0.4rem; font-size: 0.85rem; }

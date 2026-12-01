@@ -705,7 +705,7 @@ LESSON_NOTES = ('book', 'changed', 'gap', 'exercise')
 PLANNED = ('id', 'level', 'title')
 COURSE_TEMPLATES = ('lesson', 'module', 'minutes', 'slide')
 COURSE_WORDS = COURSE_LEVELS + LESSON_NOTES + COURSE_TEMPLATES + (
-    'contents', 'summary', 'pager', 'previous', 'next', 'done', 'planned')
+    'contents', 'summary', 'pager', 'previous', 'next', 'done', 'planned', 'stats')
 READING_WORDS_PER_MINUTE = 200
 RECORDING_AT = re.compile(r'https://www\.youtube\.com/watch\?v=([\w-]{11})&t=(\d+)s')
 DECK_SLIDE = re.compile(r'(https://speakerdeck\.com/[\w/-]+)\?slide=([1-9]\d*)')
@@ -979,6 +979,15 @@ def block_curriculum(b, page):
     return out
 
 
+def block_course_stats(b, page):
+    hub, modules, words = course_page(page)
+    lessons = [lesson for n, path in enumerate(modules, 1) for lesson in module_lessons(course_module(hub, path), n, words)]
+    bodies = [lesson['body'] for lesson in lessons if lesson['body']]
+    minutes = reading_minutes([line for body in bodies for line in body])
+    return ['<p class="course-stats">{}</p>'.format(text(fill(
+        words['stats'], modules=str(len(modules)), lessons=str(len(bodies)), minutes=fill(words['minutes'], n=str(minutes)))))]
+
+
 BLOCKS = {
     'p': block_p,
     'h3': block_h3,
@@ -1005,6 +1014,7 @@ BLOCKS = {
     'zen': block_zen,
     'zen-index': block_zen_index,
     'curriculum': block_curriculum,
+    'course-stats': block_course_stats,
 }
 
 

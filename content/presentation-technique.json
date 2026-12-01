@@ -21,7 +21,8 @@
           "@en": "A course on how I prepare and give my talks, step by step: from choosing a topic and researching it to shaping the talk, the slides, rehearsal, the stage, the questions and what comes after.",
           "@tr": "Konuşmalarımı nasıl hazırladığımı ve nasıl yaptığımı adım adım anlattığım bir eğitim. Konu seçmekten araştırmaya, konuşmayı kurmaktan slaytlara, provadan sahneye, sorulardan konuşma sonrasına kadar."
         }
-      }
+      },
+      { "type": "course-stats" }
     ]
   },
   "course": {
@@ -57,6 +58,7 @@
       "next": { "@en": "Next", "@tr": "Sonraki" },
       "done": { "@en": "Done", "@tr": "Bitirdim" },
       "planned": { "@en": "Being written", "@tr": "Yazılıyor" },
+      "stats": { "@en": "{modules} modules · {lessons} lessons · {minutes} in total", "@tr": "{modules} modül · {lessons} ders · toplam {minutes}" },
       "translated_en": { "@en": "translated from English", "@tr": "İngilizceden çeviri" },
       "translated_tr": { "@en": "translated from Turkish", "@tr": "Türkçeden çeviri" }
     }

@@ -1206,7 +1206,12 @@ class BrokenContentStopsTheBuild(unittest.TestCase):
         self.assertRejected(orphan, 'content/orphan/ holds pages served under /orphan/, which needs content/orphan.json')
 
     def test_a_hub_without_a_course_word(self):
-        self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['text'].pop('done')), '"course.text" needs "done"')
+        words = [k for k in read_json(ROOT, 'content', self.COURSE + '.json')['course']['text'] if not k.startswith('translated_')]
+        self.assertLessEqual({'done', 'minutes', 'stats'}, set(words))
+        for key in words:
+            with self.subTest(key=key):
+                self.assertRejected(self.edit(self.COURSE, lambda d, key=key: d['course']['text'].pop(key)),
+                                    '"course.text" needs "{}"'.format(key))
 
     def test_a_course_template_without_its_number(self):
         self.assertRejected(self.edit(self.COURSE, lambda d: d['course']['text'].update(lesson='Lesson')),
@@ -4015,6 +4020,33 @@ class BuiltSite(unittest.TestCase):
         before_the_talk = {'en': 'Beginner · 2 min read', 'tr': 'Başlangıç · 1 dk okuma'}[self.lang]
         section, = [s for s in self.trees[self.COURSE + '/on-the-day'].find(has_class('lesson')) if s.attrs['id'] == 'before-the-talk']
         self.assertEqual(section.find(has_class('lesson-meta'))[0].all_text(), before_the_talk)
+
+    COURSE_STATS = {'en': r'(\d+) modules · (\d+) lessons · (\d+) min read in total',
+                    'tr': r'(\d+) modül · (\d+) ders · toplam (\d+) dk okuma'}
+
+    def course_stats(self, hub):
+        head, = hub.find(has_class('page-head'))
+        line, = head.find(has_class('course-stats'))
+        found = re.fullmatch(self.COURSE_STATS[self.lang], line.all_text())
+        self.assertIsNotNone(found, line.all_text())
+        return [int(n) for n in found.groups()]
+
+    def test_the_hub_opens_with_the_number_of_modules_and_lessons_and_the_reading_time_of_all_lessons(self):
+        modules, words, data = self.course()
+        lessons = read = 0
+        for m in modules:
+            sections = re.findall(r'<section class="section lesson".*?</section>', self.html[self.COURSE + '/' + m], re.S)
+            self.assertEqual(len(sections), len(data[m]['lessons']), m)
+            lessons += len(sections)
+            read += sum(len(re.sub(r'<[^>]+>', ' ', s[s.index('<div class="section-body">'):]).split()) for s in sections)
+        self.assertGreater(lessons, len(modules))
+        self.assertEqual(self.course_stats(self.trees[self.COURSE]), [len(modules), lessons, math.ceil(read / 200)])
+
+    def test_the_hub_counts_every_module_but_only_the_written_lessons(self):
+        modules, words, data, trees = self.drafted_course()
+        written = sum('practice' in lesson for m in modules for lesson in data[m]['lessons'])
+        self.assertLess(written, sum(len(data[m]['lessons']) for m in modules))
+        self.assertEqual(self.course_stats(trees[self.COURSE])[:2], [len(modules), written])
 
     def test_the_hub_names_each_module_with_its_number_heading_and_description(self):
         modules, words, data = self.course()
