@@ -125,6 +125,20 @@
           }
         },
         {
+          "type": "p",
+          "text": {
+            "@en": "The historian of science Thomas Kuhn tells of an experiment by the psychologists Jerome Bruner and Leo Postman[^2]. People were shown playing cards one at a time, each time for a little longer. Most of the cards were normal. Some were cards no real deck has, such as a red six of spades or a black four of hearts. In a real deck, spades are always black and hearts always red.",
+            "@tr": "Bilim tarihçisi Thomas Kuhn, psikologlar Jerome Bruner ve Leo Postman'ın yaptığı bir deneyi anlatıyor[^2]. Deneyde insanlara iskambil kartları tek tek gösteriliyor, her seferinde biraz daha uzun süre. Kartların çoğu normal. Bazıları ise gerçek bir destede olmayan kartlar: kırmızı bir maça altılısı ya da siyah bir kupa dörtlüsü. Gerçek bir destede maça hep siyah, kupa hep kırmızıdır."
+          }
+        },
+        {
+          "type": "p",
+          "text": {
+            "@en": "Shown briefly, these odd cards went unnoticed. People named them as ordinary cards: they saw what they expected to see. As the time grew, they began to hesitate. Some said it was the six of spades but that something was wrong with it: the black had a red border. They grew more confused, until in the end, sometimes quite suddenly, most of them named the card correctly. Kuhn says new things in science emerge the same way:",
+            "@tr": "Kısa süre gösterilince bu tuhaf kartlar fark edilmiyor. İnsanlar onları sıradan kartlar olarak tanımlıyor: görmeyi beklediklerini görüyorlar. Süre uzadıkça duraksamaya başlıyorlar. Bazıları «bu maça altılısı, ama bir tuhaflık var: siyahın kenarı kırmızı» diyor. Kafaları daha da karışıyor. Sonunda, bazen bir anda, çoğu kişi kartı doğru tanıyor. Kuhn bilimde yeniliğin de böyle ortaya çıktığını söylüyor:"
+          }
+        },
+        {
           "type": "quote",
           "text": {
             "@en": "In science, as in the playing card experiment, novelty emerges only with difficulty, manifested by resistance, against a background provided by expectation.",
@@ -136,13 +150,6 @@
           },
           "original": "“In science, as in the playing card experiment, novelty emerges only with difficulty, manifested by resistance, against a background provided by expectation.”",
           "original_lang": "en"
-        },
-        {
-          "type": "p",
-          "text": {
-            "@en": "In the experiment Kuhn describes, people were shown cards such as a red six of spades. At first they named them as ordinary cards. They saw what they expected to see.",
-            "@tr": "Kuhn'un anlattığı deneyde insanlara kırmızı bir maça altılısı gibi kartlar gösteriliyor. İlk başta bunları sıradan kartlar olarak tanımlıyorlar. Görmeyi beklediklerini görüyorlar."
-          }
         },
         {
           "type": "quote",
