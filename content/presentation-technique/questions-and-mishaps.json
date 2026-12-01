@@ -132,8 +132,8 @@
         "@tr": "Bir şeylerin ters gideceğini bil"
       },
       "principle": {
-        "@en": "Something will go wrong on stage. Go on knowing that.",
-        "@tr": "Sahnede bir şey mutlaka ters gidecek. Bunu bilerek çık."
+        "@en": "Something will go wrong on stage. Go on knowing that, and when it does, stay natural.",
+        "@tr": "Sahnede bir şey mutlaka ters gidecek. Bunu bilerek çık, olduğunda doğal davran."
       },
       "practice": [
         {
@@ -181,6 +181,15 @@
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=YTf9xrVWd6k&t=10252s" },
             { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=23" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "When a problem comes up on stage, technical or not, act as naturally as you can. No panic. There will be stress, but making a joke and turning it into banter puts everyone at ease.",
+            "@tr": "Sahnede teknik olan ya da olmayan bir sorun olduğunda olabildiği kadar doğal davran. Panik yok. Stres olacak ama espri yapmak ve goygoya vurmak herkesi rahatlatır."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
           ]
         }
       ],
@@ -247,8 +256,8 @@
       "@tr": "Trole karşı kibar kal, salonun zamanını ona verme."
     },
     {
-      "@en": "Something will go wrong. Go on stage knowing it.",
-      "@tr": "Bir şey ters gidecek. Sahneye bunu bilerek çık."
+      "@en": "Something will go wrong. Go on stage knowing it, and stay natural when it does.",
+      "@tr": "Bir şey ters gidecek. Sahneye bunu bilerek çık, olduğunda doğal davran."
     },
     {
       "@en": "Be able to give the talk without the slides.",
