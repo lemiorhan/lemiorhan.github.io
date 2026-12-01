@@ -4,8 +4,8 @@
     "@tr": "Konuşma günü ve sahne, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "What I do before a talk, talking to the room as if to close friends, the watch, and looking people in the eye.",
-    "@tr": "Konuşmadan önce yaptıklarım, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat ve insanların gözüne bakmak."
+    "@en": "What I do before a talk, clothes in grey and black, talking to the room as if to close friends, the watch, and looking people in the eye.",
+    "@tr": "Konuşmadan önce yaptıklarım, gri ve siyah kıyafetler, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat ve insanların gözüne bakmak."
   },
   "head": {
     "heading": {
@@ -72,6 +72,37 @@
       "exercise": {
         "@en": "Write the plan for the day of your next talk: when you wake up, what you eat and when, and what you do in the last half hour before you go on.",
         "@tr": "Bir sonraki konuşmanın günü için bir plan yaz: kaçta uyanacaksın, ne zaman ne yiyeceksin, sahneye çıkmadan önceki son yarım saatte ne yapacaksın."
+      }
+    },
+    {
+      "id": "clothes-that-dont-draw-the-eye",
+      "level": "beginner",
+      "title": {
+        "@en": "Clothes that don't draw the eye",
+        "@tr": "Gözü almayan kıyafetler"
+      },
+      "principle": {
+        "@en": "Dress in as little colour as you can, in shades of grey and black. The attention belongs on your words, the screen and the ideas, not on you.",
+        "@tr": "Olabildiğince az renkli, gri ve siyah tonlarında giyin. İlgi sende değil; sözlerde, ekranda ve düşüncelerde olmalı."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "When I dress for a talk, I wear as little colour as I can, clothes that hardly catch the eye, in shades of grey and black if possible. The attention should not be on me. It should be on the words, on the screen, on the ideas.",
+            "@tr": "Giyinirken olabildiği kadar az renkli, gözü az alan, mümkünse gri ve siyah tonlarında kıyafetler giyiyorum. İlgi bende olmamalı. İlgi sözlerde, ekranda, düşüncelerde olmalı."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Wardrobe”, Kelly Stoetzel suggests wearing something bright that sets you apart from the background: the audience loves bold, vibrant colours, she writes, and so does the camera. If you will be filmed, she also says to avoid jet black, or you might look like a floating head. That is where we part: I don't want to stand out. I wear grey and black so that the attention stays on the words and the screen. The shots are not that dark. I always wear black, and I have never looked like that.",
+        "@tr": "Kelly Stoetzel, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Wardrobe” bölümünde seni arka plandan ayıracak parlak bir şey giymeyi öneriyor: ona göre dinleyiciler de kamera da cesur, canlı renkleri sever. Kayıt yapılacaksa simsiyahtan kaçınmanı da söylüyor, yoksa kamerada boşlukta duran bir kafa gibi görünebilirmişsin. Burada ayrılıyoruz: ben öne çıkmak istemiyorum. Gri ve siyah giyiyorum ki ilgi sözlerde ve ekranda kalsın. Çekimler o kadar karanlık olmuyor. Hep siyah giyerim, ama hiç öyle görünmedim."
+      },
+      "exercise": {
+        "@en": "Look at a photo or a recording of your last talk. Where does the eye go first: to you, or to the screen? If it goes to your clothes, choose something plainer in grey or black for the next one.",
+        "@tr": "Son konuşmanın bir fotoğrafına ya da kaydına bak. Göz önce nereye gidiyor: sana mı, ekrana mı? Kıyafetine gidiyorsa bir sonraki konuşma için gri ya da siyah, daha sade bir şey seç."
       }
     },
     {
@@ -245,6 +276,10 @@
     {
       "@en": "Don't come tired, and go to the toilet beforehand.",
       "@tr": "Yorgun gelme, öncesinde tuvalete git."
+    },
+    {
+      "@en": "Wear grey and black, so the attention stays on the words and the screen.",
+      "@tr": "Gri ve siyah giyin, ilgi sözlerde ve ekranda kalsın."
     },
     {
       "@en": "Talk to the room as if to close friends.",
