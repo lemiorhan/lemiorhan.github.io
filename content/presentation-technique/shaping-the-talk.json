@@ -369,6 +369,24 @@
           "sources": [
             { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12" }
           ]
+        },
+        {
+          "text": {
+            "@en": "If you add slides that can be skipped, you can decide the scope in real time, on stage.",
+            "@tr": "Atlanabilecek slaytlar eklersen kapsamı sahnede, o an belirleyebilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Practise beforehand the computer shortcut that jumps straight to the last slide, for when you fall far behind. People won't notice that you were slow and couldn't get through your slides.",
+            "@tr": "Çok yavaş kalırsan son slayta hızla atlayabilmek için bilgisayarın kısayolunu önceden çalış. İnsanlar senin yavaş kaldığını ve slaytları bitiremeyeceğini fark etmez."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
         }
       ],
       "exercise": {

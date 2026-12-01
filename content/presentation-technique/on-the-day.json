@@ -151,6 +151,15 @@
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4563s" }
           ]
+        },
+        {
+          "text": {
+            "@en": "Time management matters a lot. You must keep track of the time. Decide beforehand which minute you should be at on which slide. Then you can choose to speed up or to slow down.",
+            "@tr": "Zaman yönetimi çok önemli. Saati mutlaka takip etmelisin. Hangi slaytta kaçıncı dakikada olman gerektiğini önceden belirlemelisin. Böylece hızlanmayı ya da yavaşlamayı seçebilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
         }
       ],
       "quote": {
