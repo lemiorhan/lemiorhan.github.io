@@ -4,8 +4,8 @@
     "@tr": "Konuşmayı kurmak, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Building a talk from your notes: one message, a story, a scenario, the opening and the close, a talk-show plan and slides you can stretch or skip.",
-    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, senaryo, açılış ve kapanış, talk show planı ve uzatılıp atlanabilen slaytlar."
+    "@en": "Building a talk from your notes: one message, a story, the level of the room, a scenario, the opening and the close, a talk-show plan and slides you can stretch or skip.",
+    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, senaryo, açılış ve kapanış, talk show planı ve uzatılıp atlanabilen slaytlar."
   },
   "head": {
     "heading": {
@@ -119,6 +119,46 @@
       "exercise": {
         "@en": "What does someone who could read your topic in a book get from listening to you instead? Write it in one sentence. If there is no story in that sentence, look for the story that will carry your talk.",
         "@tr": "Konuşmanın konusunu bir kitaptan okuyabilecek biri seni dinlerken neyi farklı alır? Bunu bir cümleyle yaz. O cümlede bir hikâye yoksa konuşmanı taşıyacak hikâyeyi ara."
+      }
+    },
+    {
+      "id": "the-level-of-the-room",
+      "level": "beginner",
+      "title": {
+        "@en": "The level of the room",
+        "@tr": "Salonun seviyesi"
+      },
+      "principle": {
+        "@en": "If you don't know the level of the room, don't give an introductory talk. Keep the basics for a room of students or new graduates.",
+        "@tr": "Salonun seviyesini bilmiyorsan giriş seviyesinde anlatma. Temel anlatıyı öğrencilerden ya da yeni mezunlardan oluşan bir salona sakla."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "If you don't know the level of your audience, don't give a 101 talk, an introductory one. Most of the audience will be above 101.",
+            "@tr": "Eğer izleyici seviyesini bilmiyorsan 101 seviyesinde, giriş seviyesinde bir sunum yapma. İzleyicilerin çoğunluğu 101'in üstünde olacaktır."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "If the whole audience is students or new graduates, then you can tell it at the basic level.",
+            "@tr": "Eğer izleyicinin tamamı öğrencilerden ya da yeni mezunlardan oluşuyorsa, o zaman temel seviyede bir anlatı yapabilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Explanation”, Chris Anderson warns of the curse of knowledge: we find it hard to remember what it feels like not to know something we know well, so we assume the audience already knows it. We look at the same question from its two ends: he warns against assuming too much, I warn against assuming too little. When I don't know the room, I assume most of the audience is above 101.",
+        "@tr": "Chris Anderson, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Explanation” bölümünde bilgi lanetine karşı uyarıyor: iyi bildiğimiz bir şeyi bilmemenin nasıl bir duygu olduğunu hatırlamakta zorlanırız ve dinleyicinin onu zaten bildiğini sanırız. Aynı soruya iki ucundan bakıyoruz: o fazla varsaymaya karşı uyarıyor, ben az varsaymaya karşı. Salonu tanımıyorsam dinleyicilerin çoğunun 101 seviyesinin üstünde olduğunu varsayıyorum."
+      },
+      "exercise": {
+        "@en": "Before your next talk, ask the organisers who will be in the room: students, new graduates, or people who have done this work for years. Pick the level of your talk from the answer.",
+        "@tr": "Bir sonraki konuşmandan önce organizatöre salonda kimlerin olacağını sor: öğrenciler mi, yeni mezunlar mı, yıllardır bu işi yapanlar mı? Konuşmanın seviyesini cevaba göre seç."
       }
     },
     {
@@ -403,6 +443,10 @@
     {
       "@en": "The information is in books. People come to hear the story.",
       "@tr": "Bilgi kitapta var. İnsanlar hikâyeyi dinlemeye gelir."
+    },
+    {
+      "@en": "If you don't know the level of the room, don't give a 101 talk.",
+      "@tr": "Salonun seviyesini bilmiyorsan 101 anlatma."
     },
     {
       "@en": "Opening, development, conclusion: that is the talk's scenario, and the slides support it.",
