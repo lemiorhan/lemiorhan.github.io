@@ -57,6 +57,15 @@
         },
         {
           "text": {
+            "@en": "Don't talk about what you haven't experienced. A talk built from things you heard here and there on the internet stays bland, and the audience sees it right away.",
+            "@tr": "Deneyimlemediğin şeyi anlatma. İnternetten şuradan buradan duyduklarınla yapacağın bir sunum yavan kalır ve izleyici tarafından hemen anlaşılır."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
             "@en": "In my 2017 talk I wrote it as two rules: select the topic that excites you most, and select a topic you have stories about.",
             "@tr": "2017'deki konuşmamda bunu iki kural olarak yazmıştım: seni en çok heyecanlandıran konuyu seç, hakkında hikâyelerin olan bir konuyu seç."
           },
