@@ -4,8 +4,8 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, curiosity instead of an agenda, fonts you love, a tool you know inside out, your name at the start and the end, and the good slides of others.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, avucunun içi gibi bildiğin bir araç, başta ve sonda adın ve başkalarının iyi slaytları."
+    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, curiosity instead of an agenda, fonts you love, a tool you know inside out, your name at the start and the end, every quote with its source, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, avucunun içi gibi bildiğin bir araç, başta ve sonda adın, kaynağıyla verilen alıntılar ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
@@ -442,6 +442,47 @@
       }
     },
     {
+      "id": "every-quote-with-its-source",
+      "level": "beginner",
+      "title": {
+        "@en": "Every quote with its source",
+        "@tr": "Her alıntı kaynağıyla"
+      },
+      "principle": {
+        "@en": "Always give the source of a quote on the slide: who said it, and the link. Put the link on the slide as a QR code.",
+        "@tr": "Slayttaki her alıntının kaynağını mutlaka ver: kimin söylediğini ve linkini. Linki slayta QR kod olarak koy."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In a talk you must always give the references for your quotes. To quote correctly, I add both the reference and its link. I used to add the link as text. These days I put it on the slide as a QR code.",
+            "@tr": "Sunumda alıntılarda mutlaka referansları vermek gerekiyor. Alıntıları doğru yapabilmek için hem referansı hem de linkini ekliyorum. Eskiden linki text olarak eklerdim. Son dönemde ise slayta QR kod olarak ekliyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In my 2026 talk, a quote from James Gosling carries his name and when he said it: after outages at AWS. The QR code in the corner leads to a LinkedIn post. On a slide about a news story it says “Ref: BusinessInsider” at the bottom, and the QR code in the corner leads to the article.",
+            "@tr": "2026'daki konuşmamda James Gosling'den bir alıntının altında adı ve ne zaman söylediği yazıyor: AWS'deki kesintilerden sonra. Köşedeki QR kod bir LinkedIn paylaşımına gidiyor. Bir haberi anlatan slaytın altında «Ref: BusinessInsider» yazıyor, köşedeki QR kod da Business Insider'daki habere gidiyor."
+          },
+          "sources": [
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=19" },
+            { "label": "seen", "url": "https://speakerdeck.com/lemiorhan/rebirth-of-software-craftsmanship-in-the-ai-era?slide=21" }
+          ]
+        }
+      ],
+      "gap": {
+        "@en": "This is a method I apply as far as I can. In the same talk there are also quotes with no link, where the source is only a name.",
+        "@tr": "Bu, olabildiği kadar uyguladığım bir yöntem. Aynı konuşmada linki olmayan, kaynağı sadece bir isim olarak duran alıntılar da var."
+      },
+      "exercise": {
+        "@en": "Find every quote in your talk. Under each, write who said it and where, and put the link on the slide as a QR code. Scan each QR code with your phone and check that it opens the right page. If you can't find the source of a quote, take it out.",
+        "@tr": "Konuşmandaki her alıntıyı bul. Her birinin altına kimin nerede söylediğini yaz, linkini de slayta QR kod olarak koy. Her QR kodu telefonunla okut ve doğru sayfayı açtığını kontrol et. Kaynağını bulamadığın alıntıyı çıkar."
+      }
+    },
+    {
       "id": "great-slides-by-others",
       "level": "beginner",
       "title": {
@@ -514,6 +555,10 @@
     {
       "@en": "Your name on the first and the last slide only. No header, footer or page number in between.",
       "@tr": "Adın sadece ilk ve son slaytta. Aradakilerde header, footer, sayfa numarası yok."
+    },
+    {
+      "@en": "Give every quote its source, with the link as a QR code.",
+      "@tr": "Her alıntının kaynağını ver, linkini QR kod olarak koy."
     },
     {
       "@en": "Keep looking at good slides by others, and take notes.",
