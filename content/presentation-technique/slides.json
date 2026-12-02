@@ -4,8 +4,8 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence, no bullet lists, one claim per slide, an answer split over two slides, curiosity instead of an agenda, fonts you love, a tool you know inside out, your name at the start and the end, every quote with its source, and the good slides of others.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen slayt, madde işaretsiz sayfalar, slayt başına tek iddia, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, avucunun içi gibi bildiğin bir araç, başta ve sonda adın, kaynağıyla verilen alıntılar ve başkalarının iyi slaytları."
+    "@en": "Slides come after the scenario: a slide that supports your sentence and reminds you with its keywords, no bullet lists, one claim per slide, a message rather than a decoration, an answer split over two slides, curiosity instead of an agenda, fonts you love, the size of the screen, a tool you know inside out, your name at the start and the end, every quote with its source, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen ve keyword'leriyle sana hatırlatan slayt, madde işaretsiz sayfalar, slayt başına tek iddia, süs yerine mesaj, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, ekranın boyutu, avucunun içi gibi bildiğin bir araç, başta ve sonda adın, kaynağıyla verilen alıntılar ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
@@ -72,6 +72,15 @@
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4384s" }
           ]
+        },
+        {
+          "text": {
+            "@en": "A slide is your note: the speaker looks at it to see what scope to talk about. It is also a visual feast: while you talk, what reaches the mind and the heart of the audience, and supports your words, is what is on the screen. So the slide is not only the speaker's note, but it is the speaker's note too. I don't put my notes on the slide directly, though. I want the slide to remind me, with its keywords, as I talk.",
+            "@tr": "Slayt hem senin notun, yani konuşmacı ona bakarak hangi kapsamda konuşacağını görür, hem de görsel bir şölen: sen anlatırken izleyicinin aklına ve kalbine hitap eden ve sözlerini destekleyen şey ekrandaki şey. O yüzden slayt sadece konuşmacının notu değil, ama konuşmacının notu da. Ama notumu slaytın içine doğrudan koymuyorum. Slaytın, konuşmamda keyword'lerle bana hatırlatıcı olmasını istiyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
         }
       ],
       "quote": {
@@ -85,6 +94,10 @@
           "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Scripting” bölümü"
         },
         "lang": "en"
+      },
+      "book": {
+        "@en": "In TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Scripting”, Chris Anderson writes that a well-built set of slides can pull you back on track when you get stuck, but that this is not ideal, and that punchy notes handwritten on cards are still a decent way to stay on track. I don't write my notes on the slide. I want its keywords to remind me what to talk about as I speak. But the slide is not only my reminder.",
+        "@tr": "Chris Anderson, TED Talks: The Official TED Guide to Public Speaking (2016) kitabının “Scripting” bölümünde iyi kurulmuş slaytların, takıldığında seni yeniden yola sokabileceğini, ama bunun ideal olmadığını yazıyor. Kartlara elle yazılmış kısa notları hâlâ yolda kalmanın iyi bir yolu sayıyor. Ben notumu slayta yazmıyorum. Slaytın, konuşurken keyword'leriyle bana neden bahsedeceğimi hatırlatmasını istiyorum. Ama slayt sadece benim hatırlatıcım değil."
       },
       "exercise": {
         "@en": "Take one of your slides. Say out loud what you will be saying at that moment, without looking at it. If the slide adds something to that sentence, keep it. If it only repeats it, change it.",
@@ -195,6 +208,42 @@
       "exercise": {
         "@en": "Read your slides one by one and ask what each one claims. If a slide makes two claims, split it into two slides.",
         "@tr": "Slaytlarını tek tek oku ve her birinin ne iddia ettiğini sor. İki iddia taşıyan slaytı iki slayta böl."
+      }
+    },
+    {
+      "id": "no-decoration",
+      "level": "beginner",
+      "title": {
+        "@en": "A message, not a decoration",
+        "@tr": "Süs değil, mesaj"
+      },
+      "principle": {
+        "@en": "Don't put an image on a slide to decorate it. Even a single image on a white screen should carry a message.",
+        "@tr": "Slayta süs olsun diye görsel koyma. Bembeyaz bir ekrandaki tek bir görsel bile bir mesaj taşımalı."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Using images and the like as decoration crowds the screen a lot. Even if it is a single image on a plain white screen, that image should carry a message. It should be about what you are telling at that moment.",
+            "@tr": "Görselleri süs olarak kullanmak ekranı çok boğar. Bembeyaz bir ekranda tek bir görsel bile olsa, o görsel bir mesaj içermeli. O an anlattığın konuyla ilgili olmalı."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The first line on the visuals slide of my 2017 talk was: icons and photos should be used carefully.",
+            "@tr": "2017'deki konuşmamın görseller slaytındaki ilk satır şuydu: ikonlar ve fotoğraflar dikkatli kullanılmalı."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=19" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Go through every image in your deck and ask: without this image, would the slide say less? If not, take it out.",
+        "@tr": "Deck'indeki her görsele bak ve sor: bu görsel olmasa slayt daha az şey söyler mi? Söylemiyorsa çıkar."
       }
     },
     {
@@ -340,6 +389,33 @@
       "exercise": {
         "@en": "Look at the fonts on your slides. If one came with your computer, find a font that suits the tone of your talk and use it on every slide.",
         "@tr": "Slaytlarındaki fontlara bak. Bilgisayarınla gelen bir fontsa, konuşmanın tonuna uyan bir font bul ve bütün slaytlarda onu kullan."
+      }
+    },
+    {
+      "id": "the-size-of-the-screen",
+      "level": "beginner",
+      "title": {
+        "@en": "The size of the screen",
+        "@tr": "Ekranın boyutu"
+      },
+      "principle": {
+        "@en": "Don't size your deck as you please. Know the screen size of the place you will speak in before you build it. Today it is mostly 16:9.",
+        "@tr": "Sunumu kafana göre boyutlandırma. Konuşacağın yerin ekran boyutunu bilerek hazırla. Bugün çoğunlukla 16:9."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "For a deck to look right on the screen, 16:9 is mostly used now. Projectors that used to connect over VGA rather than HDMI sadly used the 4:3 format, and decks didn't look right there. Don't make your deck as you please: go knowing the presentation size, the page size, of the place where you will speak.",
+            "@tr": "Sunumun ekranda düzgün görünebilmesi için artık çoğunlukla 16:9 kullanılıyor. Eskiden HDMI değil de VGA ile bağlanan projektörlerde maalesef 4:3 formatı kullanılıyordu ve sunum orada düzgün görünmüyordu. Sunumu kafana göre yapma: gideceğin, konuşacağın yerin sunum boyutunu, sayfa boyutunu bilerek git."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Ask the organisers of your next talk for the screen's aspect ratio and resolution. Set your deck to that size before you build the first slide.",
+        "@tr": "Bir sonraki konuşmanın organizatörüne ekranın oranını ve çözünürlüğünü sor. İlk slaytı hazırlamadan önce deck'ini o boyuta ayarla."
       }
     },
     {
@@ -525,8 +601,8 @@
       "@tr": "Önce zihin haritası ve senaryo, slaytlar sonra."
     },
     {
-      "@en": "You tell the story. The slide supports your sentence.",
-      "@tr": "Hikâyeyi sen anlatırsın. Slayt cümleni destekler."
+      "@en": "You tell the story. The slide supports your sentence, and its keywords remind you too.",
+      "@tr": "Hikâyeyi sen anlatırsın. Slayt cümleni destekler, keyword'leriyle sana da hatırlatır."
     },
     {
       "@en": "No bullet lists, and little text.",
@@ -535,6 +611,10 @@
     {
       "@en": "One claim per slide, as one sentence.",
       "@tr": "Her slaytta tek iddia, tek cümle."
+    },
+    {
+      "@en": "No decoration: every image carries a message.",
+      "@tr": "Süs yok: her görsel bir mesaj taşısın."
     },
     {
       "@en": "The question on one slide, its answer on the next.",
@@ -547,6 +627,10 @@
     {
       "@en": "Love your fonts. No system fonts, no PowerPoint.",
       "@tr": "Fontlarına âşık ol. Sistem fontu yok, PowerPoint yok."
+    },
+    {
+      "@en": "Know the screen size before you build the deck.",
+      "@tr": "Deck'i hazırlamadan önce ekranın boyutunu öğren."
     },
     {
       "@en": "Know your presentation tool inside out, and keep trying its new features.",

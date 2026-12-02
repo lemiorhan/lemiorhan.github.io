@@ -4,8 +4,8 @@
     "@tr": "Neden konuşuyorum, korkuyla nasıl yaşıyorum, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Why I go on stage, how speaking brings me people, how I broke my stage fright, why I don't tell the room I am nervous, what a speaker is not there to prove, and why I stay humble on stage.",
-    "@tr": "Neden sahneye çıkıyorum, konuşmak beni insanlarla nasıl tanıştırıyor, sahne korkumu nasıl kırdım, heyecanımı neden salona söylemiyorum, bir konuşmacı orada neyi kanıtlamak için bulunmuyor ve sahnede neden alçak gönüllü kalıyorum."
+    "@en": "Why I go on stage, how speaking brings me people, how I broke my stage fright, why I don't tell the room I am nervous, the question that calms my nerves as I go on, what a speaker is not there to prove, and why I stay humble on stage.",
+    "@tr": "Neden sahneye çıkıyorum, konuşmak beni insanlarla nasıl tanıştırıyor, sahne korkumu nasıl kırdım, heyecanımı neden salona söylemiyorum, sahneye çıkarken heyecanımı hangi soruyla yatıştırıyorum, bir konuşmacı orada neyi kanıtlamak için bulunmuyor ve sahnede neden alçak gönüllü kalıyorum."
   },
   "head": {
     "heading": {
@@ -183,8 +183,8 @@
         "@tr": "Sahne korkusu üstüne gidince kırılır"
       },
       "principle": {
-        "@en": "Stage fright is a fear we all share. It breaks when you go at it.",
-        "@tr": "Sahne korkusu hepimizin ortak korkusu. Üstüne gidersen kırılır."
+        "@en": "Stage fright is a fear we all share. It breaks when you go at it. The nerves stay, though.",
+        "@tr": "Sahne korkusu hepimizin ortak korkusu. Üstüne gidersen kırılır. Heyecan ise kalır."
       },
       "practice": [
         {
@@ -240,8 +240,8 @@
         "@tr": "Sahne korkusu hikâyelerim"
       },
       "principle": {
-        "@en": "Stage fright happened to me too, many times. It passes if you don't give up.",
-        "@tr": "Sahne korkusu benim de başıma geldi, hem de defalarca. Vazgeçmezsen geçer."
+        "@en": "Stage fright happened to me too, many times. If you don't give up, the fear passes; the nerves stay.",
+        "@tr": "Sahne korkusu benim de başıma geldi, hem de defalarca. Vazgeçmezsen korku geçer, heyecan kalır."
       },
       "practice": [
         {
@@ -458,6 +458,42 @@
       }
     },
     {
+      "id": "what-do-i-lose",
+      "level": "beginner",
+      "title": {
+        "@en": "What do I lose?",
+        "@tr": "Ne kaybederim ki?"
+      },
+      "principle": {
+        "@en": "The nerves before you go on stage never end. As you go on, ask yourself: what do I lose?",
+        "@tr": "Sahneye çıkmadan önceki heyecan hiç bitmez. Çıkarken kendine sor: ne kaybederim ki?"
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Stage nerves never end. However many talks I have given, I always get nervous before I go on stage. But once I am on stage, the nerves die down by themselves. Because as I go on, a thought forms in my mind: what do I lose? Say I gave a bad talk, people didn't understand me, I couldn't put two words together: what would I lose? Nothing. When I go on with that thought, the stress and the nerves go away.",
+            "@tr": "Sahne heyecanı hiç bitmez. Ne kadar çok sunum yapmış olsam da sahneye çıkmadan önce her zaman heyecanlanıyorum. Ama sahneye çıktığımda bu heyecan kendiliğinden sönüyor. Çünkü sahneye çıkarken aklımda şöyle bir fikir oluşuyor: ne kaybederim ki? Kötü bir sunum yapmış olsam, insanlar beni anlamamış olsa, iki kelimeyi bir araya getirememiş olsam ne kaybederim? Hiçbir şey kaybetmem. Bu düşünceyle girdiğimde stres ve heyecan kayboluyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The list of do's in my 2017 talk started with a sentence close to this: relax, you can never satisfy everyone.",
+            "@tr": "2017'deki konuşmamın yapılacaklar listesi de buna yakın bir cümleyle başlıyordu: rahatla, herkesi asla memnun edemezsin."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=16" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before your next talk, write down the worst thing that could happen on stage. Next to it, write what you would really lose if it happened.",
+        "@tr": "Bir sonraki konuşmandan önce sahnede olabilecek en kötü şeyi yaz. Yanına, olsaydı gerçekte ne kaybedeceğini yaz."
+      }
+    },
+    {
       "id": "a-new-challenge",
       "level": "experienced",
       "title": {
@@ -526,6 +562,10 @@
     {
       "@en": "Being nervous is normal. Don't tell the room.",
       "@tr": "Heyecanlanmak normal. Salona söyleme."
+    },
+    {
+      "@en": "The nerves before going on never end. Ask yourself: what do I lose?",
+      "@tr": "Çıkmadan önceki heyecan hiç bitmez. Kendine sor: ne kaybederim ki?"
     },
     {
       "@en": "Make every conference a new challenge and set the bar high.",

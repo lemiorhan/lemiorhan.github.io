@@ -4,8 +4,8 @@
     "@tr": "Konuşmayı kurmak, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Building a talk from your notes: one message, a story, the level of the room, the length of the slot, a scenario, the opening and the close, a talk-show plan, slides you can stretch or skip, and going over the whole talk pass after pass.",
-    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı, uzatılıp atlanabilen slaytlar ve konuşmanın üzerinden tur tur geçmek."
+    "@en": "Building a talk from your notes: one message, a story, the level of the room, a talk for one group, the length of the slot, a scenario, the opening and the close, a talk-show plan, references the room knows, a short hello, slides you can stretch or skip, and going over the whole talk pass after pass.",
+    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, belli bir gruba konuşma, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı, salonun bildiği göndermeler, kısa bir merhaba, uzatılıp atlanabilen slaytlar ve konuşmanın üzerinden tur tur geçmek."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "You have researched the topic and your notes are ready. This module is about building a talk from them: finding the one message, building a story and a scenario, preparing the opening and the close, and keeping the talk flexible.",
-          "@tr": "Konuyu araştırdın, notların hazır. Bu modül o notlardan bir konuşma kurmayı anlatıyor: tek mesajı bulmak, bir hikâye ve senaryo kurmak, açılışı ve kapanışı hazırlamak, konuşmayı esnek tutmak."
+          "@en": "You have researched the topic and your notes are ready. This module is about building a talk from them: finding the one message, knowing the room, building a story and a scenario, preparing the opening and the close, and keeping the talk flexible.",
+          "@tr": "Konuyu araştırdın, notların hazır. Bu modül o notlardan bir konuşma kurmayı anlatıyor: tek mesajı bulmak, salonu tanımak, bir hikâye ve senaryo kurmak, açılışı ve kapanışı hazırlamak, konuşmayı esnek tutmak."
         }
       }
     ]
@@ -162,6 +162,42 @@
       }
     },
     {
+      "id": "a-talk-for-one-group",
+      "level": "experienced",
+      "title": {
+        "@en": "A talk for one group",
+        "@tr": "Belli bir gruba konuşma"
+      },
+      "principle": {
+        "@en": "When you are invited to speak to one group rather than to a public conference, hear the group's problems before the talk and put them into what you say.",
+        "@tr": "Herkese açık bir konferansa değil de belli bir gruba konuşmaya davet edildiysen, konuşmadan önce o grubun problemlerini dinle ve anlatacaklarına kat."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Say you are invited as a guest: not to a public conference, but to one group, such as group X, a team at company Y, or the people who live with problem Z. Not a scattered crowd, but a group that has come together on purpose. Then you need to hear this group's problems before your talk, so that you can add them to what you say, even if they don't go on the slides.",
+            "@tr": "Diyelim ki özel davetli olarak çağrıldın. Herkese açık bir konferansa değil de bir gruba: X grubuna, Y şirketinin ekibine ya da Z problemini yaşayanların grubuna. Dağınık değil, özel olarak buluşmuş bir gruba sunum yapacaksan, bu grubun sunumunla ilgili problemlerini önceden duyman lazım. Slayta koymasan bile konuşmana ekleyebilmek için."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "If you are going to talk about TDD, for example, you need to know that this team has never written a test. Or if you have come to explain a detailed AI harness configuration, you need to know whether this team has the systems or the people to do it. So in such cases, talk with the people in charge for ten or fifteen minutes, at least just before the talk, and learn these things.",
+            "@tr": "Mesela TDD anlatacaksan bu ekibin daha önce hiç test yazmadığını bilmen gerekir. Ya da AI ile ilgili detaylı bir harness yapılandırmasını anlatmaya gittiysen, bu ekibin bunu yapacak sistemlerinin ya da kişilerinin olup olmadığını bilmen gerekir. O yüzden böyle durumlarda, en azından sunumdan önce on, on beş dakika yetkili kişilerle sohbet edip bunları öğrenmen gerekir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before your next talk to one team, ask whoever invited you for fifteen minutes with the people in charge. Ask what problems the team has with your topic, and change one example in your talk to fit the answer.",
+        "@tr": "Bir ekibe yapacağın bir sonraki konuşmadan önce seni davet edenden yetkililerle on beş dakikalık bir sohbet iste. Ekibin konunla ilgili hangi problemleri yaşadığını sor ve konuşmandaki bir örneği cevaba göre değiştir."
+      }
+    },
+    {
       "id": "the-length-of-the-slot",
       "level": "beginner",
       "title": {
@@ -301,8 +337,8 @@
         "@tr": "Hikâyeyle aç, hikâyeyle kapat"
       },
       "principle": {
-        "@en": "Start the talk with a story and end it with one.",
-        "@tr": "Konuşmaya bir hikâyeyle başla, bir hikâyeyle bitir."
+        "@en": "Opening and closing with a story is not a must; there are other ways too. But if you do it, it works. Better still, come back to the opening story at the close.",
+        "@tr": "Hikâyeyle açıp hikâyeyle kapatmak şart değil, başka yöntemler de var. Ama yaparsan etkili olur. Daha da iyisi, kapanışta açılıştaki hikâyeye dönmek."
       },
       "practice": [
         {
@@ -312,6 +348,15 @@
           },
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4318s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Opening a talk with a story is a good practice. I don't mean you must start every talk by telling a story. It can be your own story or someone else's. That is good, but there is something better: coming back at the end to the story you told at the start, and closing in a way that catches the audience off guard. I have done that a few times too. Opening and closing with a story is a method I love, but there are other methods too.",
+            "@tr": "Sunumu bir hikâyeyle açmak güzel bir pratik. İlla her sunumda hikâye anlatarak başlamaktan bahsetmiyorum. Kendi hikâyen olabilir, başkasının hikâyesi olabilir. Bu güzel, ama daha da güzeli var: sunumun başında anlatılan hikâyeye sonunda geri dönüp izleyiciyi kontrpiyede bırakacak bir sonla bitirmek. Bunu da birkaç kez yaptım. Hikâyeyle açma ve kapatma sevdiğim bir yöntem, ama başka yöntemler de var."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
           ]
         }
       ],
@@ -389,6 +434,51 @@
       }
     },
     {
+      "id": "references-the-room-knows",
+      "level": "beginner",
+      "title": {
+        "@en": "Will they get the reference?",
+        "@tr": "Göndermeyi bilecekler mi?"
+      },
+      "principle": {
+        "@en": "Before a joke or a reference, find out whether the audience knows what it points to. Be very careful with culture, politics, sport, nations and religion. If you are not sure, don't.",
+        "@tr": "Bir espriden ya da alıntıdan önce dinleyenin göndermeyi bilip bilmediğini öğren. Kültür, politika, spor, milletler ve din konularında çok dikkatli ol. Emin değilsen yapma."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "With your jokes, and with quotes from music, films and the like, try to find out whether the audience knows them. It has happened to me two or three times. Once I put in a quote from Harry Potter. Of about two hundred people, only one had read Harry Potter. Another time I made a reference to Back to the Future. Only the people over forty had seen it, and that was five or ten of them.",
+            "@tr": "Yapacağın esprilerde ve müziğe, filme ya da benzerlerine yaptığın alıntılarda katılımcı profilinin bunu bilip bilmediğini öğrenmeye çalış. Benim başıma iki üç kez geldi. Mesela Harry Potter'la ilgili bir alıntı koydum. Yaklaşık iki yüz kişi arasında sadece bir kişi Harry Potter okumuştu. Ya da Geleceğe Dönüş'le ilgili bir alıntı yaptım. Katılımcılardan sadece kırk yaş üstü olanlar, o da beş on kişi, Geleceğe Dönüş'ü izlemişti."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The quotes that make sense to you and that you think land perfectly, from music, paintings or world news, and the jokes, the digs and the innuendos, may not get across. And if the innuendo touches culture, politics, sport, nations, beliefs or religion, people may misunderstand it, and you may get a very serious reaction. Be very careful when you plan these. If you are not sure, don't.",
+            "@tr": "Sana mantıklı gelen, tam cuk diye oturdu dediğin alıntılar, müzikten, resimden, dünya haberlerinden alıntılar ya da espriler, dokundurmalar, kinayeler karşı tarafa geçmeyebilir. Hatta bu kinaye kültür, politika, spor, milletler, düşünceler ya da din gibi konulardaysa insanlar hem yanlış anlayabilir hem de çok ciddi bir tepki görebilirsin. Bunları planlarken çok dikkatli olmak gerekir. Emin değilsen yapmamalısın."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "It was on my 2017 list of mishaps too: your jokes are not understood, or are misunderstood.",
+            "@tr": "2017'deki aksilikler listemde de vardı: esprilerin anlaşılmıyor ya da yanlış anlaşılıyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=23" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "List every joke and reference in your talk. Next to each one, write who in the room would know it. Take out the ones you are not sure about.",
+        "@tr": "Konuşmandaki her espriyi ve göndermeyi listele. Her birinin yanına salonda kimin bileceğini yaz. Emin olmadıklarını çıkar."
+      }
+    },
+    {
       "id": "memorise-the-opening-and-close",
       "level": "beginner",
       "title": {
@@ -429,6 +519,45 @@
       }
     },
     {
+      "id": "a-short-hello",
+      "level": "beginner",
+      "title": {
+        "@en": "A short hello, a short goodbye",
+        "@tr": "Kısa merhaba, kısa veda"
+      },
+      "principle": {
+        "@en": "Keep the greetings at the start and the goodbye at the end short. People came to learn something, not to get to know you.",
+        "@tr": "Baştaki selamlaşmayı ve sondaki vedayı kısa tut. İnsanlar bir şey öğrenmeye geldi, seninle tanışmaya değil."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Please keep the opening words, the greetings and the hellos, and the close short. People come to listen to you to learn something, not to get to know you.",
+            "@tr": "Sunumda selamlaşma, merhaba gibi açılış sözlerini ve kapanışı lütfen kısa tut. İnsanların seni dinlemeye gelmesinin nedeni bir şey öğrenmek, seninle tanışmak değil."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Long, dry lists of acknowledgments are absolute attention killers in any context.",
+          "@tr": "Uzun, kuru teşekkür listeleri hangi ortamda olursa olsun dikkati öldürür."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Open and Close”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Open and Close” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Write down what you will say before your first sentence and after your last one. If either takes more than a sentence or two, cut it.",
+        "@tr": "İlk cümlenden önce ve son cümlenden sonra ne söyleyeceğini yaz. Biri bir iki cümleden uzunsa kısalt."
+      }
+    },
+    {
       "id": "stretch-or-skip-slides",
       "level": "experienced",
       "title": {
@@ -456,6 +585,15 @@
           },
           "sources": [
             { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "These slides are the one reason to put a lot of text on a slide. Sometimes you want plenty of text on the screen, and there is only one reason for it: a slide you can stretch if you reach it early and pass quickly if you reach it late. But there shouldn't be many such slides. If there are many, people will say: what kind of person is this, is this how you prepare a talk? If there are few, and you can talk about them without looking at the slide, then the slide does its job.",
+            "@tr": "Slayta çok yazı koymanın tek nedeni bu slaytlar. Bazen ekranda bir sürü metin gözüksün istersin. Bunun tek bir nedeni vardır, o neden dışında buna girmemelisin: o slayta erken geldiysem uzatabileyim, geç geldiysem hızlıca geçebileyim diye düşündüğün slaytlara fazlaca metin koyabilirsin. Ama böyle slaytların sayısı çok olmamalı. Çok olursa «bu ne biçim insan, böyle sunum mu hazırlanır» derler. Az olursa ve slayta bakmadan anlatabiliyorsan, o slayt tam görevini yapar."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
           ]
         },
         {
@@ -533,6 +671,10 @@
       "@tr": "Salonun seviyesini bilmiyorsan 101 anlatma."
     },
     {
+      "@en": "Speaking to one group? Hear its problems before the talk.",
+      "@tr": "Belli bir gruba mı konuşacaksın? Önce problemlerini dinle."
+    },
+    {
       "@en": "In a 15 to 20-minute talk, go straight to the message and keep it tight.",
       "@tr": "15-20 dakikalık konuşmada hemen mesaja gir, hap gibi anlat."
     },
@@ -545,16 +687,24 @@
       "@tr": "Büyük zihin haritasından, sadece aktaracaklarını taşıyan ikinci bir harita çıkar."
     },
     {
-      "@en": "Open with a story and close with one. Aim to come back to the opening story at the close.",
-      "@tr": "Hikâyeyle aç, hikâyeyle kapat. Kapanışta açılış hikâyesine dönmeyi hedefle."
+      "@en": "A story at the open is not a must, but it works. Coming back to it at the close works even better.",
+      "@tr": "Hikâyeyle açmak şart değil, ama etkili. Kapanışta o hikâyeye dönmek daha da etkili."
     },
     {
       "@en": "In your first talks, plan the jokes and the questions in advance.",
       "@tr": "İlk konuşmalarında esprileri ve soruları önceden planla."
     },
     {
+      "@en": "Check that the room knows your references. If you're not sure, leave the joke out.",
+      "@tr": "Göndermelerini salonun bildiğinden emin ol. Emin değilsen espriyi yapma."
+    },
+    {
       "@en": "Memorise the opening and the close.",
       "@tr": "Açılışı ve kapanışı ezberle."
+    },
+    {
+      "@en": "Keep the hello and the goodbye short.",
+      "@tr": "Merhabayı ve vedayı kısa tut."
     },
     {
       "@en": "Put in slides you can stretch and slides you can move through quickly.",

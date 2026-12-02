@@ -4,8 +4,8 @@
     "@tr": "Konuşma günü ve sahne, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "What I do before a talk, clothes in grey and black, talking to the room as if to close friends, the watch, and looking people in the eye.",
-    "@tr": "Konuşmadan önce yaptıklarım, gri ve siyah kıyafetler, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat ve insanların gözüne bakmak."
+    "@en": "Arriving an hour early, what I do before a talk, the talks before mine, clothes in grey and black, talking to the room as if to close friends, the watch, looking people in the eye, moving little on stage, and panels.",
+    "@tr": "Bir saat önce gitmek, konuşmadan önce yaptıklarım, benden önceki konuşmalar, gri ve siyah kıyafetler, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat, insanların gözüne bakmak, sahnede az hareket etmek ve paneller."
   },
   "head": {
     "heading": {
@@ -18,13 +18,67 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "The day has come. This module is about the hours before the talk and the minutes on stage: what I do before I go on, how I think of the room, how I keep track of the time and where I look.",
-          "@tr": "Büyük gün geldi. Bu modül konuşmadan önceki saatleri ve sahnedeki dakikaları anlatıyor: çıkmadan önce ne yaptığımı, salonu nasıl düşündüğümü, zamanı nasıl takip ettiğimi ve nereye baktığımı."
+          "@en": "The day has come. This module is about the hours before the talk and the minutes on stage: when I arrive and what I do before I go on, how I think of the room, how I keep track of the time, where I look, how I move and what I do on a panel.",
+          "@tr": "Büyük gün geldi. Bu modül konuşmadan önceki saatleri ve sahnedeki dakikaları anlatıyor: ne zaman vardığımı ve çıkmadan önce ne yaptığımı, salonu nasıl düşündüğümü, zamanı nasıl takip ettiğimi, nereye baktığımı, nasıl hareket ettiğimi ve bir panelde ne yaptığımı."
         }
       }
     ]
   },
   "lessons": [
+    {
+      "id": "an-hour-early",
+      "level": "beginner",
+      "title": {
+        "@en": "An hour early",
+        "@tr": "En az bir saat önce"
+      },
+      "principle": {
+        "@en": "Get to the venue at least an hour before your session. See the room, the stage, the doors and the control room before you go on.",
+        "@tr": "Mekâna oturumundan en az bir saat önce git. Salonu, sahneyi, kapıları ve rejiyi çıkmadan önce gör."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Always get to the venue at least an hour before your session. The earliest talks of the morning are an exception, of course, but even then try to get there at the earliest hour you can. Breathe in the place before your talk. Find your room. See the doors people come in and go out by, see the stage and the room you will speak in. Where the control room is, how the slides and the picture look: seeing these in advance adds a great deal. Maybe you will get in touch with people beforehand.",
+            "@tr": "Sunuma mutlaka oturumundan en az bir saat önce git. Sabahın en erken sunumları tabii ki buna dahil değil, ama onda bile gidebileceğin en erken saatte gitmeye çalış. Sunumundan önce mekânı teneffüs et. Salonunu bul. İnsanların giriş çıkış kapılarını, sahneyi, konuşma yapacağın salonu gör. Reji nerede, slaytlar ve görüntü nasıl, bunları önceden görmek sana büyük katma değer sağlar. Belki önceden iletişim kurarsın."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To do this you have to take the traffic, the rain and the weather into account. When you only just make it, the tiredness of the journey and the stress on top of it keep you from fully focusing on your talk.",
+            "@tr": "Bunu yapabilmek için trafiği, yağmuru, hava durumunu göz önünde bulundurman gerekir. Son anda yetiştiğinde yolculuğun yorgunluğu ve üstüne stres, konuşmana tam olarak odaklanmanı engeller."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "text": {
+            "@en": "One of the mishaps on my 2017 list was just this: you are late to your talk.",
+            "@tr": "2017'deki aksilikler listemde biri de tam buydu: konuşmana geç kalıyorsun."
+          },
+          "sources": [
+            {
+              "label": "said",
+              "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=22"
+            }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Write the travel plan for the day of your next talk: when you will leave, and how much margin you will leave for the traffic and the weather. When you arrive, walk the room, the stage and the control room before your talk.",
+        "@tr": "Bir sonraki konuşmanın günü için yol planını yaz: ne zaman çıkacağını, trafiğe ve havaya göre ne kadar pay bırakacağını. Vardığında konuşmandan önce salonu, sahneyi ve rejiyi gez."
+      }
+    },
     {
       "id": "before-the-talk",
       "level": "beginner",
@@ -72,6 +126,48 @@
       "exercise": {
         "@en": "Write the plan for the day of your next talk: when you wake up, what you eat and when, and what you do in the last half hour before you go on.",
         "@tr": "Bir sonraki konuşmanın günü için bir plan yaz: kaçta uyanacaksın, ne zaman ne yiyeceksin, sahneye çıkmadan önceki son yarım saatte ne yapacaksın."
+      }
+    },
+    {
+      "id": "the-talks-before-yours",
+      "level": "experienced",
+      "title": {
+        "@en": "The talks before yours",
+        "@tr": "Senden önceki konuşmalar"
+      },
+      "principle": {
+        "@en": "Watch the talks before yours, the keynote above all, and refer to them where it fits. However good or bad the talk before yours was, don't let it get you down.",
+        "@tr": "Senden önceki konuşmaları, özellikle keynote'u izle ve yeri gelince onlara atıf yap. Önceki konuşma ne kadar iyi ya da kötü geçmiş olursa olsun moralini bozmasın."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I recommend watching the earlier talks, and the conference's keynote above all. Once you have watched them, you may want to refer to the talks that came before yours. If you do, you make your talk more engaging for the audience.",
+            "@tr": "Önceki sunumları ve özellikle o konferansın keynote konuşmasını izlemeni tavsiye ederim. İzlediğinde kendi sunumundan önceki sunumlara atıf yapmak isteyebilirsin. Atıf yaparsan sunumunu izleyici için daha ilgi çekici hâle getirebilirsin."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The mistakes of the speakers before us, or their very impressive talks, shouldn't get us down. Don't think: a perfect orator gave a wonderful talk, and mine is going to come across as bland. Every talk is its own, and every talk means something in its own dynamics.",
+            "@tr": "Önceki konuşmacıların yaptığı hatalar ya da çok etkileyici sunumları moralimizi bozmamalı. «Mükemmel bir hatip harikulade bir sunum yaptı, ondan sonra benimki çok yavan kaçacak» diye düşünme. Çünkü her sunum kendine özel, her sunum kendi dinamiğinde bir şey ifade ediyor."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "At your next conference, watch the keynote and the talk just before yours. Write down one sentence from them that you could refer to in your own talk.",
+        "@tr": "Bir sonraki konferansında keynote'u ve senden hemen önceki konuşmayı izle. Onlardan, kendi konuşmanda atıf yapabileceğin bir cümleyi not al."
       }
     },
     {
@@ -270,12 +366,112 @@
         "@en": "In your next rehearsal in front of people, look at a different part of the room with each new slide. Afterwards, ask them whether they felt you were talking to them.",
         "@tr": "İnsanların önündeki bir sonraki provanda her yeni slaytta salonun başka bir yerine bak. Sonra onlara, kendileriyle konuştuğunu hissedip hissetmediklerini sor."
       }
+    },
+    {
+      "id": "move-little",
+      "level": "beginner",
+      "title": {
+        "@en": "Move little",
+        "@tr": "Az hareket et"
+      },
+      "principle": {
+        "@en": "Don't keep moving on stage. Take a step or two, stop, and talk.",
+        "@tr": "Sahnede sürekli hareket etme. Bir iki adım at, dur ve konuş."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Sometimes we see a speaker move a great deal. Some people like to talk while moving. But it tires the audience a lot. The most effective movement I have seen so far is a talk given within a small circle, with a deliberate step or two and with gestures. You take a step or two at most, stop and talk. When one part is over and the next begins, you take a step or two again. Constant movement is very tiring.",
+            "@tr": "Bazen konuşmacının çok hareket ettiğine tanık oluyoruz. Bazı insanlar hareket ederek konuşmayı sever. Ama bu izleyiciyi çok yorar. Şimdiye kadar gördüğüm en verimli hareket, küçük bir daire içinde, bilerek atılan bir iki adımla ve el kol hareketleriyle yapılan anlatı. En fazla bir iki adım atıp duruyorsun, konuşuyorsun. Bir bölüm bitip diğeri başladığında yine bir iki adım atıyorsun. Sürekli yapılan hareket çok yorucu olur."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Constant pacing can be tiring to watch. Pacing punctuated by stillness can be powerful.",
+          "@tr": "Sürekli volta atmak izleyeni yorabilir. Arada durulan volta ise güçlü olabilir."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Voice and Presence”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Voice and Presence” bölümü"
+        },
+        "lang": "en"
+      },
+      "gap": {
+        "@en": "I have given talks where I moved a lot too: talks where I kept moving from one end of the stage to the other.",
+        "@tr": "Ben de zaman zaman çok hareket ettiğim sunumlar yaptım. Sahnenin bir ucundan öbür ucuna sürekli hareket hâlinde konuştuğum oldu."
+      },
+      "exercise": {
+        "@en": "Record your next rehearsal from the back of the room. Watch it and count how many times you move without stopping. Then rehearse once more, taking a step or two only when a new part begins.",
+        "@tr": "Bir sonraki provanı salonun arkasından kaydet. İzle ve durmadan kaç kez yürüdüğünü say. Sonra bir kez daha prova et, sadece yeni bir bölüm başladığında bir iki adım at."
+      }
+    },
+    {
+      "id": "panels",
+      "level": "experienced",
+      "title": {
+        "@en": "Panels",
+        "@tr": "Paneller"
+      },
+      "principle": {
+        "@en": "Unless one of the panelists is someone everyone knows, a panel tends to be the session the audience finds most boring. Avoid panels if you can, and offer a talk of your own instead. If you join one, talk to the room, not to the moderator.",
+        "@tr": "İçinde herkesçe tanınan biri yoksa panel, izleyicinin en çok sıkıldığı oturum oluyor. Mümkünse panele katılma, yerine tek başına bir konuşma öner. Katılırsan moderatöre değil salona konuş."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Panel sessions at events, unless one of the panelists is someone everyone knows, are the sessions the audience finds most boring. The panelists have no eye contact with the audience, they talk sitting down, and there is no plan that keeps the conversation flowing.",
+            "@tr": "Panel şeklindeki etkinlik oturumları, konuşmacılar arasında herkesçe tanınan kişiler yoksa, izleyicilerin en çok sıkıldığı oturumlar oluyor. Konuşmacıların katılımcılarla göz temasının olmaması, oturarak konuşmaları ve akıcı bir konuşma planının olmaması buna etken."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "text": {
+            "@en": "So avoid panels if you can. When a panel invitation comes, offer a talk of your own instead. If you are going to join one, suggest doing it standing. If you really must join, speak in short, clear sentences, look at the audience rather than the moderator, and address them in a way that catches their interest. You can ask them questions too.",
+            "@tr": "Mümkünse paneli tercih etme. Panel daveti gelince yerine tek başına bir konuşma öner. Eğer katılacaksan, ayakta panele katılmayı öner. Eğer mutlaka katılacaksan kısa ve net cümleler kur, panel yöneticisine değil katılımcılara bakarak konuş ve onların ilgisini çekecek bir hitap kullan. Onlara sorular da sorabilirsin."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "@en": "On panels I have mostly sat. But now I suggest doing them standing.",
+        "@tr": "Panellerde çoğunlukla oturdum. Ama artık ayakta yapılmasını öneriyorum."
+      },
+      "exercise": {
+        "@en": "At your next panel invitation, ask the organiser whether the panel can be held standing. Before the panel, prepare one question to ask the room. On the panel, keep your sentences short and your eyes on the room, not on the moderator.",
+        "@tr": "Bir sonraki panel davetinde organizatöre panelin ayakta yapılıp yapılamayacağını sor. Panelden önce salona soracağın bir soru hazırla. Panelde cümlelerini kısa tut, gözün moderatörde değil salonda olsun."
+      }
     }
   ],
   "summary": [
     {
+      "@en": "Get there at least an hour early, and see the room and the stage.",
+      "@tr": "En az bir saat önce git, salonu ve sahneyi gör."
+    },
+    {
       "@en": "Don't come tired, and go to the toilet beforehand.",
       "@tr": "Yorgun gelme, öncesinde tuvalete git."
+    },
+    {
+      "@en": "Watch the talks before yours and refer to them, but don't let them get you down.",
+      "@tr": "Senden önceki konuşmaları izle, atıf yap, ama moralini bozmasınlar."
     },
     {
       "@en": "Wear grey and black, so the attention stays on the words and the screen.",
@@ -292,6 +488,14 @@
     {
       "@en": "Look people in the eye.",
       "@tr": "İnsanların gözüne bak."
+    },
+    {
+      "@en": "Don't keep moving: a step or two, then stop and talk.",
+      "@tr": "Sürekli hareket etme: bir iki adım, sonra dur ve konuş."
+    },
+    {
+      "@en": "Avoid panels if you can; on one, talk to the room in short sentences.",
+      "@tr": "Mümkünse panele katılma; katılırsan salona kısa cümlelerle konuş."
     }
   ]
 }

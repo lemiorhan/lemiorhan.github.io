@@ -4,8 +4,8 @@
     "@tr": "Online konuşmalar, podcast'ler ve röportajlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Speaking when what faces you is an empty screen, not a room, and the microphone and camera I use.",
-    "@tr": "Karşında salon değil boş bir ekran olduğunda konuşmak ve kullandığım mikrofon ile kamera."
+    "@en": "Speaking when what faces you is an empty screen, not a room, looking at the camera while your notes are in front of you, and the microphone and camera I use.",
+    "@tr": "Karşında salon değil boş bir ekran olduğunda konuşmak, notların önündeyken kameraya bakmak ve kullandığım mikrofon ile kamera."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "Not every talk has a room. Some happen on a screen, in a podcast or in an interview. This module is short: what changes when no one is in front of you, and the microphone and camera I use.",
-          "@tr": "Her konuşmanın bir salonu yok. Bazıları bir ekranda, bir podcast'te ya da bir röportajda olur. Bu modül kısa: karşında kimse olmadığında neyin değiştiği ve kullandığım mikrofon ile kamera."
+          "@en": "Not every talk has a room. Some happen on a screen, in a podcast or in an interview. This module is short: what changes when no one is in front of you, where your eyes go, and the microphone and camera I use.",
+          "@tr": "Her konuşmanın bir salonu yok. Bazıları bir ekranda, bir podcast'te ya da bir röportajda olur. Bu modül kısa: karşında kimse olmadığında neyin değiştiği, gözlerinin nereye gittiği ve kullandığım mikrofon ile kamera."
         }
       }
     ]
@@ -62,6 +62,33 @@
       }
     },
     {
+      "id": "the-camera-and-your-notes",
+      "level": "beginner",
+      "title": {
+        "@en": "The camera and your notes",
+        "@tr": "Kamera ve notların"
+      },
+      "principle": {
+        "@en": "When your camera is on, look at the camera. Place it so that looking at your notes doesn't take your eyes far from it.",
+        "@tr": "Kameran açıksa kameraya bak. Kamerayı öyle yerleştir ki notlarına bakarken ondan çok uzaklaşma."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In an online talk, if the cameras are on and your face is on screen, it is good to look at the camera. But of course, in those online meetings you will want to look at your notes too. That is possible as well. Place your camera so that when you look at your notes, you haven't moved far from the camera.",
+            "@tr": "Online sunumda kameralar açıksa, yani yüzün görünüyorsa, kameraya bakman iyi olur. Ama tabii ki o online toplantılarda notlarına da bakmak isteyeceksin. O da mümkün. Kameranı öyle yerleştir ki notlarına bakarken kameradan da çok uzaklaşmamış ol."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Put your notes where you will read them during the talk, and record yourself for a minute while you read them. If your eyes drift away from the camera, move the notes and the camera closer together.",
+        "@tr": "Notlarını konuşma sırasında okuyacağın yere koy ve onlara bakarken kendini bir dakika kaydet. Gözlerin kameradan kayıyorsa notları ve kamerayı birbirine yaklaştır."
+      }
+    },
+    {
       "id": "a-good-microphone",
       "level": "beginner",
       "title": {
@@ -93,6 +120,10 @@
     {
       "@en": "Online, you talk into a void. Know it before you start.",
       "@tr": "Online konuşmada boşluğa konuşursun. Bunu başlamadan bil."
+    },
+    {
+      "@en": "Look at the camera, and keep your notes close to it.",
+      "@tr": "Kameraya bak, notlarını kameraya yakın tut."
     },
     {
       "@en": "Get a good microphone.",

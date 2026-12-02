@@ -4,8 +4,8 @@
     "@tr": "Konuşmadan sonra, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Sharing the deck and the video, staying for the chats, asking people you trust for negative feedback, asking yourself what went wrong, and giving a talk again with something new in it.",
-    "@tr": "Slaytları ve videoyu paylaşmak, sohbete kalmak, güvendiğin insanlardan olumsuz geri bildirim istemek, kendine neyin ters gittiğini sormak ve bir konuşmayı içine yeni bir şey katarak yeniden yapmak."
+    "@en": "Sharing the deck and the video, an extended version with what you cut, staying for the chats, asking people you trust for negative feedback, a thank-you mail to the organisers, asking yourself what went wrong, and giving a talk again with something new in it.",
+    "@tr": "Slaytları ve videoyu paylaşmak, çıkardıklarını geri eklediğin genişletilmiş hâl, sohbete kalmak, güvendiğin insanlardan olumsuz geri bildirim istemek, organizatörlere teşekkür maili, kendine neyin ters gittiğini sormak ve bir konuşmayı içine yeni bir şey katarak yeniden yapmak."
   },
   "head": {
     "heading": {
@@ -72,6 +72,51 @@
       }
     },
     {
+      "id": "an-extended-version",
+      "level": "experienced",
+      "title": {
+        "@en": "The extended version",
+        "@tr": "Genişletilmiş hâli"
+      },
+      "principle": {
+        "@en": "Go over the deck once more before you share it online. Add back the topics you cut to fit the slot, and call it the extended version.",
+        "@tr": "Slaytları online paylaşmadan önce bir kez daha gözden geçir. Süreye sığdırmak için çıkardığın konuları geri ekle ve buna extended version de."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Before I share my deck online, I always review it. For a good part of my talks, I have, say, material that fits 45 minutes. But to make it fit 45 minutes, I have taken out one or two topics, and they are important ones.",
+            "@tr": "Sunum materyalimi online ortamda paylaşmadan önce her zaman bir review yaparım. Sunumlarımın önemli bir kısmında elimde mesela 45 dakikaya yetişecek bir materyal vardır. Ama aslında 45 dakika olsun diye bir iki konuyu çıkarmışımdır. Ve o konular önemli konulardır."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Before I share the deck, I add back the topics I took out before the talk, and I call it the extended version, or the extended edition. Think of it as the expanded form of the talk.",
+            "@tr": "Sunumdan önce çıkardığım konuları paylaşmadan önce geri ekliyorum ve ona extended version ya da extended edition diyorum. Sunumun genişletilmiş hâli gibi düşünebilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Two of the decks I shared on Speaker Deck as extended versions: [Git Anti-Patterns: Extended Version With 28 Common Anti-Patterns](https://speakerdeck.com/lemiorhan/git-anti-patterns-extended-version-with-28-common-anti-patterns){lang=en} (2017) and [Pure Agile: Building a Culture Without Scrum, Kanban and XP - Extended Version v22.11](https://speakerdeck.com/lemiorhan/pure-agile-building-a-culture-without-scrum-kanban-and-xp-extended-version-v22-dot-11){lang=en} (2022).",
+            "@tr": "Speaker Deck'te extended version olarak paylaştığım deck'lerden ikisi: [Git Anti-Patterns: Extended Version With 28 Common Anti-Patterns](https://speakerdeck.com/lemiorhan/git-anti-patterns-extended-version-with-28-common-anti-patterns){lang=en} (2017) ve [Pure Agile: Building a Culture Without Scrum, Kanban and XP - Extended Version v22.11](https://speakerdeck.com/lemiorhan/pure-agile-building-a-culture-without-scrum-kanban-and-xp-extended-version-v22-dot-11){lang=en} (2022)."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "While you fit your next talk to its slot, keep a list of the topics you cut. Before you share the deck, decide which of them to add back, and name the shared deck the extended version.",
+        "@tr": "Bir sonraki konuşmanı süreye sığdırırken çıkardığın konuların listesini tut. Slaytları paylaşmadan önce hangilerini geri ekleyeceğine karar ver ve paylaştığın deck'e extended version adını ver."
+      }
+    },
+    {
       "id": "stay-and-ask",
       "level": "beginner",
       "title": {
@@ -108,6 +153,33 @@
       }
     },
     {
+      "id": "thank-the-organisers",
+      "level": "beginner",
+      "title": {
+        "@en": "A thank-you mail",
+        "@tr": "Teşekkür maili"
+      },
+      "principle": {
+        "@en": "A thank-you mail to the organisers after the talk is a thoughtful touch. Try it.",
+        "@tr": "Konuşmadan sonra organizatörlere teşekkür maili atmak ince bir davranış. Dene."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Sending the organisers a thank-you mail after the talk is a thoughtful thing to do. You could try it.",
+            "@tr": "Sunumdan sonra organizatörlere teşekkür maili atmak ince bir davranış. Bunu deneyebilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Within a day of your next talk, write the organisers a short thank-you mail. Name one thing they did that made your talk easier.",
+        "@tr": "Bir sonraki konuşmandan sonraki bir gün içinde organizatörlere kısa bir teşekkür maili yaz. İşini kolaylaştıran bir şeyi adıyla an."
+      }
+    },
+    {
       "id": "ask-what-went-wrong",
       "level": "beginner",
       "title": {
@@ -115,8 +187,8 @@
         "@tr": "Neyin ters gittiğini sor"
       },
       "principle": {
-        "@en": "After every talk, ask yourself what you did wrong. Try something new in the next one.",
-        "@tr": "Her konuşmadan sonra kendine neyi yanlış yaptığını sor. Bir sonrakinde yeni bir şey dene."
+        "@en": "After every talk, ask yourself what you did wrong, and give yourself your own feedback. Try something new in the next one.",
+        "@tr": "Her konuşmadan sonra kendine neyi yanlış yaptığını sor ve kendi geri bildirimini ver. Bir sonrakinde yeni bir şey dene."
       },
       "practice": [
         {
@@ -127,11 +199,20 @@
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4047s" }
           ]
+        },
+        {
+          "text": {
+            "@en": "After a talk especially, you need to assess yourself in your own way: did you manage the time well, did everything look right on the screen, did you say what you had to say at the transitions between slides, did you use your voice well? Feedback from others matters, of course. But what matters is being aware of all this, and being able to give yourself your own feedback.",
+            "@tr": "Özellikle sunumlardan sonra zamanı doğru yönetip yönetmediğine, ekranda her şeyin düzgün gözüküp gözükmediğine, slaytlar arası geçişlerde söylemen gerekenleri söyleyip söylemediğine, sesini düzgün kullanıp kullanmadığına dair kendince bir değerlendirme yapman gerekir. Başkasından geri bildirim almak tabii ki önemli. Ama önemli olan tüm bunların farkında olup kendi geri bildirimini verebilmen."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
         }
       ],
       "exercise": {
-        "@en": "The day after your talk, write three lines: what you did wrong, what you could have done better, and what you will try next time.",
-        "@tr": "Konuşmandan sonraki gün üç satır yaz: neyi yanlış yaptın, neyi daha iyi yapabilirdin, bir sonrakinde neyi deneyeceksin."
+        "@en": "The day after your talk, answer four questions: did you manage the time, did everything look right on the screen, did you say what you had to at the transitions, did you use your voice well? Then write one line on what you will try next time.",
+        "@tr": "Konuşmandan sonraki gün dört soruya cevap yaz: zamanı yönettin mi, ekranda her şey düzgün göründü mü, geçişlerde söylemen gerekenleri söyledin mi, sesini iyi kullandın mı? Sonra bir sonrakinde neyi deneyeceğini bir satırla yaz."
       }
     },
     {
@@ -192,12 +273,20 @@
       "@tr": "Slaytları ve videoyu paylaş, nerede olduklarını söyle."
     },
     {
+      "@en": "Before sharing, add back what you cut: the extended version.",
+      "@tr": "Paylaşmadan önce çıkardıklarını geri ekle: extended version."
+    },
+    {
       "@en": "Stay for the chats, and ask someone you trust for the negative.",
       "@tr": "Sohbete kal, güvendiğin birinden olumsuzu iste."
     },
     {
-      "@en": "Ask what went wrong, and try something new next time.",
-      "@tr": "Neyin ters gittiğini sor, bir dahakine yeni bir şey dene."
+      "@en": "Try sending the organisers a thank-you mail.",
+      "@tr": "Organizatörlere teşekkür maili atmayı dene."
+    },
+    {
+      "@en": "Ask what went wrong, give yourself your own feedback, and try something new next time.",
+      "@tr": "Neyin ters gittiğini sor, kendi geri bildirimini ver, bir dahakine yeni bir şey dene."
     },
     {
       "@en": "Give a talk again, never the same way.",

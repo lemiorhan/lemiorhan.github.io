@@ -45,6 +45,15 @@
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4349s" }
           ]
+        },
+        {
+          "text": {
+            "@en": "At the start of my speaking career I was always told: you should be able to talk without looking at the slides. That felt very hard to me, because the slides are in fact my speaking notes. I look at the two words on a slide and decide what I will say. So how could I talk without looking at them? Over the years I noticed this: if, for each slide, I can remember one or two words of its main theme, I don't need to look at the slide. To do that, you have to rehearse beforehand, alone, in front of the computer.",
+            "@tr": "Konuşma kariyerimin başında bana hep şöyle söylenmişti: slaytlara bakmadan konuşabilmelisin. Bu bana çok zor gelmişti, çünkü slaytlar aslında benim konuşma notlarım. Oradaki iki kelimeye bakarak ne diyeceğime karar veriyorum. Sunuma bakmadan nasıl konuşabilirim? Sonra yıllar içinde şunu fark ettim: her slayt için o slaytın ana temasından bir iki kelimeyi hatırlayabilirsem slayta bakmama gerek kalmıyor. Bunu yapabilmek için de önceden tek başına bilgisayarın karşısında prova yapman gerekir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
+          ]
         }
       ],
       "quote": {

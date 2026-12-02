@@ -4,8 +4,8 @@
     "@tr": "Konuşmacı olarak büyümek, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Watching good speakers, practising in safe rooms first, going after the chance to speak, submitting again after rejections and finding masters.",
-    "@tr": "İyi konuşmacıları izlemek, önce güvenli salonlarda pratik yapmak, konuşma fırsatının peşine düşmek, reddedilince yeniden başvurmak ve ustalar bulmak."
+    "@en": "Watching good speakers and listening to good voices, practising in safe rooms first, going after the chance to speak, submitting again after rejections and finding masters.",
+    "@tr": "İyi konuşmacıları izlemek ve iyi sesleri dinlemek, önce güvenli salonlarda pratik yapmak, konuşma fırsatının peşine düşmek, reddedilince yeniden başvurmak ve ustalar bulmak."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "One talk doesn't make a speaker. This module is about how I grew as one: whom I watch, where I practised, how I went after the chance to speak, what rejections taught me and who my masters were.",
-          "@tr": "Bir konuşma insanı konuşmacı yapmaz. Bu modül konuşmacı olarak nasıl büyüdüğümü anlatıyor: kimi izlediğimi, nerede pratik yaptığımı, konuşma fırsatının peşine nasıl düştüğümü, reddedilmenin bana ne öğrettiğini ve ustalarımın kim olduğunu."
+          "@en": "One talk doesn't make a speaker. This module is about how I grew as one: whom I watch and listen to, where I practised, how I went after the chance to speak, what rejections taught me and who my masters were.",
+          "@tr": "Bir konuşma insanı konuşmacı yapmaz. Bu modül konuşmacı olarak nasıl büyüdüğümü anlatıyor: kimi izleyip dinlediğimi, nerede pratik yaptığımı, konuşma fırsatının peşine nasıl düştüğümü, reddedilmenin bana ne öğrettiğini ve ustalarımın kim olduğunu."
         }
       }
     ]
@@ -33,8 +33,8 @@
         "@tr": "İyi konuşmacılardan öğren"
       },
       "principle": {
-        "@en": "To give good talks, watch people who give good talks and think about why they are good.",
-        "@tr": "İyi konuşmak için iyi konuşanları izle ve neden iyi olduklarını düşün."
+        "@en": "To give good talks, watch people who give good talks and think about why they are good. Listen, too, to people who use their voice well.",
+        "@tr": "İyi konuşmak için iyi konuşanları izle ve neden iyi olduklarını düşün. Sesini iyi kullananları da dinle."
       },
       "practice": [
         {
@@ -53,6 +53,15 @@
           },
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=IdBSKIbfAtk&t=2727s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Good podcasters and voice artists use their voices very professionally. I mean professional podcasters. When you listen to them, try to notice their intonation, where they pause and where they speed up. Because using your voice well is very, very important.",
+            "@tr": "İyi podcast'çiler ve seslendirme sanatçıları seslerini çok profesyonel kullanırlar. Profesyonel podcast'çilerden bahsediyorum. Onları dinlerken tonlamalarını, nerede durup nerede hızlandıklarını gözlemlemeye çalış. Çünkü sesi iyi kullanmak çok ama çok önemli."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-02" }
           ]
         }
       ],
@@ -246,8 +255,8 @@
   ],
   "summary": [
     {
-      "@en": "Watch good speakers, and think about why they are good.",
-      "@tr": "İyi konuşmacıları izle, neden iyi olduklarını düşün."
+      "@en": "Watch good speakers, listen to good voices, and think about why they are good.",
+      "@tr": "İyi konuşmacıları izle, iyi sesleri dinle, neden iyi olduklarını düşün."
     },
     {
       "@en": "Practise in safe rooms before the big stage.",
