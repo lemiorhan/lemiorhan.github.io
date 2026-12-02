@@ -4,8 +4,8 @@
     "@tr": "Konuşma günü ve sahne, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Arriving an hour early, what I do before a talk, the talks before mine, clothes in grey and black, talking to the room as if to close friends, the watch, looking people in the eye, moving little on stage, and panels.",
-    "@tr": "Bir saat önce gitmek, konuşmadan önce yaptıklarım, benden önceki konuşmalar, gri ve siyah kıyafetler, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat, insanların gözüne bakmak, sahnede az hareket etmek ve paneller."
+    "@en": "Sharing the talk a week before, arriving an hour early, what I do before a talk, the talks before mine, clothes in grey and black, talking to the room as if to close friends, the watch, looking people in the eye, moving little on stage, and panels.",
+    "@tr": "Konuşmayı bir hafta önce paylaşmak, bir saat önce gitmek, konuşmadan önce yaptıklarım, benden önceki konuşmalar, gri ve siyah kıyafetler, salona yakın arkadaşlarımla konuşur gibi konuşmak, saat, insanların gözüne bakmak, sahnede az hareket etmek ve paneller."
   },
   "head": {
     "heading": {
@@ -18,13 +18,43 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "The day has come. This module is about the hours before the talk and the minutes on stage: when I arrive and what I do before I go on, how I think of the room, how I keep track of the time, where I look, how I move and what I do on a panel.",
-          "@tr": "Büyük gün geldi. Bu modül konuşmadan önceki saatleri ve sahnedeki dakikaları anlatıyor: ne zaman vardığımı ve çıkmadan önce ne yaptığımı, salonu nasıl düşündüğümü, zamanı nasıl takip ettiğimi, nereye baktığımı, nasıl hareket ettiğimi ve bir panelde ne yaptığımı."
+          "@en": "The day is near. This module is about the week before the talk, the hours before it and the minutes on stage: how I share it, when I arrive and what I do before I go on, how I think of the room, how I keep track of the time, where I look, how I move and what I do on a panel.",
+          "@tr": "Büyük gün yaklaştı. Bu modül konuşmadan önceki haftayı, önceki saatleri ve sahnedeki dakikaları anlatıyor: konuşmayı nasıl paylaştığımı, ne zaman vardığımı ve çıkmadan önce ne yaptığımı, salonu nasıl düşündüğümü, zamanı nasıl takip ettiğimi, nereye baktığımı, nasıl hareket ettiğimi ve bir panelde ne yaptığımı."
         }
       }
     ]
   },
   "lessons": [
+    {
+      "id": "share-it-a-week-before",
+      "level": "beginner",
+      "title": {
+        "@en": "Share it a week before",
+        "@tr": "Bir hafta önce paylaş"
+      },
+      "principle": {
+        "@en": "A week before the talk, share it on social media with its title and a screenshot.",
+        "@tr": "Konuşmadan bir hafta önce onu başlığı ve bir ekran görüntüsüyle sosyal medyada paylaş."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Sharing your talk on social media a week before, with its title and a screenshot, is a good practice. That way the people who will attend the event come to your talk. And those who are planning to come to the event may buy a ticket, knowing you will be there. So it helps the organisers too.",
+            "@tr": "Sunumdan bir hafta önce sunumu başlığıyla ve bir ekran görüntüsüyle sosyal medyada paylaşmak güzel bir pratik. Böylece o etkinliğe katılacak olanlar senin sunumuna gelir. Etkinliğe gelmeyi planlayanlar da senin orada olduğunu bilerek belki bilet alır. Bu sayede organizasyona da bir faydası dokunur."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Put a reminder in your calendar for a week before your next talk. That day, share its title and one screenshot from your slides, and say where and when you will speak.",
+        "@tr": "Bir sonraki konuşmandan bir hafta öncesine takvimine bir hatırlatma koy. O gün konuşmanın başlığını ve slaytlarından bir ekran görüntüsünü paylaş, nerede ve ne zaman konuşacağını yaz."
+      }
+    },
     {
       "id": "an-hour-early",
       "level": "beginner",
@@ -461,6 +491,10 @@
     }
   ],
   "summary": [
+    {
+      "@en": "A week before, share the talk with its title and a screenshot.",
+      "@tr": "Bir hafta önce konuşmayı başlığı ve bir ekran görüntüsüyle paylaş."
+    },
     {
       "@en": "Get there at least an hour early, and see the room and the stage.",
       "@tr": "En az bir saat önce git, salonu ve sahneyi gör."
