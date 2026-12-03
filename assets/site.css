@@ -905,7 +905,7 @@ a:hover { text-decoration-color: var(--accent); }
 /* Community */
 
 .item + .item { margin-top: 2.5rem; }
-.item h3 {
+.item h2 {
   margin: 0;
   font-size: 1.35rem;
   font-weight: 700;

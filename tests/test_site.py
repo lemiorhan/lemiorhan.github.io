@@ -125,6 +125,10 @@ def plain(markdown):
     return re.sub(r'\[\^(\d+)\]', r'[\1]', re.sub(r'\[([^\]]+)\]\([^)\s]+\)(?:\{lang=[a-z]{2}\})?', r'\1', markdown))
 
 
+def words_of(node):
+    return [w for c in node.children for w in (c.split() if isinstance(c, str) else words_of(c))]
+
+
 def blocks_of(data, kind):
     parts = [data.get('head', {})] + data.get('sections', [])
     return [b for part in parts for b in part.get('blocks', []) if isinstance(b, dict) and b.get('type') == kind]
@@ -2383,6 +2387,26 @@ class BuiltSite(unittest.TestCase):
             self.assertGreater(len(refs), 0, name)
             self.assertGreater(len(contents), 0, name)
 
+    def test_no_heading_skips_a_level(self):
+        pairs = 0
+        for name, tree in self.trees.items():
+            levels = [int(n.tag[1]) for n in tree.walk() if n.tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6')]
+            for before, after in zip(levels, levels[1:]):
+                self.assertLessEqual(after, before + 1, '{}: h{} followed by h{}'.format(name, before, after))
+                pairs += 1
+        self.assertIn('community', self.trees)
+        self.assertGreater(pairs, len(self.trees))
+
+    def test_an_item_title_is_styled_at_the_level_it_is_written(self):
+        titles = [n for n in self.trees['community'].walk()
+                  if n.tag in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6') and n.parent and 'item' in n.parent.classes()]
+        self.assertEqual(len(titles), sum(len(b['items']) for b in blocks_of(self.content('community'), 'items')))
+        self.assertGreater(len(titles), 0)
+        with open(os.path.join(ROOT, 'assets', 'site.css'), encoding='utf-8') as f:
+            css = f.read()
+        for tag in {n.tag for n in titles}:
+            self.assertEqual(css_values(css, '.item ' + tag, 'font-size'), ['1.35rem'], tag)
+
     def test_contents_lists_every_section_heading_in_order(self):
         seen = 0
         for name, tree in self.trees.items():
@@ -4017,9 +4041,24 @@ class BuiltSite(unittest.TestCase):
             self.assertEqual([li.find(has_class('meta'))[0].all_text() for li in items], metas, m)
             heads += metas
         self.assertEqual(hub, heads)
-        before_the_talk = {'en': 'Beginner · 2 min read', 'tr': 'Yeni başlayan · 1 dk okuma'}[self.lang]
-        section, = [s for s in self.trees[self.COURSE + '/on-the-day'].find(has_class('lesson')) if s.attrs['id'] == 'before-the-talk']
-        self.assertEqual(section.find(has_class('lesson-meta'))[0].all_text(), before_the_talk)
+
+    LESSON_MINUTES = {'en': r' · (\d+) min read$', 'tr': r' · (\d+) dk okuma$'}
+
+    def test_a_lesson_reads_in_its_words_over_two_hundred_rounded_up(self):
+        modules, _, data = self.course()
+        checked = 0
+        for m in modules:
+            for section in self.trees[self.COURSE + '/' + m].find(has_class('lesson')):
+                meta = section.find(has_class('lesson-meta'))[0].all_text()
+                minutes = re.search(self.LESSON_MINUTES[self.lang], meta)
+                if not minutes:
+                    continue
+                body, = section.find(has_class('section-body'))
+                self.assertEqual(int(minutes.group(1)), math.ceil(len(words_of(body)) / 200), section.attrs['id'])
+                checked += 1
+        written = sum(1 for m in modules for lesson in data[m]['lessons'] if set(lesson) != {'id', 'level', 'title'})
+        self.assertEqual(checked, written)
+        self.assertGreater(checked, 0)
 
     COURSE_STATS = {'en': r'(\d+) modules · (\d+) lessons · (\d+) min read in total',
                     'tr': r'(\d+) modül · (\d+) ders · toplam (\d+) dk okuma'}

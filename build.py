@@ -305,7 +305,7 @@ def block_items(b, page):
         if item.get('url'):
             title = '<a href="{}">{}</a>'.format(attr(item['url']), title)
         out.append('<article class="item">')
-        out.append('  <h3>{}</h3>'.format(title))
+        out.append('  <h2>{}</h2>'.format(title))
         if item.get('meta'):
             out.append('  <p class="meta">{}</p>'.format(inline(item['meta'])))
         out.append('  <p>{}</p>'.format(inline(item['text'])))
