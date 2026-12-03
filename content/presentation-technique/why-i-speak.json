@@ -4,8 +4,8 @@
     "@tr": "Neden konuşuyorum, korkuyla nasıl yaşıyorum, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Why I go on stage, how speaking brings me people, how I broke my stage fright, why I don't tell the room I am nervous, the question that calms my nerves as I go on, what a speaker is not there to prove, and why I stay humble on stage.",
-    "@tr": "Neden sahneye çıkıyorum, konuşmak beni insanlarla nasıl tanıştırıyor, sahne korkumu nasıl kırdım, heyecanımı neden salona söylemiyorum, sahneye çıkarken heyecanımı hangi soruyla yatıştırıyorum, bir konuşmacı orada neyi kanıtlamak için bulunmuyor ve sahnede neden alçak gönüllü kalıyorum."
+    "@en": "Why I go on stage, how speaking brings me people, how I broke my stage fright, why I don't tell the room I am nervous, why I don't open with an apology, the question that calms my nerves as I go on, what a speaker is not there to prove, and why I stay humble on stage.",
+    "@tr": "Neden sahneye çıkıyorum, konuşmak beni insanlarla nasıl tanıştırıyor, sahne korkumu nasıl kırdım, heyecanımı neden salona söylemiyorum, konuşmaya neden özürle başlamıyorum, sahneye çıkarken heyecanımı hangi soruyla yatıştırıyorum, bir konuşmacı orada neyi kanıtlamak için bulunmuyor ve sahnede neden alçak gönüllü kalıyorum."
   },
   "head": {
     "heading": {
@@ -367,8 +367,8 @@
         "@tr": "Sahnede alçak gönüllü ol"
       },
       "principle": {
-        "@en": "Be humble on stage. Let people feel that you can make mistakes and that this is normal. That is not the same as telling the room you are nervous.",
-        "@tr": "Sahnede alçak gönüllü ol. Hata yapabileceğini ve bunun normal olduğunu hissettir. Bu, heyecanını salona söylemek demek değil."
+        "@en": "Be humble on stage. Let people feel that you can make mistakes and that this is normal. That is not the same as telling the room you are nervous, or opening with an apology.",
+        "@tr": "Sahnede alçak gönüllü ol. Hata yapabileceğini ve bunun normal olduğunu hissettir. Bu, heyecanını salona söylemek ya da özür dileyerek başlamak demek değil."
       },
       "practice": [
         {
@@ -455,6 +455,54 @@
       "exercise": {
         "@en": "In your next rehearsal, start without a single sentence about how you feel. Go straight into your opening story.",
         "@tr": "Bir sonraki provanda nasıl hissettiğine dair tek bir cümle kurmadan başla. Doğrudan açılış hikâyene gir."
+      }
+    },
+    {
+      "id": "dont-start-with-an-apology",
+      "level": "beginner",
+      "title": {
+        "@en": "Don't start with an apology",
+        "@tr": "Özürle başlama"
+      },
+      "principle": {
+        "@en": "Don't open your talk with an apology. There is no use in lowering the audience's expectations before you have told them anything.",
+        "@tr": "Konuşmaya özür dileyerek başlama. Daha hiçbir şey anlatmadan dinleyicinin beklentisini düşürmenin faydası yok."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "This is advice Serdar Kuzuloğlu insists on, and I agree with it. Don't start a talk with sentences like these: “I'll try to tell you as best I can”, “I'll talk about it as well as my tongue allows”, “I didn't have much time to prepare”, “I apologise in advance for my mistakes”, “I hope I won't bore you too much”.",
+            "@tr": "Serdar Kuzuloğlu'nun özellikle üzerinde durduğu, benim de katıldığım bir öneri bu. Konuşmaya şu tür cümlelerle başlama: «Elimden geldiğince anlatmaya çalışacağım», «Dilim döndüğünce bahsedeceğim», «Çok fazla hazırlanma fırsatım olmadı», «Hatalarım olursa şimdiden kusura bakmayın», «Umarım sizi çok sıkmam»."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "You may not have prepared enough. You may not feel well. But you don't have to tell the audience that at the very start of the talk. There is no use in lowering their expectations before you have told them anything.",
+            "@tr": "Yeterince hazırlanamamış olabilirsin. Kendini iyi hissetmiyor olabilirsin. Ama bunları daha konuşmanın başında dinleyiciye söylemek zorunda değilsin. Henüz hiçbir şey anlatmadan dinleyicinin beklentisini düşürmenin bir faydası yok."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Before a talk, never say things like “as best I can” or “as well as my tongue allows”. These are the lines of clumsy presenters, not of humble ones.",
+          "@tr": "Sunum öncesinde “elimden geldiği kadarıyla”, “dilimin döndüğünce” gibi laflar asla etmeyin. Bunlar alçakgönüllülerin değil beceriksiz sunucuların replikleridir."
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "Write down the first three sentences of your opening. If any of them apologises, or says “as best I can” or “I hope I won't bore you”, delete it and go straight into the subject.",
+        "@tr": "Açılışının ilk üç cümlesini yaz. İçlerinde özür, «elimden geldiğince» ya da «umarım sıkmam» gibi bir ifade varsa sil ve doğrudan konuya gir."
       }
     },
     {
@@ -562,6 +610,10 @@
     {
       "@en": "Being nervous is normal. Don't tell the room.",
       "@tr": "Heyecanlanmak normal. Salona söyleme."
+    },
+    {
+      "@en": "Don't start with an apology; don't lower expectations before you begin.",
+      "@tr": "Özürle başlama, daha başlamadan beklentiyi düşürme."
     },
     {
       "@en": "The nerves before going on never end. Ask yourself: what do I lose?",

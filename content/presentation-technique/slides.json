@@ -4,8 +4,8 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence and reminds you with its keywords, no bullet lists, one claim per slide, a message rather than a decoration, an answer split over two slides, curiosity instead of an agenda, fonts you love, the size of the screen, a tool you know inside out, your name at the start and the end, every quote with its source, and the good slides of others.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen ve keyword'leriyle sana hatırlatan slayt, madde işaretsiz sayfalar, slayt başına tek iddia, süs yerine mesaj, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, ekranın boyutu, avucunun içi gibi bildiğin bir araç, başta ve sonda adın, kaynağıyla verilen alıntılar ve başkalarının iyi slaytları."
+    "@en": "Slides come after the scenario: a slide that supports your sentence and reminds you with its keywords, no bullet lists, one claim per slide, a message rather than a decoration, an answer split over two slides, curiosity instead of an agenda, fonts you love, the size of the screen, a tool you know inside out, your name at the start and the end, every quote with its source, copyright and licences, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen ve keyword'leriyle sana hatırlatan slayt, madde işaretsiz sayfalar, slayt başına tek iddia, süs yerine mesaj, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, ekranın boyutu, avucunun içi gibi bildiğin bir araç, başta ve sonda adın, kaynağıyla verilen alıntılar, telif hakları ve lisanslar ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
@@ -559,6 +559,72 @@
       }
     },
     {
+      "id": "copyright-and-licences",
+      "level": "beginner",
+      "title": {
+        "@en": "Copyright and licences",
+        "@tr": "Telif hakları ve lisanslar"
+      },
+      "principle": {
+        "@en": "Check the right to use every photo, icon, illustration and video you put on a slide. A visual anyone can reach on the internet is not one you can use freely.",
+        "@tr": "Slayta koyduğun her fotoğrafın, ikonun, illüstrasyonun ve videonun kullanım hakkına bak. İnternette herkesin erişebildiği bir görsel, onu özgürce kullanabileceğin anlamına gelmez."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "One of the things that worries me most when I prepare a talk is the licences of the visuals I use. You have to mind the rights to the photos, icons, illustrations and videos you add to your deck. That anyone can reach a picture on the internet doesn't mean you can use it freely.",
+            "@tr": "Sunum hazırlarken beni en çok tedirgin eden konulardan biri kullandığım görsellerin lisansları. Sunumuna eklediğin fotoğrafların, ikonların, illüstrasyonların ve videoların kullanım haklarına dikkat etmelisin. Bir görselin internette herkesin erişimine açık olması, onu özgürce kullanabileceğin anlamına gelmiyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I often use icons from Flaticon in my talks, so I have had a paid account there for a long time. When I need to, I buy the licence for what I use.",
+            "@tr": "Sunumlarımda Flaticon'daki ikonları sık kullanıyorum. Bu yüzden uzun zamandır orada ücretli bir hesabım var. Kullandığım materyaller için gerektiğinde lisans satın almayı tercih ediyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "You can also use visuals published under a Creative Commons licence. But each of these licences has its own terms: some ask you to credit the author, some limit commercial use or changes to the work.",
+            "@tr": "Creative Commons lisansıyla yayımlanan görsellerden de yararlanabilirsin. Ama bu lisansların her birinin kendi kullanım koşulu var: bazıları eser sahibine atıf yapmanı ister, bazıları ticari kullanımı ya da eser üzerinde değişiklik yapmayı kısıtlar."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Of course, something may slip past you now and then. When you notice it, or when the owner objects, check your right to use it. If you don't have the permission, take it out of your deck and of every copy you have published. Before you share your deck on the internet above all, I suggest going over what you used for its licences too.",
+            "@tr": "Elbette arada gözden kaçan materyaller olabilir. Bunu fark ettiğinde ya da hak sahibinden bir itiraz geldiğinde kullanım hakkını kontrol et. Gereken izin sende yoksa o materyali sunumundan ve yayımladığın kopyalarından kaldır. Özellikle sunumunu internette paylaşmadan önce kullandığın materyalleri lisans açısından da gözden geçirmeni öneririm."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Make sure you have a legal license to use the photos, videos, music, and any special fonts, or that they are in the Creative Commons or outright free to use.",
+          "@tr": "Fotoğrafları, videoları, müziği ve özel fontları kullanmak için yasal bir lisansın olduğundan ya da Creative Commons veya tamamen ücretsiz olduklarından emin ol."
+        },
+        "by": "Tom Rielly",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Visuals” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Before you share your deck, note next to every visual where it came from and under which licence. Replace or remove any visual whose licence you can't find.",
+        "@tr": "Deck'ini paylaşmadan önce her görselin yanına nereden geldiğini ve hangi lisansla kullandığını not et. Lisansını bulamadığın görseli değiştir ya da çıkar."
+      }
+    },
+    {
       "id": "great-slides-by-others",
       "level": "beginner",
       "title": {
@@ -643,6 +709,10 @@
     {
       "@en": "Give every quote its source, with the link as a QR code.",
       "@tr": "Her alıntının kaynağını ver, linkini QR kod olarak koy."
+    },
+    {
+      "@en": "Check the licence of every visual, and check again before you share the deck.",
+      "@tr": "Her görselin lisansına bak, deck'i paylaşmadan önce bir kez daha gözden geçir."
     },
     {
       "@en": "Keep looking at good slides by others, and take notes.",

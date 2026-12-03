@@ -4,8 +4,8 @@
     "@tr": "Sorular, troller ve aksilikler, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Answering one to one instead of a Q&A, getting ready for the questions you may be asked, a question that turns into a speech, the shape of an answer, dealing with trolls, the things that will go wrong on stage, bringing your own machine and clicker, and a plan B for when the slides don't come up.",
-    "@tr": "Soru-cevap yerine birebir cevaplamak, sorulabilecek sorulara hazırlanmak, konuşmaya dönen bir soru, bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler, kendi makineni ve clicker'ını getirmek ve slaytlar açılmadığında B planı."
+    "@en": "Answering one to one instead of a Q&A, getting ready for the questions you may be asked, a question that turns into a speech, the shape of an answer, dealing with trolls, the things that will go wrong on stage, bringing your own machine and clicker, the risks of live demos, video and sound, and a plan B for when the slides don't come up.",
+    "@tr": "Soru-cevap yerine birebir cevaplamak, sorulabilecek sorulara hazırlanmak, konuşmaya dönen bir soru, bir cevabın şekli, trollerle başa çıkmak, sahnede ters gidecek şeyler, kendi makineni ve clicker'ını getirmek, canlı demonun, videonun ve sesin riskleri ve slaytlar açılmadığında B planı."
   },
   "head": {
     "heading": {
@@ -345,6 +345,63 @@
       }
     },
     {
+      "id": "live-demo-video-and-sound",
+      "level": "experienced",
+      "title": {
+        "@en": "Live demos, video and sound",
+        "@tr": "Canlı demo, video ve ses"
+      },
+      "principle": {
+        "@en": "A live demo, a video or a sound recording always carries a risk. If you show code, the back row must be able to read it.",
+        "@tr": "Canlı demo, video ve ses kaydı her zaman risk taşır. Kod gösteriyorsan salonun en arkası da okuyabilmeli."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Doing a live demo, showing a video or playing a sound recording is always a risk. The demo may not work, the sound may not be heard, or the picture may not be clear enough.",
+            "@tr": "Canlı demo yapmak, video göstermek ya da ses kaydı dinletmek her zaman risklidir. Demo çalışmayabilir, ses duyulmayabilir ya da görüntü yeterince anlaşılır olmayabilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In technical talks where you show code, mind the font size, the colours and the contrast. Code you read easily on your own screen may be unreadable for someone at the back of the room.",
+            "@tr": "Kod gösterdiğin teknik sunumlarda yazının büyüklüğüne, renklere ve kontrasta dikkat et. Kendi ekranında rahatça okuduğun kodu salonun arkasındaki dinleyici okuyamayabilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In live coding, Venkat Subramaniam is, in my eyes, at one of the highest levels a speaker can reach. If you plan to do live coding or a technical demo, watch his talks and study the techniques he uses.",
+            "@tr": "Canlı kodlamada Venkat Subramaniam, benim gözümde bir konuşmacının çıkabileceği en üst seviyelerden birinde. Canlı kodlama ya da teknik demo yapmayı düşünüyorsan onun konuşmalarını izle ve kullandığı teknikleri incele."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Tiny type causes the audience to struggle.",
+          "@tr": "Küçük yazı dinleyiciyi zorlar."
+        },
+        "by": "Tom Rielly",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Visuals” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Put the slides with code on the screen and step back a few metres, as far as the back row would be. Make every line you can't read bigger. Before the talk, try the demo, the video and the sound on the venue's own system.",
+        "@tr": "Kod olan slaytları ekrana yansıt ve en arka sıranın uzaklığı kadar birkaç metre geri çekil. Okuyamadığın her satırı büyüt. Konuşmadan önce demoyu, videoyu ve sesi mekânın kendi sisteminde dene."
+      }
+    },
+    {
       "id": "a-plan-b",
       "level": "beginner",
       "title": {
@@ -416,6 +473,10 @@
     {
       "@en": "Bring your charger, adapter and clicker, and present from your own machine.",
       "@tr": "Şarjını, adaptörünü ve clicker'ını getir, kendi makinenden sun."
+    },
+    {
+      "@en": "A live demo, a video or sound is a risk; code must be readable from the back row.",
+      "@tr": "Canlı demo, video ve ses risklidir; kod en arka sıradan okunabilmeli."
     },
     {
       "@en": "Be able to give the talk without the slides.",

@@ -1,0 +1,710 @@
+{
+  "title": {
+    "@en": "On stage, Lemi's Presentation Technique",
+    "@tr": "Sahnede, Lemi'nin Sunum Tekniği"
+  },
+  "description": {
+    "@en": "Talking to the room as if to close friends, forgetting the camera, the lectern, using the stage with measure, body language, voice, silence, looking people in the eye, asking the room a question, the watch, the last sentence, and panels.",
+    "@tr": "Salona yakın arkadaşlarımla konuşur gibi konuşmak, kamerayı unutmak, kürsü, sahneyi ölçülü kullanmak, beden dili, ses, sessizlik, insanların gözüne bakmak, salona soru sormak, saat, son cümle ve paneller."
+  },
+  "head": {
+    "heading": {
+      "@en": "On stage",
+      "@tr": "Sahnede"
+    },
+    "cmd": "git show",
+    "blocks": [
+      {
+        "type": "p",
+        "class": "intro",
+        "text": {
+          "@en": "You are on stage. This module is about the minutes up there: how I think of the room, where I stand and how I move, how I use my hands and my voice, where I look, how I ask the room a question, how I keep track of the time, how I end, and what I do on a panel.",
+          "@tr": "Sahnedesin. Bu modül oradaki dakikaları anlatıyor: salonu nasıl düşündüğümü, nerede durup nasıl hareket ettiğimi, ellerimi ve sesimi nasıl kullandığımı, nereye baktığımı, salona nasıl soru sorduğumu, zamanı nasıl takip ettiğimi, konuşmayı nasıl bitirdiğimi ve bir panelde ne yaptığımı."
+        }
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "talk-to-close-friends",
+      "level": "beginner",
+      "title": {
+        "@en": "As if to close friends",
+        "@tr": "Yakın arkadaşlarınla konuşur gibi"
+      },
+      "principle": {
+        "@en": "Think of the room as friends who came to your home, not as people waiting to catch your mistakes.",
+        "@tr": "Salondakileri hatanı yakalamayı bekleyen insanlar olarak değil, evine gelmiş arkadaşların olarak düşün."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In my 2017 talk, one of the ways I wrote for dealing with stress: think as if you are talking to your close friends.",
+            "@tr": "2017'deki konuşmamda stresle başa çıkmak için yazdıklarımdan biri: yakın arkadaşlarınla konuşuyormuş gibi düşün."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=11" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Once the talk starts, the person in front of me is a friend visiting my home. I tell it the way I would tell a friend sitting with me at a café. The people in front of me are not people who know better than me, waiting for me to say something wrong. They are people who want to hear even the simplest thing from me. Thinking this way relaxes me a lot.",
+            "@tr": "Sunum başladığında karşımdaki artık evime ziyarete gelmiş arkadaşımdır. Kafede yanımda oturan bir arkadaşıma anlatır gibi anlatıyorum. Karşımdaki insanlar benden daha iyi bilen, yanlış söylememi bekleyen insanlar değil. En basit şeyi bile benden duymak isteyen insanlar. Böyle düşünmek beni çok rahatlatıyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=mBPx4ZtsMmM&t=2479s" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Find “friends” in the audience. Early on in the talk, look out for faces that seem sympathetic.",
+          "@tr": "Dinleyicilerin arasında «arkadaşlar» bul. Konuşmanın başında sana sıcak bakan yüzleri ara."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Mental Prep”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Mental Prep” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Before your next talk, picture two friends who would enjoy the topic. Rehearse the opening once as if telling it to them across a café table.",
+        "@tr": "Bir sonraki konuşmandan önce bu konuyu dinlemekten keyif alacak iki arkadaşını düşün. Açılışı bir kez, onlara bir kafe masasında anlatır gibi prova et."
+      }
+    },
+    {
+      "id": "forget-the-camera",
+      "level": "beginner",
+      "title": {
+        "@en": "Forget the camera",
+        "@tr": "Kamerayı unut"
+      },
+      "principle": {
+        "@en": "If your talk on stage is being recorded, forget the camera. Give your attention to the people sitting in front of you.",
+        "@tr": "Sahnedeki konuşman kaydediliyorsa kamerayı unut. Dikkatini karşında oturan insanlara ver."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Knowing that the talk is being recorded adds a stress of its own. Thinking that everything you say goes on the record can take away your naturalness. When I go on stage, I try to forget the camera is there as much as I can. I give my attention to the people sitting in front of me, not to the camera.",
+            "@tr": "Konuşmanın kaydedildiğini bilmek insana ayrı bir stres yüklüyor. Söylediğin her şeyin kayda geçtiğini düşünmek doğallığını bozabiliyor. Ben sahneye çıkınca kameranın varlığını olabildiğince unutmaya çalışıyorum. Dikkatimi kameraya değil, karşımda oturan insanlara veriyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The lighting of the stage also has a direct effect on the recording. I have seen talks on badly lit stages end up as bad videos too. That is mostly up to the organisers.",
+            "@tr": "Sahnenin ışığı da kaydın kalitesini doğrudan etkiliyor. Çok kötü ışıklandırılmış sahnelerdeki konuşmaların videolarının da kötü olduğuna tanık oldum. Bu büyük ölçüde organizasyonun işi."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Before your next recorded talk, find out where the camera is and give yourself one rule: you won't look at it. When the video is out, watch it and note the moments your eyes went to the camera.",
+        "@tr": "Bir sonraki kayıtlı konuşmandan önce kameranın yerini öğren ve kendine bir kural koy: ona bakmayacaksın. Video yayınlanınca izle ve gözünün kameraya kaydığı anları not et."
+      }
+    },
+    {
+      "id": "not-behind-the-lectern",
+      "level": "beginner",
+      "title": {
+        "@en": "Don't hide behind the lectern",
+        "@tr": "Kürsünün arkasına saklanma"
+      },
+      "principle": {
+        "@en": "A lectern stands like a wall between you and the room. Stand beside the screen, as close to the audience as you can, and face them.",
+        "@tr": "Kürsü seninle salon arasında bir duvar gibi durur. Ekranın yanında, salona olabildiğince yakın ve yüzün onlara dönük dur."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I have seen very few talks given from behind a lectern that drew the room in. I usually stand to the right or the left of the screen the slides are projected on, as close to the audience as I can, facing them.",
+            "@tr": "Kürsünün arkasından yapılıp salonu kendine çekebilen çok az konuşma gördüm. Ben genelde slaytların yansıdığı ekranın sağında ya da solunda duruyorum: olabildiğince dinleyicilere yakın, yüzüm onlara dönük."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Even when I need to stay close to my computer, I stand beside the lectern rather than behind it. I don't want it to be a physical barrier between me and the audience.",
+            "@tr": "Bilgisayarıma yakın durmam gerektiğinde bile kürsünün arkasına geçmiyorum, yanında duruyorum. Kürsünün benimle dinleyici arasında fiziksel bir engel olmasını istemiyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Whether deliberate or unintentional, the effect of larger lecterns has been to create a huge visual barrier between speaker and audience.",
+          "@tr": "Bilerek ya da bilmeyerek, büyüyen kürsüler konuşmacıyla dinleyici arasında kocaman bir görsel engel yarattı."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Setup”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Setup” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Before your next talk, find out where the lectern and the screen are. Decide on which side of the screen you will stand, and whether your computer can sit beside the lectern instead of on it.",
+        "@tr": "Bir sonraki konuşmandan önce kürsünün ve ekranın yerini öğren. Ekranın hangi yanında duracağına ve bilgisayarını kürsünün üstüne değil yanına koyup koyamayacağına önceden karar ver."
+      }
+    },
+    {
+      "id": "move-little",
+      "level": "beginner",
+      "title": {
+        "@en": "Use the stage with measure",
+        "@tr": "Sahneyi ölçülü kullan"
+      },
+      "principle": {
+        "@en": "Don't keep walking on stage, and don't stay nailed to one spot either. Take a step or two, stop, and talk. In a long talk, use both sides of the stage.",
+        "@tr": "Sahnede sürekli yürüme, ama tek bir noktaya da çakılıp kalma. Bir iki adım at, dur ve konuş. Uzun bir konuşmada sahnenin iki yanını da kullan."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Sometimes we see a speaker move a great deal. Some people like to talk while moving. But it tires the audience a lot. The most effective movement I have seen so far is a talk given within a small circle, with a deliberate step or two and with gestures. You take a step or two at most, stop and talk. When one part is over and the next begins, you take a step or two again. Constant movement is very tiring.",
+            "@tr": "Bazen konuşmacının çok hareket ettiğine tanık oluyoruz. Bazı insanlar hareket ederek konuşmayı sever. Ama bu izleyiciyi çok yorar. Şimdiye kadar gördüğüm en verimli hareket, küçük bir daire içinde, bilerek atılan bir iki adımla ve el kol hareketleriyle yapılan anlatı. En fazla bir iki adım atıp duruyorsun, konuşuyorsun. Bir bölüm bitip diğeri başladığında yine bir iki adım atıyorsun. Sürekli yapılan hareket çok yorucu olur."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "text": {
+            "@en": "But I don't like spending the whole talk on the same spot either. In a 45-minute talk I usually start beside the lectern. Over time I move to the middle of the stage, then to the other side. Towards the end I come back near the lectern, and I mostly give the close from the middle. That way I have used both sides of the stage and reached the people sitting in different parts of the room.",
+            "@tr": "Ama konuşmanın tamamını aynı noktada durarak geçirmeyi de sevmiyorum. 45 dakikalık bir konuşmada genelde kürsünün yanında başlıyorum. Zamanla sahnenin ortasına, sonra öbür yanına geçiyorum. Sona doğru yeniden kürsüye yaklaşıyorum, kapanışı da çoğunlukla sahnenin ortasında yapıyorum. Böylece sahnenin iki yanını da kullanmış, salonun farklı yerlerinde oturanlarla bağ kurmuş oluyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The same amount of movement in a 15-minute talk distracts. Moving shouldn't turn into a habit. Using the stage and walking around it all the time are not the same thing.",
+            "@tr": "Aynı hareketi 15 dakikalık bir konuşmada yapmak ise dikkat dağıtır. Hareket etmek bir alışkanlığa dönüşmemeli. Sahneyi kullanmakla sahnede sürekli yürümek aynı şey değil."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "book": {
+        "@en": "In [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} (17 February 2011), Serdar Kuzuloğlu advises using every possible point of the stage: “It is your space. Make the most of every inch of it.” In a 45-minute talk I use both sides of the stage too, but I don't keep walking. In a 15-minute talk, the same amount of movement distracts.",
+        "@tr": "Serdar Kuzuloğlu [Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr} yazısında (17 Şubat 2011) sahnenin mümkün olan her noktasını kullanmayı öneriyor: «Orası sizin alanınız. Her karışını sömürün.» Ben de 45 dakikalık bir konuşmada sahnenin iki yanını kullanıyorum, ama sürekli yürümüyorum. 15 dakikalık bir konuşmada ise aynı hareket dikkat dağıtır."
+      },
+      "quote": {
+        "text": {
+          "@en": "Constant pacing can be tiring to watch. Pacing punctuated by stillness can be powerful.",
+          "@tr": "Sürekli volta atmak izleyeni yorabilir. Arada durulan volta ise güçlü olabilir."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Voice and Presence”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Voice and Presence” bölümü"
+        },
+        "lang": "en"
+      },
+      "gap": {
+        "@en": "I have given talks where I moved a lot too: talks where I kept moving from one end of the stage to the other.",
+        "@tr": "Ben de zaman zaman çok hareket ettiğim sunumlar yaptım. Sahnenin bir ucundan öbür ucuna sürekli hareket hâlinde konuştuğum oldu."
+      },
+      "exercise": {
+        "@en": "Record your next rehearsal from the back of the room. Watch it and count how many times you move without stopping. Then rehearse once more, taking a step or two only when a new part begins. If the talk is 45 minutes long, give each part a place on the stage: start on one side, move to the middle and the other side, and close in the middle.",
+        "@tr": "Bir sonraki provanı salonun arkasından kaydet. İzle ve durmadan kaç kez yürüdüğünü say. Sonra bir kez daha prova et, sadece yeni bir bölüm başladığında bir iki adım at. Konuşman 45 dakikaysa her bölüme sahnede bir yer ver: bir yanda başla, ortaya ve öbür yana geç, ortada kapat."
+      }
+    },
+    {
+      "id": "use-your-body",
+      "level": "beginner",
+      "title": {
+        "@en": "Use your body language",
+        "@tr": "Beden dilini kullan"
+      },
+      "principle": {
+        "@en": "Don't keep your hands at your sides. Support what you say with natural movements of your hands, arms and face.",
+        "@tr": "Ellerin iki yanında durmasın. Anlattığını el, kol ve yüz hareketleriyle doğal bir şekilde destekle."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "When I talk, I use my hands, my arms, my face, my whole body. I think it helps me get the idea across. This has to do with character too: some people use their body language a lot in everyday life as well. I am one of them.",
+            "@tr": "Konuşurken ellerimi, kollarımı, mimiklerimi, bütün bedenimi kullanıyorum. Anlatmak istediğim fikri karşı tarafa geçirmeme yardım ettiğini düşünüyorum. Bu biraz da karakterle ilgili: bazı insanlar gündelik hayatta da beden dilini yoğun kullanır. Ben de onlardan biriyim."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I don't mean exaggerated or put-on gestures. Instead of keeping your hands at your sides the whole time, try supporting what you say with natural movements.",
+            "@tr": "Abartılı ya da yapay hareketlerden bahsetmiyorum. Ellerini sürekli iki yanında tutmak yerine anlattığın şeyi doğal hareketlerle desteklemeyi dene."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "The last thing I want to do is prescribe a single approach to body language.",
+          "@tr": "Beden dili için tek bir yaklaşımı reçete gibi yazmak, yapmak isteyeceğim son şey."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Voice and Presence”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Voice and Presence” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Record your next rehearsal and watch it with the sound off. Note when your hands stay at your sides and when they support what you say.",
+        "@tr": "Bir sonraki provanı kayda al ve sesini kapatıp izle. Ellerinin ne zaman iki yanında kaldığını, ne zaman anlattığını desteklediğini not et."
+      }
+    },
+    {
+      "id": "your-voice",
+      "level": "beginner",
+      "title": {
+        "@en": "Use your voice",
+        "@tr": "Sesini kullan"
+      },
+      "principle": {
+        "@en": "Don't speak in a monotone. Play with your tone, your pace and your emphasis.",
+        "@tr": "Monoton konuşma. Sesinin tonuyla, temposuyla ve vurgularıyla oyna."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Turkish is thought of as a flat language, one where the voice doesn't rise and fall much, but it is a very strong language for emphasis. If you speak in a monotone, the audience loses interest.",
+            "@tr": "Türkçe, sesin pek yükselip alçalmadığı tekdüze bir dil gibi düşünülse de vurgu bakımından çok güçlü bir dil. Monoton bir sesle konuşursan dinleyici ilgisini kaybeder."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To learn how to use your voice, I suggest listening to Bay J, whom we all know from the radio. He uses his voice, his intonation, his pace and his emphasis very well. When you listen to him carefully, you practise without noticing.",
+            "@tr": "Sesini kullanmayı öğrenmek için radyodan hepimizin tanıdığı Bay J'yi dinlemeni öneririm. Sesini, tonlamasını, temposunu ve vurgularını çok başarılı kullanıyor. Onu dikkatle dinlerken farkına varmadan pratik yapmış oluyorsun."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "For me, the key takeaway is simply to inject variety into the way you speak, variety based on the meaning you’re trying to convey.",
+          "@tr": "Bana göre işin özü, konuşma biçimine çeşitlilik katmak. Aktarmaya çalıştığın anlamdan doğan bir çeşitlilik."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Voice and Presence”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Voice and Presence” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Pick a part of your talk and read it aloud. Find the most important word in each sentence and stress it. Then listen to the recording: does every sentence end on the same tune?",
+        "@tr": "Konuşmandan bir bölüm seç ve sesli oku. Her cümlede en önemli kelimeyi bul ve onu vurgula. Sonra kaydı dinle: her cümle aynı ezgiyle mi bitiyor?"
+      }
+    },
+    {
+      "id": "dont-fear-silence",
+      "level": "beginner",
+      "title": {
+        "@en": "Don't fear silence",
+        "@tr": "Sessizlikten korkma"
+      },
+      "principle": {
+        "@en": "Don't talk without a break. Leave gaps: stop, make a joke, or wait for a sentence to land. When laughter or applause comes, stop talking and wait.",
+        "@tr": "Aralıksız konuşma. Boşluk bırak: dur, bir espri yap ya da bir cümlenin karşılık bulmasını bekle. Kahkaha ya da alkış gelince sus ve bekle."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Talking and passing on information without a break tires the audience. Especially in a 45-minute talk, in a rush to fit everything in, we can end up talking fast and without a pause. As Serdar Kuzuloğlu advises too, you need to leave gaps in the talk. Sometimes by stopping, sometimes with a joke, sometimes by waiting for a sentence you said to land with the audience, you can change the pace of the talk.",
+            "@tr": "Sürekli konuşmak ve bilgi aktarmak dinleyiciyi yoruyor. Özellikle 45 dakikalık konuşmalarda içeriği yetiştirme telaşıyla hızlı ve aralıksız konuşabiliyoruz. Serdar Kuzuloğlu'nun da önerdiği gibi konuşmanın içinde boşluklar bırakmak gerekiyor. Bazen durarak, bazen bir espriyle, bazen de söylediğin bir cümlenin dinleyicide karşılık bulmasını bekleyerek konuşmanın temposunu değiştirebilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Silence is not a gap the speaker has to fill. It gives the audience a chance to think and to gather their attention again.",
+            "@tr": "Sessizlik, konuşmacının doldurmak zorunda olduğu bir boşluk değil. Dinleyiciye düşünmek ve dikkatini yeniden toplamak için fırsat verir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Another of Kuzuloğlu's pieces of advice is not to talk over applause. The same goes for laughter, just as stand-up comedians sometimes pause for a laugh. If you keep talking while people laugh or clap, what you say isn't heard, and the moment loses its effect. Myself, I prefer to leave the applause to the end of the talk.",
+            "@tr": "Kuzuloğlu'nun bir önerisi de alkışın üstüne konuşmamak. Kahkaha için de aynısı geçerli, tıpkı stand-up'çıların kahkaha için bazen duraksaması gibi. İnsanlar gülerken ya da alkışlarken konuşmaya devam edersen söylediğin duyulmaz, o anın etkisi de kaybolur. Ben alkışı özellikle konuşmanın sonuna bırakmayı tercih ediyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "You don't have to talk without ever falling silent. Don't be afraid of gaps. On the contrary, short silences greatly increase the dramatic effect and the curiosity.",
+          "@tr": "Hiç susmadan konuşmak zorunda değilsiniz. Boşluklardan korkmayın. Aksine kısa sessizlikler dramatik etkiyi ve merakı fazlasıyla arttırır."
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "Mark the three most important sentences of your talk. In rehearsal, after each of them count to three in your head before you go on.",
+        "@tr": "Konuşmandaki en önemli üç cümleyi işaretle. Provada her birinden sonra içinden üçe kadar say, sonra devam et."
+      }
+    },
+    {
+      "id": "eye-contact",
+      "level": "beginner",
+      "title": {
+        "@en": "Eye contact",
+        "@tr": "Göz teması"
+      },
+      "principle": {
+        "@en": "Look people in the eye while you talk.",
+        "@tr": "Konuşurken insanların gözüne bak."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "In 2017 it was on my list of things to do: look at people's eyes while talking.",
+            "@tr": "2017'de yapılacaklar listemdeydi: konuşurken insanların gözüne bak."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=16" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In 2025 I wrote it for speakers coming from abroad too: people may drift away if you talk as if having a monologue with yourself. Look around, make eye contact and check whether people are still with you. That connection really matters.",
+            "@tr": "2025'te yurt dışından gelen konuşmacılar için de yazdım: kendi kendine monolog yapar gibi konuşursan insanlar kopabilir. Etrafına bak, göz teması kur ve insanların hâlâ seninle olup olmadığını kontrol et. O bağ gerçekten önemli."
+          },
+          "sources": [
+            { "label": "said", "url": "https://medium.com/@lemiorhan/10-things-every-foreign-speaker-should-know-before-stepping-on-the-conference-stage-bbcf5e1c5298" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I look into the eyes of the people in the room, but in a hazy way. I can't make out whom I'm looking at.",
+            "@tr": "Katılımcıların gözünün içine bakıyorum, ama puslu bir şekilde. Kime baktığımı anlayamıyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-11-29" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "At TED, our number-one advice to speakers on the day of their talk is to make regular eye contact with members of the audience.",
+          "@tr": "TED'de konuşmacılara konuşma günü verdiğimiz bir numaralı tavsiye, dinleyicilerle düzenli olarak göz teması kurmaları."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Connection”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Connection” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "In your next rehearsal in front of people, look at a different part of the room with each new slide. Afterwards, ask them whether they felt you were talking to them.",
+        "@tr": "İnsanların önündeki bir sonraki provanda her yeni slaytta salonun başka bir yerine bak. Sonra onlara, kendileriyle konuştuğunu hissedip hissetmediklerini sor."
+      }
+    },
+    {
+      "id": "ask-the-room",
+      "level": "experienced",
+      "title": {
+        "@en": "Ask the room the right question",
+        "@tr": "Salona doğru soruyu sor"
+      },
+      "principle": {
+        "@en": "When the room drifts away, bring it back with a question. Ask one that has no wrong answer rather than one with a right answer, and give people time to reply.",
+        "@tr": "Salon koptuğunda onu bir soruyla geri çağır. Doğru cevabı olan bir soru değil, yanlış cevabı olmayan bir soru sor ve cevap için zaman tanı."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "My list of mishaps in 2017 had this one too: people are sleeping during the talk.",
+            "@tr": "2017'deki aksilikler listemde şu da vardı: insanlar konuşma sırasında uyuyor."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=21" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Especially when you talk about heavy subjects, you may notice that the audience drifts away from the talk now and then. At such moments you can get back in touch by asking a question. But people may be shy of giving a wrong answer, or of being misunderstood, in front of everyone.",
+            "@tr": "Özellikle ağır konuları anlatırken dinleyicilerin zaman zaman konuşmadan koptuğunu fark edebilirsin. Böyle anlarda bir soru sorarak yeniden bağ kurabilirsin. Ama insanlar herkesin önünde yanlış cevap vermekten ya da yanlış anlaşılmaktan çekinebilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "So instead of “What is the right answer to this question?”, ask questions like these: “What do you think about this?”, “Are there any of you who think this way?”, “Who has run into something like this?”, “What would you do in my place?”",
+            "@tr": "O yüzden «Bu sorunun doğru cevabı ne?» diye sorma. Şöyle sorular sor: «Siz bu konuda ne düşünüyorsunuz?», «Aranızda böyle düşünenler var mı?», «Benzer bir durumla karşılaşanlar kimler?», «Siz olsaydınız ne yapardınız?»"
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Don't expect an answer right after you ask. People need time to understand the question, think, and decide to answer. Don't be afraid to wait 10 to 15 seconds if you need to.",
+            "@tr": "Soruyu sorduktan sonra hemen cevap bekleme. İnsanların soruyu anlaması, düşünmesi ve cevap vermeye karar vermesi zaman alır. Gerekirse 10-15 saniye beklemekten çekinme."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "To ask the audience a question, choose the middle or the end of the talk. It is not easy to get a reaction at the start.",
+          "@tr": "Seyirciye soru sormak için sunumun ortalarını ya da sonunu tercih edin. İlk başta reaksiyon almak kolay değildir."
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "Find the heaviest part of your talk and put a question with no wrong answer there. In rehearsal, ask it and count to fifteen in your head before you say anything else.",
+        "@tr": "Konuşmanın en ağır bölümünü bul ve oraya yanlış cevabı olmayan bir soru koy. Provada soruyu sor ve başka bir şey söylemeden önce içinden on beşe kadar say."
+      }
+    },
+    {
+      "id": "the-watch-and-time",
+      "level": "beginner",
+      "title": {
+        "@en": "The watch, and finishing on time",
+        "@tr": "Saat ve zamanında bitirmek"
+      },
+      "principle": {
+        "@en": "Look at your watch regularly, and finish on time.",
+        "@tr": "Saatine düzenli bak ve zamanında bitir."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "My first rule on timing in 2017: use your watch to check the timing.",
+            "@tr": "2017'de zamanlama için ilk kuralım: zamanlamayı kontrol etmek için saatini kullan."
+          },
+          "sources": [
+            { "label": "said", "url": "https://speakerdeck.com/lemiorhan/lemis-way-about-preparing-and-presenting-talks?slide=12" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "About every five minutes I look at my watch. I keep making this move. People may not have noticed, or maybe they have. I look to see where I am.",
+            "@tr": "Her beş dakikada bir falan saatime bakıyorum. Sürekli bu hareketi yapıyorum. İnsanlar fark etmemiş olabilir ya da fark etmişlerdir. Neredeyim acaba diye bakıyorum."
+          },
+          "sources": [
+            { "label": "said", "url": "https://www.youtube.com/watch?v=0c3WJuUIypo&t=4563s" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Time management matters a lot. You must keep track of the time. Decide beforehand which minute you should be at on which slide. Then you can choose to speed up or to slow down. There are no page numbers on my slides: while you prepare, Keynote shows you the number of each slide.",
+            "@tr": "Zaman yönetimi çok önemli. Saati mutlaka takip etmelisin. Hangi slaytta kaçıncı dakikada olman gerektiğini önceden belirlemelisin. Böylece hızlanmayı ya da yavaşlamayı seçebilirsin. Slaytlarımda sayfa numarası yok: slaytın kaçıncı slayt olduğunu Keynote'ta hazırlanırken görebiliyorsun."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-01" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Overrunning the clock is stealing time from the speakers who follow you.",
+          "@tr": "Süreyi aşmak, senden sonra konuşacakların zamanını çalmaktır."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Run-Throughs”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Run-Throughs” bölümü"
+        },
+        "lang": "en"
+      },
+      "gap": {
+        "@en": "What I fear most has happened to me a few times: in the middle of a talk I had no idea which minute I was in, and caught myself wondering whether the talk had started at eleven. It is a nightmare.",
+        "@tr": "En çok korktuğum şey birkaç kez başıma geldi: konuşmanın ortasında kaçıncı dakikada olduğuma dair hiçbir fikrim yoktu. Sunum 11'de mi başlamıştı diye düşünürken buldum kendimi. Kâbustur."
+      },
+      "exercise": {
+        "@en": "Before your next talk, write the time you should reach three slides at. On stage, glance at your watch at each of them.",
+        "@tr": "Bir sonraki konuşmandan önce üç slayta hangi dakikada varman gerektiğini yaz. Sahnede her birinde saatine bir göz at."
+      }
+    },
+    {
+      "id": "the-last-sentence",
+      "level": "beginner",
+      "title": {
+        "@en": "The last sentence, a pause, thank you",
+        "@tr": "Son cümle, bir es, teşekkür"
+      },
+      "principle": {
+        "@en": "Say your last sentence, pause for a moment, look at the room and say thank you. Don't stretch the talk after the applause.",
+        "@tr": "Son cümleni söyle, kısa bir es ver, salona bak ve teşekkür et. Alkıştan sonra konuşmayı uzatma."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "After my last sentence I pause briefly. I look into the eyes of the audience, and then I say thank you. That short silence tells the room that the talk is over, and the applause starts on its own.",
+            "@tr": "Son cümlemi söyledikten sonra kısa bir es veriyorum. Dinleyicilerin gözüne bakıyorum, ardından teşekkür ediyorum. Bu kısa sessizlik konuşmanın bittiğini anlatıyor ve alkış kendiliğinden başlıyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "After the applause I don't stretch the talk. I start packing up my computer. Meanwhile my name and the link to my slides stay on the screen.",
+            "@tr": "Alkıştan sonra konuşmayı uzatmıyorum, bilgisayarımı toplamaya geçiyorum. O sırada ekranda adım ve slaytlarımın linki duruyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "An elegant closing paragraph, followed by a simple “thank you,” offers the best shot at a satisfying end to your efforts.",
+          "@tr": "Zarif bir kapanış paragrafı ve ardından basit bir «teşekkür ederim», emeğini tatmin edici bir sonla bitirmenin en iyi yolu."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Open and Close”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Open and Close” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Write your closing sentence. In rehearsal, after you say it, stay silent for two seconds, look at the room, and then say only “thank you”. Put your name and the link to your slides on the last slide, so it can stay up while you pack.",
+        "@tr": "Kapanış cümleni yaz. Provada onu söyledikten sonra iki saniye sus, salona bak, sonra sadece «teşekkürler» de. Son slaytına adını ve slaytlarının linkini koy ki sen toplanırken ekranda kalsın."
+      }
+    },
+    {
+      "id": "panels",
+      "level": "experienced",
+      "title": {
+        "@en": "Panels",
+        "@tr": "Paneller"
+      },
+      "principle": {
+        "@en": "Unless one of the panelists is someone everyone knows, a panel tends to be the session the audience finds most boring. Avoid panels if you can, and offer a talk of your own instead. If you join one, talk to the room, not to the moderator.",
+        "@tr": "İçinde herkesçe tanınan biri yoksa panel, izleyicinin en çok sıkıldığı oturum oluyor. Mümkünse panele katılma, yerine tek başına bir konuşma öner. Katılırsan moderatöre değil salona konuş."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Panel sessions at events, unless one of the panelists is someone everyone knows, are the sessions the audience finds most boring. The panelists have no eye contact with the audience, they talk sitting down, and there is no plan that keeps the conversation flowing.",
+            "@tr": "Panel şeklindeki etkinlik oturumları, konuşmacılar arasında herkesçe tanınan kişiler yoksa, izleyicilerin en çok sıkıldığı oturumlar oluyor. Konuşmacıların katılımcılarla göz temasının olmaması, oturarak konuşmaları ve akıcı bir konuşma planının olmaması buna etken."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "text": {
+            "@en": "So avoid panels if you can. When a panel invitation comes, offer a talk of your own instead. If you are going to join one, suggest doing it standing. If you really must join, speak in short, clear sentences, look at the audience rather than the moderator, and address them in a way that catches their interest. You can ask them questions too.",
+            "@tr": "Mümkünse paneli tercih etme. Panel daveti gelince yerine tek başına bir konuşma öner. Eğer katılacaksan, ayakta panele katılmayı öner. Eğer mutlaka katılacaksan kısa ve net cümleler kur, panel yöneticisine değil katılımcılara bakarak konuş ve onların ilgisini çekecek bir hitap kullan. Onlara sorular da sorabilirsin."
+          },
+          "sources": [
+            {
+              "label": "told",
+              "date": "2026-12-02"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "@en": "On panels I have mostly sat. But now I suggest doing them standing.",
+        "@tr": "Panellerde çoğunlukla oturdum. Ama artık ayakta yapılmasını öneriyorum."
+      },
+      "exercise": {
+        "@en": "At your next panel invitation, ask the organiser whether the panel can be held standing. Before the panel, prepare one question to ask the room. On the panel, keep your sentences short and your eyes on the room, not on the moderator.",
+        "@tr": "Bir sonraki panel davetinde organizatöre panelin ayakta yapılıp yapılamayacağını sor. Panelden önce salona soracağın bir soru hazırla. Panelde cümlelerini kısa tut, gözün moderatörde değil salonda olsun."
+      }
+    }
+  ],
+  "summary": [
+    {
+      "@en": "Talk to the room as if to close friends.",
+      "@tr": "Salona yakın arkadaşlarınla konuşur gibi konuş."
+    },
+    {
+      "@en": "Forget the camera; talk to the people in front of you.",
+      "@tr": "Kamerayı unut, karşındaki insanlara konuş."
+    },
+    {
+      "@en": "Don't hide behind the lectern; stand beside the screen, close to the room.",
+      "@tr": "Kürsünün arkasına saklanma, ekranın yanında salona yakın dur."
+    },
+    {
+      "@en": "Use the stage with measure: a step or two, then stop and talk.",
+      "@tr": "Sahneyi ölçülü kullan: bir iki adım, sonra dur ve konuş."
+    },
+    {
+      "@en": "Use your hands, arms and face, and keep it natural.",
+      "@tr": "Ellerini, kollarını ve yüzünü kullan, ama doğal kalsın."
+    },
+    {
+      "@en": "Don't speak in a monotone: play with tone, pace and emphasis.",
+      "@tr": "Monoton konuşma: tonunla, temponla ve vurgularınla oyna."
+    },
+    {
+      "@en": "Don't fear silence, and don't talk over laughter or applause.",
+      "@tr": "Sessizlikten korkma, kahkahanın ve alkışın üstüne konuşma."
+    },
+    {
+      "@en": "Look people in the eye.",
+      "@tr": "İnsanların gözüne bak."
+    },
+    {
+      "@en": "When the room drifts away, ask a question with no wrong answer and wait.",
+      "@tr": "Salon koptuğunda yanlış cevabı olmayan bir soru sor ve bekle."
+    },
+    {
+      "@en": "Look at your watch every few minutes, and finish on time.",
+      "@tr": "Birkaç dakikada bir saatine bak, zamanında bitir."
+    },
+    {
+      "@en": "After your last sentence, pause, say thank you, and don't stretch it.",
+      "@tr": "Son cümleden sonra bir es ver, teşekkür et, uzatma."
+    },
+    {
+      "@en": "Avoid panels if you can; on one, talk to the room in short sentences.",
+      "@tr": "Mümkünse panele katılma; katılırsan salona kısa cümlelerle konuş."
+    }
+  ]
+}
