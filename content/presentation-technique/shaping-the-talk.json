@@ -628,8 +628,20 @@
         "@tr": "Önce tamamı, sonra tur tur"
       },
       "principle": {
-        "@en": "Prepare your talk iteratively: build the whole of it first, then go over it again and again until it feels ready.",
-        "@tr": "Sunumu iteratif hazırla: önce tamamını kur, sonra hazır hissedene kadar üzerinden tekrar tekrar geç."
+        "@en": "Prepare your talk iteratively: build the whole of it first, longer than the slot, without minding the time. Then in each pass merge, drop and improve slides, until it feels ready.",
+        "@tr": "Sunumu iteratif hazırla: önce tamamını, süreyi gözetmeden ve süreden uzun olacak şekilde kur. Sonra her turda slaytları birleştir, at ve iyileştir, ta ki hazır hissedene kadar."
+      },
+      "quote": {
+        "text": {
+          "@en": "Practice, time yourself, and start cutting out all the asides and unnecessary stuff.",
+          "@tr": "Prova yap, kendine süre tut ve bütün yan konuları ve gereksiz şeyleri çıkarmaya başla."
+        },
+        "by": "Tracy Chevalier",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Run-Throughs”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Run-Throughs” bölümü"
+        },
+        "lang": "en"
       },
       "practice": [
         {
@@ -643,6 +655,15 @@
         },
         {
           "text": {
+            "@en": "At first, design the slides without minding the time limit: if you can, with more content, so that the talk would run longer than expected. Then in each iteration you will merge some slides, drop some and improve some. Starting the first iteration this way makes your work much easier.",
+            "@tr": "İlk başta slaytları zaman sınırını gözetmeden, mümkünse beklenenden daha uzun sürecek, daha çok içerik olacak şekilde tasarla. Sonrasında her iterasyonda bazı slaytları birleştirecek, bazılarını atacak, bazılarını iyileştireceksin. İlk iterasyona bu şekilde başlaman işini çok rahatlatır."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-03" }
+          ]
+        },
+        {
+          "text": {
             "@en": "I said it in 2023 too: even preparing the slides takes weeks, because I work on them iteratively, again and again.",
             "@tr": "2023'te de söylemiştim: slaytları hazırlamam bile haftalar sürüyor, çünkü üzerlerinde iteratif olarak tekrar tekrar çalışıyorum."
           },
@@ -652,8 +673,8 @@
         }
       ],
       "exercise": {
-        "@en": "Build a first version of your talk from start to end, rough as it is, without getting stuck on any one slide. Then go over it, and after each pass write one line on what you fixed. When a pass finds nothing to fix, you are close to ready.",
-        "@tr": "Konuşmanın ilk hâlini, kaba da olsa, baştan sona çıkar. Tek bir slayta takılma. Sonra üzerinden geç ve her turdan sonra neyi düzelttiğini bir satırla yaz. Bir tur düzeltecek bir şey bulamıyorsa hazır olmaya yakınsın."
+        "@en": "Build a first version of your talk from start to end, rough as it is and longer than the slot, without getting stuck on any one slide. Then go over it, and after each pass write one line on which slides you merged, dropped and improved. When a pass finds nothing to change, you are close to ready.",
+        "@tr": "Konuşmanın ilk hâlini, kaba da olsa ve süreden uzun olacak şekilde, baştan sona çıkar. Tek bir slayta takılma. Sonra üzerinden geç ve her turdan sonra hangi slaytları birleştirdiğini, attığını ve iyileştirdiğini bir satırla yaz. Bir tur değiştirecek bir şey bulamıyorsa hazır olmaya yakınsın."
       }
     }
   ],
@@ -711,8 +732,8 @@
       "@tr": "Uzatabileceğin ve hızla geçebileceğin slaytlar koy."
     },
     {
-      "@en": "Build the whole talk first, then go over it until it feels ready.",
-      "@tr": "Önce konuşmanın tamamını kur, sonra hazır hissedene kadar üzerinden geç."
+      "@en": "Build the whole talk first, longer than the slot. Then merge, drop and improve slides, pass after pass.",
+      "@tr": "Önce konuşmanın tamamını süreden uzun kur. Sonra tur tur slaytları birleştir, at, iyileştir."
     }
   ]
 }
