@@ -4,8 +4,8 @@
     "@tr": "Konuşmacı olarak büyümek, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Watching good speakers and listening to good voices, practising in safe rooms first, going after the chance to speak, submitting again after rejections and finding masters.",
-    "@tr": "İyi konuşmacıları izlemek ve iyi sesleri dinlemek, önce güvenli salonlarda pratik yapmak, konuşma fırsatının peşine düşmek, reddedilince yeniden başvurmak ve ustalar bulmak."
+    "@en": "Watching good speakers and listening to good voices, starting early in your career, practising in safe rooms first, going after the chance to speak, submitting again after rejections, speaking well in hard conditions and finding masters.",
+    "@tr": "İyi konuşmacıları izlemek ve iyi sesleri dinlemek, kariyerin başında konuşmaya başlamak, önce güvenli salonlarda pratik yapmak, konuşma fırsatının peşine düşmek, reddedilince yeniden başvurmak, zor koşullarda iyi konuşmak ve ustalar bulmak."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "One talk doesn't make a speaker. This module is about how I grew as one: whom I watch and listen to, where I practised, how I went after the chance to speak, what rejections taught me and who my masters were.",
-          "@tr": "Bir konuşma insanı konuşmacı yapmaz. Bu modül konuşmacı olarak nasıl büyüdüğümü anlatıyor: kimi izleyip dinlediğimi, nerede pratik yaptığımı, konuşma fırsatının peşine nasıl düştüğümü, reddedilmenin bana ne öğrettiğini ve ustalarımın kim olduğunu."
+          "@en": "One talk doesn't make a speaker. This module is about how I grew as one: whom I watch and listen to, why to start early, where I practised, how I went after the chance to speak, what rejections taught me, why hard conditions are experience too, and who my masters were.",
+          "@tr": "Bir konuşma insanı konuşmacı yapmaz. Bu modül konuşmacı olarak nasıl büyüdüğümü anlatıyor: kimi izleyip dinlediğimi, neden erken başlaman gerektiğini, nerede pratik yaptığımı, konuşma fırsatının peşine nasıl düştüğümü, reddedilmenin bana ne öğrettiğini, zor koşulların neden deneyim olduğunu ve ustalarımın kim olduğunu."
         }
       }
     ]
@@ -84,6 +84,42 @@
       "exercise": {
         "@en": "This week, watch a talk by a speaker you admire. Take three notes on why it works, and try one of them in your own next talk.",
         "@tr": "Bu hafta beğendiğin bir konuşmacının bir konuşmasını izle. Neden işe yaradığına dair üç not al, birini kendi bir sonraki konuşmanda dene."
+      }
+    },
+    {
+      "id": "start-early",
+      "level": "beginner",
+      "title": {
+        "@en": "Start speaking early in your career",
+        "@tr": "Kariyerinin başında konuşmaya başla"
+      },
+      "principle": {
+        "@en": "Start speaking early in your career, even before you graduate. Don't wait to become an expert; tell what you learn on the way to becoming one.",
+        "@tr": "Konuşmaya kariyerinin başında, hatta mezun olmadan başla. Uzmanlaşmayı bekleme, uzmanlaşma yolculuğunda öğrendiklerini anlat."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "I advise friends who have not graduated yet, or who are in the first years of their careers, to be sure to give talks on the technical topics they are working on and learning at the time.",
+            "@tr": "Henüz mezun olmamış ya da kariyerinin ilk yıllarındaki arkadaşlara, üzerinde çalıştıkları ve o sıralar öğrendikleri teknik konularda mutlaka konuşma yapmalarını tavsiye ediyorum."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Tell what you tried, what you struggled to understand, where you went wrong and what you learned from it. These experiences encourage you, feed your appetite for learning and make you think about how to master the topics you work on.",
+            "@tr": "Neleri denediğini, neyi anlamakta zorlandığını, nerelerde hata yaptığını ve bunlardan ne öğrendiğini anlat. Bu deneyimler seni cesaretlendirir, öğrenme hevesini artırır ve çalıştığın konulara nasıl daha iyi hâkim olabileceğini düşündürür."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Pick something you learned in the last three months. Prepare a ten-minute talk on what you tried, where you struggled and where you went wrong, and offer it to your team or a meetup.",
+        "@tr": "Son üç ayda öğrendiğin bir şeyi seç. Neyi denediğini, nerede zorlandığını ve nerede yanıldığını anlatan on dakikalık bir konuşma hazırla, ekibine ya da bir meetup'a öner."
       }
     },
     {
@@ -217,6 +253,51 @@
       }
     },
     {
+      "id": "hard-conditions",
+      "level": "experienced",
+      "title": {
+        "@en": "Speaking well in hard conditions",
+        "@tr": "Zor koşullarda iyi konuşmak"
+      },
+      "principle": {
+        "@en": "Don't get stuck on conditions you cannot change. Give the best talk you can under them. There is a real gap in experience between speaking well in ideal conditions and being able to speak well in hard ones.",
+        "@tr": "Değiştiremeyeceğin koşullara takılıp kalma. O koşullarda yapabileceğin en iyi konuşmayı yap. İdeal koşullarda iyi konuşmakla zor koşullarda iyi konuşabilmek arasında ciddi bir deneyim farkı var."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Sometimes the stage lights make the stage unbearably hot, like an oven. Then the only remedy may be to bear the heat for the whole talk.",
+            "@tr": "Bazen sahne ışıkları sahneyi dayanılmaz derecede sıcak yapar, sahne fırın gibi olur. Böyle bir durumda tek çare, konuşma boyunca bu sıcaklığa katlanmak olabilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Many things can go wrong in your talk, and not all of them have to do with the organisers. Just before you go on stage you may even have had bad news from your personal life. Know that these can happen, and prepare yourself for them in your mind.",
+            "@tr": "Konuşmanda birçok şey ters gidebilir ve bunların hepsi organizasyonla ilgili olmak zorunda değil. Sahneye çıkmadan hemen önce kişisel hayatınla ilgili kötü bir haber bile almış olabilirsin. Bunların olabileceğini bil ve kendini zihnen hazırla."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "These snags are part of the job too; this is where experience builds up. Learning to speak well in conditions that are not ideal takes time. I wish the conditions were great at every event, the rooms full, the equipment flawless and everything going to plan. But life is not like that, and it usually doesn't happen.",
+            "@tr": "Bu pürüzler de mesleğin parçası, deneyim buradan birikiyor. İdeal olmayan koşullarda da iyi konuşmayı öğrenmek zaman alıyor. Keşke bütün etkinliklerde koşullar harika olsa, salonlar dolu olsa, teknik ekipman kusursuz çalışsa ve her şey planlandığı gibi gitse. Ama hayat böyle değil, genelde olmuyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Pick the past talk of yours with the hardest conditions. Write two lists: what you could not change that day, and what you still managed to do.",
+        "@tr": "Geçmiş konuşmalarından koşulları en zor olanını seç. İki liste yaz: o gün değiştiremediklerin ve yine de yapabildiklerin."
+      }
+    },
+    {
       "id": "find-masters",
       "level": "experienced",
       "title": {
@@ -239,8 +320,8 @@
         },
         {
           "text": {
-            "@en": "The best of my masters were Serdar Kuzuloğlu, the software guru Venkat Subramaniam and Robert Martin.",
-            "@tr": "Ustalarımın en iyileri Serdar Kuzuloğlu, yazılım gurusu Venkat Subramaniam ve Robert Martin'di."
+            "@en": "The best of my masters were Serdar Kuzuloğlu, the software guru Venkat Subramaniam and Robert C. Martin.",
+            "@tr": "Ustalarımın en iyileri Serdar Kuzuloğlu, yazılım gurusu Venkat Subramaniam ve Robert C. Martin'di."
           },
           "sources": [
             { "label": "told", "date": "2026-11-29" }
@@ -259,6 +340,10 @@
       "@tr": "İyi konuşmacıları izle, iyi sesleri dinle, neden iyi olduklarını düşün."
     },
     {
+      "@en": "Start speaking early in your career, and tell the journey of learning.",
+      "@tr": "Kariyerinin başında konuşmaya başla, öğrenme yolculuğunu anlat."
+    },
+    {
       "@en": "Practise in safe rooms before the big stage.",
       "@tr": "Büyük sahneden önce güvenli salonlarda pratik yap."
     },
@@ -269,6 +354,10 @@
     {
       "@en": "Rejection is part of the road. Keep submitting.",
       "@tr": "Reddedilmek yolun parçası. Başvurmaya devam et."
+    },
+    {
+      "@en": "Don't get stuck on what you can't change; give your best talk under it.",
+      "@tr": "Değiştiremeyeceğin koşullara takılma, o koşullarda en iyi konuşmanı yap."
     },
     {
       "@en": "Find masters who can guide you.",

@@ -4,8 +4,8 @@
     "@tr": "Konuşma günü, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Sharing the talk a week before, arriving an hour early, what I do before a talk, the talks before mine, clothes in grey and black, choosing the microphone, and the minutes before the first slide.",
-    "@tr": "Konuşmayı bir hafta önce paylaşmak, bir saat önce gitmek, konuşmadan önce yaptıklarım, benden önceki konuşmalar, gri ve siyah kıyafetler, mikrofon seçimi ve ilk slayttan önceki dakikalar."
+    "@en": "Learning the conditions beforehand, sharing the talk a week before, arriving an hour early, what I do before a talk, the talks before mine, clothes in grey and black, choosing the microphone, and the minutes before the first slide.",
+    "@tr": "Koşulları önceden öğrenmek, konuşmayı bir hafta önce paylaşmak, bir saat önce gitmek, konuşmadan önce yaptıklarım, benden önceki konuşmalar, gri ve siyah kıyafetler, mikrofon seçimi ve ilk slayttan önceki dakikalar."
   },
   "head": {
     "heading": {
@@ -18,13 +18,70 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "The day is near. This module is about the week before the talk and the hours before you go on stage: how I share it, when I arrive, what I do before I go on, what I wear, which microphone I ask for, and how I connect with the room before the first slide.",
-          "@tr": "Büyük gün yaklaştı. Bu modül konuşmadan önceki haftayı ve sahneye çıkmadan önceki saatleri anlatıyor: konuşmayı nasıl paylaştığımı, ne zaman vardığımı, çıkmadan önce ne yaptığımı, ne giydiğimi, hangi mikrofonu istediğimi ve ilk slayttan önce salonla nasıl bağ kurduğumu."
+          "@en": "The day is near. This module is about what to learn before you go, the week before the talk and the hours before you go on stage: what you should ask beforehand, how I share it, when I arrive, what I do before I go on, what I wear, which microphone I ask for, and how I connect with the room before the first slide.",
+          "@tr": "Büyük gün yaklaştı. Bu modül gitmeden önce öğrenmen gerekenleri, konuşmadan önceki haftayı ve sahneye çıkmadan önceki saatleri anlatıyor: neyi önceden sorman gerektiğini, konuşmayı nasıl paylaştığımı, ne zaman vardığımı, çıkmadan önce ne yaptığımı, ne giydiğimi, hangi mikrofonu istediğimi ve ilk slayttan önce salonla nasıl bağ kurduğumu."
         }
       }
     ]
   },
   "lessons": [
+    {
+      "id": "learn-the-conditions",
+      "level": "beginner",
+      "title": {
+        "@en": "Learn the conditions beforehand",
+        "@tr": "Koşulları önceden öğren"
+      },
+      "principle": {
+        "@en": "Before you accept the talk, or at the latest before you go, learn the conditions you will meet: the room, the screen and the sound, the size of the audience, the time, the parallel sessions, the recording and the stream.",
+        "@tr": "Konuşmayı kabul etmeden önce, olmadıysa gitmeden önce karşılaşacağın koşulları öğren: salonu, ekranı ve sesi, izleyici sayısını, saati, paralel oturumları, kaydı ve yayını."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Even the physical conditions of the room affect your talk: a room that is too hot or too cold, how comfortable the seats are. At CraftSummit in 2015, which I organised, the seats were packed close together and uncomfortable. The audience was bothered by it and let it show. When the audience's physical comfort goes, the attention and the energy of the people in front of you change too.",
+            "@tr": "Salonun fiziksel koşulları bile konuşmanı etkiler: salonun çok sıcak ya da çok soğuk olması, koltukların rahatlığı. 2015'te organizasyonunun başında olduğum CraftSummit'te koltuklar birbirine çok yakın ve rahatsızdı. İzleyiciler bundan rahatsız oldu ve bunu hissettirdi. İzleyicinin fiziksel konforu bozulunca karşındaki kitlenin dikkati ve enerjisi de değişiyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "If you can, learn as many details as you can before you accept the talk; if not, before you go. What are the physical conditions of the room? What are the technical specs of the screen and the sound system? Is the space open or closed? Roughly how many people will come? At what time is your talk? Are there parallel sessions at the same time? Will your talk be recorded or streamed online? If the programme runs late, what happens to your slot?",
+            "@tr": "Mümkünse konuşmayı kabul etmeden önce, değilse gitmeden önce olabildiğince çok ayrıntı öğren. Salonun fiziksel koşulları nasıl? Ekranın ve ses sisteminin teknik özellikleri neler? Konuşma alanı açık mı, kapalı mı? Tahminen kaç kişi gelecek? Konuşman hangi saatte? Aynı saatte paralel oturumlar var mı? Konuşman kaydedilecek ya da online yayınlanacak mı? Program sarkarsa senin süren ne olacak?"
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Early in my career a company invited me to give a talk. I went full of excitement, but only four people sat in front of me. I gave the talk to those four. It turned out they were filming it and streaming it online inside the company, and many other people were watching. Nobody had told me beforehand. Standing up as if for an in-person talk and speaking to an almost empty room was a very strange experience for me. Had I known, I would have prepared differently.",
+            "@tr": "Kariyerimin ilk konuşmalarından birinde bir şirket beni konuşmaya davet etmişti. Büyük bir heyecanla gittim, ama karşımda sadece dört kişi oturuyordu. Konuşmamı o dört kişiye yaptım. Meğer konuşmamı kameraya alıp şirketin içinde online yayınlıyorlarmış, başka birçok kişi de izliyormuş. Bunu bana önceden söylememişlerdi. Fiziksel bir sunum yapar gibi ayakta durup neredeyse boş bir salona konuşmak benim için çok garip bir deneyimdi. Önceden bilsem başka hazırlanırdım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "Ask the people running the event who you will be presenting to. How many will there be, what is their age range, what do they do, will students come, or managers?",
+          "@tr": "Organizasyonu yürütenlere sunumu kime yapacağınızı sorun. Kaç kişi olacaklar, yaş aralığı ne, ne iş yapıyorlar, öğrenciler mi, yöneticiler mi gelecek?"
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "Before your next talk, send these questions to the organisers in one e-mail. Write down each question that gets no answer, and check it on the spot when you arrive.",
+        "@tr": "Bir sonraki konuşman için bu soruları organizatöre tek bir e-postayla sor. Cevap alamadığın her soruyu not et ve vardığında yerinde kontrol et."
+      }
+    },
     {
       "id": "share-it-a-week-before",
       "level": "beginner",
@@ -332,6 +389,10 @@
     }
   ],
   "summary": [
+    {
+      "@en": "Before you go, learn the room, the screen, the sound, the audience size, the time, the recording and the stream.",
+      "@tr": "Gitmeden önce salonu, ekranı, sesi, izleyici sayısını, saati, kaydı ve yayını öğren."
+    },
     {
       "@en": "A week before, share the talk with its title and a screenshot.",
       "@tr": "Bir hafta önce konuşmayı başlığı ve bir ekran görüntüsüyle paylaş."

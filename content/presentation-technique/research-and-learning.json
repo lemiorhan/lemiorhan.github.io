@@ -54,6 +54,24 @@
           "sources": [
             { "label": "said", "url": "https://www.youtube.com/watch?v=aS_bQhcI06M&t=3050s" }
           ]
+        },
+        {
+          "text": {
+            "@en": "When you decide to tell a topic to others, the way you learn it changes too. You start digging into details you would normally pass over, questioning what you took to be true and looking for answers to questions you had never thought of. As you think about what the audience might ask you, you also notice your own gaps.",
+            "@tr": "Bir konuyu başkalarına anlatmaya karar verdiğinde onu öğrenme biçimin de değişiyor. Normalde üstünde durmadan geçtiğin detayları araştırmaya, doğru kabul ettiğin bilgileri sorgulamaya ve daha önce düşünmediğin sorulara cevap aramaya başlıyorsun. İzleyicilerin sana neler sorabileceğini düşündükçe kendi eksiklerini de fark ediyorsun."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Being able to use something is different from being able to explain to someone else why and how it works. That is why even preparing a talk teaches you a lot: before you go on stage, just by preparing, you start to grow. Giving a talk doesn't have to come at the end of learning. It can be the learning itself.",
+            "@tr": "Bir şeyi kullanabilmekle onun neden ve nasıl çalıştığını başkasına açıklayabilmek arasında fark var. Bu yüzden konuşmayı hazırlamak bile çok öğretici: daha sahneye çıkmadan, sadece hazırlanırken gelişmeye başlıyorsun. Konuşma yapmak öğrenme sürecinin sonunda yapılan bir iş olmak zorunda değil. Öğrenme sürecinin kendisi de olabilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
         }
       ],
       "exercise": {

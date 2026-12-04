@@ -4,8 +4,8 @@
     "@tr": "Konuşmayı kurmak, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Building a talk from your notes: one message, a story, the level of the room, a talk for one group, the length of the slot, a scenario, the opening and the close, a talk-show plan, references the room knows, a short hello, slides you can stretch or skip, and going over the whole talk pass after pass.",
-    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, belli bir gruba konuşma, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı, salonun bildiği göndermeler, kısa bir merhaba, uzatılıp atlanabilen slaytlar ve konuşmanın üzerinden tur tur geçmek."
+    "@en": "Building a talk from your notes: one message, a story, the level of the room, a talk for one group, the length of the slot, a scenario, the opening and the close, a talk-show plan, references the room knows, a short hello, slides you can stretch or skip, what to drop when your slot is cut, and going over the whole talk pass after pass.",
+    "@tr": "Notlardan bir konuşma kurmak: tek mesaj, hikâye, salonun seviyesi, belli bir gruba konuşma, konuşmanın süresi, senaryo, açılış ve kapanış, talk show planı, salonun bildiği göndermeler, kısa bir merhaba, uzatılıp atlanabilen slaytlar, süre kısalınca neyin çıkacağı ve konuşmanın üzerinden tur tur geçmek."
   },
   "head": {
     "heading": {
@@ -358,6 +358,15 @@
           "sources": [
             { "label": "told", "date": "2026-12-02" }
           ]
+        },
+        {
+          "text": {
+            "@en": "In some of my talks I kept the opening story unusually long. You often see this in Robert C. Martin's talks. At the start he tells a long, unusual and often non-technical story to catch the room. While the audience wonders where the story will lead, he lays the ground for what he is going to tell.",
+            "@tr": "Bazı konuşmalarımda açılıştaki hikâyeyi alışılmışın dışında uzun tuttum. Bunun örneklerini Robert C. Martin'in konuşmalarında sık görürsün. Konuşmasının başında salonun ilgisini çekmek için uzun, sıra dışı ve çoğu zaman teknik olmayan bir hikâye anlatır. İzleyici hikâyenin nereye bağlanacağını merak ederken o da anlatacaklarının zeminini hazırlar."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
         }
       ],
       "quote": {
@@ -413,6 +422,15 @@
           },
           "sources": [
             { "label": "told", "date": "2026-11-29" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I try not to joke for the sake of joking. When I tell my own stories, I now and then make room for irony, metaphors, or events that strike me as strange and funny. That can build a warmer relationship with the room. Talking on stage can turn into something as natural as chatting with my friends.",
+            "@tr": "Espri yapmak için espri yapmamaya çalışıyorum. Kendi hikâyelerimi anlatırken zaman zaman ironiye, mecazlara ya da bana garip ve komik gelen olaylara yer veriyorum. Böylece salonla daha sıcak bir ilişki kurulabiliyor. Sahnedeki anlatım, arkadaşlarımla sohbet ediyormuşum gibi doğal bir konuşmaya dönüşebiliyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
           ]
         }
       ],
@@ -621,6 +639,42 @@
       }
     },
     {
+      "id": "when-the-slot-shrinks",
+      "level": "experienced",
+      "title": {
+        "@en": "If your slot is cut",
+        "@tr": "Süren kısalırsa"
+      },
+      "principle": {
+        "@en": "If the programme runs late, you may be asked to cut your talk. Think beforehand about which parts you would drop, which slides you would skip and how you would get the main message across in less time.",
+        "@tr": "Program sarkarsa senden konuşmanı kısaltman istenebilir. Hangi bölümleri çıkaracağını, hangi slaytları atlayacağını ve ana mesajı daha kısa sürede nasıl vereceğini önceden düşün."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Because the organising team is inexperienced, or the timekeeping slips, the programme can run seriously late. Your talk at 11:00 may start 45 minutes late, and you may be asked to shorten it.",
+            "@tr": "Organizasyon ekibinin tecrübesizliği ya da zaman yönetimindeki aksaklıklar yüzünden programda ciddi sarkmalar olabiliyor. Saat 11.00'de yapacağın konuşma 45 dakika gecikebilir, senden de süreni kısaltman istenebilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I remember driving seven hours to an event. When I arrived, I learned the programme was running two hours late. They asked me to cut my 45-minute talk to 20 minutes. I drove seven hours, spoke for 20 minutes and drove seven hours back.",
+            "@tr": "Bir etkinliğe gitmek için yedi saat araba kullandığımı hatırlıyorum. Vardığımda programın iki saat sarktığını öğrendim. Benden 45 dakikalık konuşmamı 20 dakikaya indirmemi istediler. Yedi saat yol gittim, 20 dakika konuştum, yedi saat yol yapıp geri döndüm."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Go through the flow of your talk and mark the parts you would drop if your slot were cut in half. Rehearse the main message once in that shorter time.",
+        "@tr": "Konuşmanın akışına bak ve süren yarıya inerse çıkaracağın bölümleri işaretle. Ana mesajı o kısa sürede bir kez prova et."
+      }
+    },
+    {
       "id": "the-whole-first-then-passes",
       "level": "beginner",
       "title": {
@@ -730,6 +784,10 @@
     {
       "@en": "Put in slides you can stretch and slides you can move through quickly.",
       "@tr": "Uzatabileceğin ve hızla geçebileceğin slaytlar koy."
+    },
+    {
+      "@en": "Know beforehand what you would drop if your slot were cut in half.",
+      "@tr": "Süren yarıya inerse neyi çıkaracağını önceden bil."
     },
     {
       "@en": "Build the whole talk first, longer than the slot. Then merge, drop and improve slides, pass after pass.",

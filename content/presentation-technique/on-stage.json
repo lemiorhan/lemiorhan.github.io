@@ -4,8 +4,8 @@
     "@tr": "Sahnede, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Talking to the room as if to close friends, forgetting the camera, the lectern, using the stage with measure, body language, voice, silence, looking people in the eye, asking the room a question, the watch, the last sentence, and panels.",
-    "@tr": "Salona yakın arkadaşlarımla konuşur gibi konuşmak, kamerayı unutmak, kürsü, sahneyi ölçülü kullanmak, beden dili, ses, sessizlik, insanların gözüne bakmak, salona soru sormak, saat, son cümle ve paneller."
+    "@en": "Talking to the room as if to close friends, forgetting the camera, an open space, fewer people than expected, the lectern, using the stage with measure, body language, voice, silence, looking people in the eye, asking the room a question, the watch, the last sentence, and panels.",
+    "@tr": "Salona yakın arkadaşlarımla konuşur gibi konuşmak, kamerayı unutmak, açık alanda konuşmak, beklenenden az kişi, kürsü, sahneyi ölçülü kullanmak, beden dili, ses, sessizlik, insanların gözüne bakmak, salona soru sormak, saat, son cümle ve paneller."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "You are on stage. This module is about the minutes up there: how I think of the room, where I stand and how I move, how I use my hands and my voice, where I look, how I ask the room a question, how I keep track of the time, how I end, and what I do on a panel.",
-          "@tr": "Sahnedesin. Bu modül oradaki dakikaları anlatıyor: salonu nasıl düşündüğümü, nerede durup nasıl hareket ettiğimi, ellerimi ve sesimi nasıl kullandığımı, nereye baktığımı, salona nasıl soru sorduğumu, zamanı nasıl takip ettiğimi, konuşmayı nasıl bitirdiğimi ve bir panelde ne yaptığımı."
+          "@en": "You are on stage. This module is about the minutes up there: how I think of the room, what awaits you in an open space or a half-empty room, where I stand and how I move, how I use my hands and my voice, where I look, how I ask the room a question, how I keep track of the time, how I end, and what I do on a panel.",
+          "@tr": "Sahnedesin. Bu modül oradaki dakikaları anlatıyor: salonu nasıl düşündüğümü, açık bir alanda ve yarı boş bir salonda seni neyin beklediğini, nerede durup nasıl hareket ettiğimi, ellerimi ve sesimi nasıl kullandığımı, nereye baktığımı, salona nasıl soru sorduğumu, zamanı nasıl takip ettiğimi, konuşmayı nasıl bitirdiğimi ve bir panelde ne yaptığımı."
         }
       }
     ]
@@ -107,6 +107,99 @@
       "exercise": {
         "@en": "Before your next recorded talk, find out where the camera is and give yourself one rule: you won't look at it. When the video is out, watch it and note the moments your eyes went to the camera.",
         "@tr": "Bir sonraki kayıtlı konuşmandan önce kameranın yerini öğren ve kendine bir kural koy: ona bakmayacaksın. Video yayınlanınca izle ve gözünün kameraya kaydığı anları not et."
+      }
+    },
+    {
+      "id": "an-open-space",
+      "level": "experienced",
+      "title": {
+        "@en": "Speaking in an open space",
+        "@tr": "Açık alanda konuşmak"
+      },
+      "principle": {
+        "@en": "Not every talk happens in a room shut off from the outside. In an open space, the hum and the people walking at the back may hardly affect your audience, but they can disturb you a lot. Be ready to hold your concentration.",
+        "@tr": "Her konuşma dışarıdan yalıtılmış bir salonda olmaz. Açık bir alanda arkadaki uğultu ve dolaşan insanlar dinleyenleri pek etkilemeyebilir, ama seni çok rahatsız edebilir. Konsantrasyonunu korumaya hazır ol."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "At some events the speaking areas are open. At the back people chat, walk around or busy themselves with other things. Even people moving all the time can distract you.",
+            "@tr": "Bazı etkinliklerde konuşma alanları açık. Arka tarafta insanlar sohbet ediyor, dolaşıyor ya da başka işlerle uğraşıyor. İnsanların sürekli hareket etmesi bile dikkatini dağıtabilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The hum from the back is a problem of its own. The audience hears you clearly through the microphone and may hardly notice it. But for you on stage it can be very disturbing: while you speak, you also have to keep your concentration.",
+            "@tr": "Arkadan gelen uğultu ayrı bir dert. Seni mikrofondan rahatça duyan izleyiciler bu uğultudan pek etkilenmeyebilir. Ama sahnedeki senin için çok rahatsız edici olabilir: konuşurken bir yandan da konsantrasyonunu korumak zorunda kalırsın."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Ask the organisers whether the speaking area is open or closed. If it is open, go there before your talk and listen to the hum at the back once from the stage.",
+        "@tr": "Organizatöre konuşma alanının açık mı kapalı mı olduğunu sor. Açıksa konuşmandan önce oraya git ve arkadaki uğultuyu bir kez sahneden dinle."
+      }
+    },
+    {
+      "id": "fewer-than-you-expected",
+      "level": "beginner",
+      "title": {
+        "@en": "Fewer people than you expected",
+        "@tr": "Beklediğinden az kişi"
+      },
+      "principle": {
+        "@en": "There may be far fewer people in the room than you expected. Three, five or a hundred, the people in front of you deserve a good talk.",
+        "@tr": "Salonda beklediğinden çok daha az kişi olabilir. Karşında üç, beş ya da yüz kişi olsun, o insanlar iyi bir konuşmayı hak ediyor."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "At one event I was to give the opening talk. Rain was falling on the scale of a disaster. I made it to the event after an hour and a half of stop and go. When I went on stage at 09:00, there were only seven people in front of me. I gave my opening talk to those seven. The room only began to fill around 11:00.",
+            "@tr": "Bir etkinlikte açılış konuşmasını ben yapacaktım. Neredeyse afet boyutunda bir yağmur yağıyordu. Bir buçuk saat dur kalk yaparak etkinliğe yetiştim. Saat 09.00'da sahneye çıktığımda karşımda sadece yedi kişi vardı. Açılış konuşmamı o yedi kişiye yaptım. Salon ancak 11.00 civarında dolmaya başladı."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "The same can happen when you are put in the last hours of the event, or when you speak in a parallel room at the same time as a very well-known speaker. Far fewer people than you expected can bring your motivation down.",
+            "@tr": "Benzer bir şey, etkinliğin son saatlerine konduğunda ya da çok tanınmış bir konuşmacıyla aynı saatte paralel bir salonda konuştuğunda da olabilir. Beklediğinden çok daha az kişinin gelmesi motivasyonunu düşürebilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Few as they are, they are all real listeners. A talk to a small audience can also bring you feedback and help you grow.",
+            "@tr": "Az kişi de olsa hepsi gerçek dinleyici. Az sayıda izleyiciye yaptığın bir konuşmadan da geri bildirim alabilir, kendini geliştirebilirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "At early-morning talks plenty of people arrive late, held up by traffic on the way or by the queue at the door…",
+          "@tr": "Sabah erken konuşmalarda geç kalan bol olur, yolda trafiğe, kapıda sıraya takılır…"
+        },
+        "by": "Serdar Kuzuloğlu",
+        "cite": {
+          "@en": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 February 2011",
+          "@tr": "[Etkili sunum yapma denilen mesele](https://www.mserdark.com/etkili-sunus-yapma-denilen-mesele/){lang=tr}, 17 Şubat 2011"
+        },
+        "lang": "tr"
+      },
+      "exercise": {
+        "@en": "Look at where your next talk sits in the programme: are you in the last hours, is a well-known speaker on at the same time? If so, rehearse your talk once in front of two or three people as if the room were full.",
+        "@tr": "Bir sonraki konuşmanın programdaki yerine bak: son saatlerde misin, aynı saatte tanınmış bir konuşmacı var mı? Varsa konuşmanı bir kez iki üç kişinin önünde, salon doluymuş gibi prova et."
       }
     },
     {
@@ -665,6 +758,14 @@
     {
       "@en": "Forget the camera; talk to the people in front of you.",
       "@tr": "Kamerayı unut, karşındaki insanlara konuş."
+    },
+    {
+      "@en": "In an open space the hum at the back can bother you more than the room; hold your concentration.",
+      "@tr": "Açık alanda arkadaki uğultu salondan çok seni etkileyebilir, konsantrasyonunu koru."
+    },
+    {
+      "@en": "Three people or a hundred, the people in front of you deserve a good talk.",
+      "@tr": "Üç kişi de olsa yüz kişi de olsa, karşındakiler iyi bir konuşmayı hak ediyor."
     },
     {
       "@en": "Don't hide behind the lectern; stand beside the screen, close to the room.",

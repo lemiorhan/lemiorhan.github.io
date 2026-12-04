@@ -273,6 +273,15 @@
         },
         {
           "text": {
+            "@en": "You may put the talk you prepared with such care on the screen and find that the colours look wrong, the animations don't run properly or the picture quality is very poor. A deck you made in 4K can look pixelated on stage, as if it were left over from 1985. For all your preparation, you may have to present with whatever equipment is there. I have been through all of these.",
+            "@tr": "Özene bezene hazırladığın sunumu ekrana yansıttığında renklerin doğru görünmediğini, animasyonların düzgün çalışmadığını ya da görüntünün çok düşük kalitede olduğunu fark edebilirsin. 4K çözünürlükte hazırladığın bir sunum sahnede piksel piksel, sanki 1985'ten kalmış gibi görünebilir. Bütün hazırlığına rağmen eldeki teknik imkânlarla sunmak zorunda kalabilirsin. Bunların hepsini yaşadım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
             "@en": "When a problem comes up on stage, technical or not, act as naturally as you can. No panic. There will be stress, but making a joke and turning it into banter puts everyone at ease.",
             "@tr": "Sahnede teknik olan ya da olmayan bir sorun olduğunda olabildiği kadar doğal davran. Panik yok. Stres olacak ama espri yapmak ve goygoya vurmak herkesi rahatlatır."
           },

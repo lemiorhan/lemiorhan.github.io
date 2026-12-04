@@ -4,8 +4,8 @@
     "@tr": "Konu, başlık ve CFP, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Choosing a topic you have lived, setting yourself a real date months ahead, announcing the talk before you are ready and writing a title that catches interest.",
-    "@tr": "Yaşadığın bir konuyu seçmek, kendine aylar sonrasına gerçek bir tarih koymak, hazır olmadan konuşmayı duyurmak ve ilgi çeken bir başlık yazmak."
+    "@en": "Choosing a topic you have lived, not waiting to be an expert, setting yourself a real date months ahead, announcing the talk before you are ready and writing a title that catches interest.",
+    "@tr": "Yaşadığın bir konuyu seçmek, uzman olmayı beklememek, kendine aylar sonrasına gerçek bir tarih koymak, hazır olmadan konuşmayı duyurmak ve ilgi çeken bir başlık yazmak."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "A talk starts with choosing a topic. This module tells how I choose what to talk about, how I set myself a date, and how I write the title and the abstract of a call-for-papers (CFP) submission.",
-          "@tr": "Bir konuşma konu seçmekle başlar. Bu modül neyi anlatacağımı nasıl seçtiğimi, kendime nasıl tarih koyduğumu ve konuşma başvurusunun (CFP) başlığını ve özetini nasıl yazdığımı anlatıyor."
+          "@en": "A talk starts with choosing a topic. This module tells how I choose what to talk about, how much you need to know, how I set myself a date, and how I write the title and the abstract of a call-for-papers (CFP) submission.",
+          "@tr": "Bir konuşma konu seçmekle başlar. Bu modül neyi anlatacağımı nasıl seçtiğimi, bir konuyu anlatmak için ne kadar bilmen gerektiğini, kendime nasıl tarih koyduğumu ve konuşma başvurusunun (CFP) başlığını ve özetini nasıl yazdığımı anlatıyor."
         }
       }
     ]
@@ -89,6 +89,60 @@
       "exercise": {
         "@en": "Write down three things you have lived through on the topic you have in mind. If you can't find three, rethink the topic.",
         "@tr": "Aklındaki konuyla ilgili yaşadığın üç olayı yaz. Üç tane bulamıyorsan konuyu yeniden düşün."
+      }
+    },
+    {
+      "id": "dont-wait-to-be-an-expert",
+      "level": "beginner",
+      "title": {
+        "@en": "Don't wait to be an expert",
+        "@tr": "Uzman olmayı bekleme"
+      },
+      "principle": {
+        "@en": "Don't wait to become an expert in a topic before you talk about it. Knowing enough to weigh its pros and cons, its uses and its limits, and having some hands-on experience with it, is usually enough.",
+        "@tr": "Bir konuyu anlatmak için o konunun uzmanı olmayı bekleme. Artılarını, eksilerini, kullanım alanlarını ve sınırlarını tartabilecek kadar bilmen ve biraz uygulama deneyimin olması çoğu zaman yeter."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Now and then people ask me how well you have to know a topic to give a talk on it. I see that people early in their careers, especially, shy away from going on stage and telling others something. They think they are not experienced enough, that they have not become experts in what they would talk about. Yet early in your career it is entirely natural not to be an expert in a topic. Experience comes with time.",
+            "@tr": "Bana zaman zaman bir konuda konuşmak için o konuyu ne kadar iyi bilmek gerektiği soruluyor. Özellikle kariyerinin başındakilerin sahneye çıkıp başkalarına bir şey anlatmaktan çekindiğini görüyorum. Yeterince deneyimli olmadıklarını, anlatacakları konuda uzmanlaşmadıklarını düşünüyorlar. Oysa kariyerinin başında bir konuda uzman olmaman çok doğal. Deneyim zamanla geliyor."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "To tell a topic, you must have put effort into it, made what you learned your own and questioned what you will say in your own mind. You must also know the limits of your experience: make no claims beyond the experience you have.",
+            "@tr": "Bir konuyu anlatabilmek için ona emek harcamış, öğrendiklerini içselleştirmiş ve anlatacaklarını kendi zihninde sorgulamış olmalısın. Deneyiminin sınırlarını da bilmelisin: sahip olduğun deneyimin ötesinde iddiada bulunma."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "I began to feel a strong wish to give talks in 2012. I was in about the eleventh year of my career, fairly experienced, and I started passing on what I had gathered. Had I felt that wish in the first years of my career, I would still have wanted to speak. I would probably have picked the topics I had my hands on most, the ones I was working on then. I started my career as a Java developer, building applications with Java and Spring. Academically I was also interested in parallel processing. Had I wanted to speak in those years, I would have chosen to pass on even my limited experience in these topics.",
+            "@tr": "Konuşma yapmaya 2012'de büyük bir istek duymaya başladım. Kariyerimin yaklaşık on birinci yılındaydım, görece deneyimliydim ve biriktirdiklerimi başkalarına aktarmaya başladım. Bu isteği kariyerimin ilk yıllarında duysaydım yine konuşmak isterdim. Muhtemelen elimin en sıcak olduğu, o dönem üzerinde çalıştığım konuları seçerdim. Kariyerime Java yazılımcısı olarak başladım, Java ve Spring ile uygulamalar geliştiriyordum. Akademik olarak da paralel işlemeye ilgi duyuyordum. O yıllarda konuşmak isteseydim, bu konulardaki sınırlı deneyimimi bile aktarmayı seçerdim."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "You may have only five months of experience in a topic. On top of it you can grow what you know by reading, looking at other ways of doing it, and digging into its causes and effects. That does not always take months or years. Depending on the scope of the topic, a week of hard work that feeds your current experience with knowledge and settles what you learned in your mind can be enough to prepare a talk.",
+            "@tr": "Bir konuda sadece beş aylık deneyimin olabilir. Üstüne okuyarak, farklı uygulama biçimlerini inceleyerek, nedenlerini ve sonuçlarını araştırarak bilgini geliştirebilirsin. Bunun için her zaman aylar ya da yıllar gerekmiyor. Konunun kapsamına göre bir hafta yoğun çalışıp mevcut deneyimini bilgiyle beslemek ve öğrendiklerini zihninde oturtmak bile bir konuşma hazırlamaya yetebilir."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Pick a topic you are working on now. Write one sentence each on its pros, its cons, its uses and its limits. Where you cannot write the sentence is where you need to work before the talk.",
+        "@tr": "Şu an üzerinde çalıştığın bir konu seç. Artılarını, eksilerini, kullanım alanlarını ve sınırlarını birer cümleyle yaz. Cümleyi yazamadığın yer, konuşmadan önce çalışman gereken yer."
       }
     },
     {
@@ -235,6 +289,10 @@
     {
       "@en": "Speak on a topic you have lived and have stories about.",
       "@tr": "Yaşadığın ve hikâyeleri olan bir konuyu anlat."
+    },
+    {
+      "@en": "Don't wait to be an expert. Knowing the topic with its pros, cons and limits is enough.",
+      "@tr": "Uzman olmayı bekleme. Konuyu artısı, eksisi ve sınırlarıyla bilmen yeter."
     },
     {
       "@en": "Set a real date months ahead and split the months up.",

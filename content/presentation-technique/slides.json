@@ -4,8 +4,8 @@
     "@tr": "Slaytlar, Lemi'nin Sunum Tekniği"
   },
   "description": {
-    "@en": "Slides come after the scenario: a slide that supports your sentence and reminds you with its keywords, no bullet lists, one claim per slide, a message rather than a decoration, an answer split over two slides, curiosity instead of an agenda, fonts you love, the size of the screen, a tool you know inside out, your name at the start and the end, every quote with its source, copyright and licences, and the good slides of others.",
-    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen ve keyword'leriyle sana hatırlatan slayt, madde işaretsiz sayfalar, slayt başına tek iddia, süs yerine mesaj, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, ekranın boyutu, avucunun içi gibi bildiğin bir araç, başta ve sonda adın, kaynağıyla verilen alıntılar, telif hakları ve lisanslar ve başkalarının iyi slaytları."
+    "@en": "Slides come after the scenario: a slide that supports your sentence and reminds you with its keywords, no bullet lists, one claim per slide, a message rather than a decoration, an answer split over two slides, curiosity instead of an agenda, fonts you love, the size of the screen, a tool you know inside out, animation with a purpose, your name at the start and the end, every quote with its source, copyright and licences, not locking yourself into one style, talks without slides, and the good slides of others.",
+    "@tr": "Slaytlar senaryodan sonra gelir: cümleni destekleyen ve keyword'leriyle sana hatırlatan slayt, madde işaretsiz sayfalar, slayt başına tek iddia, süs yerine mesaj, iki slayta bölünen bir cevap, ajanda yerine merak, âşık olduğun fontlar, ekranın boyutu, avucunun içi gibi bildiğin bir araç, amacı olan animasyonlar, başta ve sonda adın, kaynağıyla verilen alıntılar, telif hakları ve lisanslar, tek bir tarza hapsolmamak, slaytsız konuşmalar ve başkalarının iyi slaytları."
   },
   "head": {
     "heading": {
@@ -18,8 +18,8 @@
         "type": "p",
         "class": "intro",
         "text": {
-          "@en": "The talk is ready in your head and on the mind map. Now come the slides. This module is about how I build them: what goes on a slide, what doesn't, and why.",
-          "@tr": "Konuşma kafanda ve zihin haritasında hazır. Şimdi sıra slaytlarda. Bu modül slaytları nasıl hazırladığımı anlatıyor: slayta ne girer, ne girmez ve neden."
+          "@en": "The talk is ready in your head and on the mind map. Now come the slides. This module is about how I build them: what goes on a slide, what doesn't, and why, and when a talk needs no slides at all.",
+          "@tr": "Konuşma kafanda ve zihin haritasında hazır. Şimdi sıra slaytlarda. Bu modül slaytları nasıl hazırladığımı anlatıyor: slayta ne girer, ne girmez ve neden. Bir de bir konuşmanın ne zaman hiç slayta ihtiyacı olmadığını."
         }
       }
     ]
@@ -468,6 +468,42 @@
       }
     },
     {
+      "id": "animations-with-a-purpose",
+      "level": "beginner",
+      "title": {
+        "@en": "Animation with a purpose",
+        "@tr": "Animasyon bir amaca hizmet etsin"
+      },
+      "principle": {
+        "@en": "Keep animations short, strip them of needless movement and make each one serve a purpose. Too many tire the audience.",
+        "@tr": "Animasyonları kısa tut, gereksiz hareketten arındır ve bir amaca hizmet ettir. Fazlası izleyiciyi yorar."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "For a while I gave animations a lot of room in my talks, especially the animations in slide transitions. Over time I noticed that too much animation tires the audience.",
+            "@tr": "Bir dönem sunumlarımda animasyonlara, özellikle de slayt geçişlerindeki animasyonlara çok yer verdim. Zamanla fazla animasyonun izleyiciyi yorduğunu fark ettim."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "When an animation starts pulling attention away instead of supporting what you say, it loses its job. So I began to use animations as short as I can, free of needless movement, each one there for a purpose.",
+            "@tr": "Animasyon anlatımı desteklemek yerine dikkati dağıtmaya başladığında işlevini kaybediyor. Bu yüzden animasyonları olabildiğince kısa, gereksiz hareketlerden arınmış ve belli bir amaca hizmet edecek şekilde kullanmaya başladım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Look at every animation in your deck and ask: what does this movement add to the sentence I say? If it adds nothing, take it out.",
+        "@tr": "Deck'indeki her animasyona bak ve sor: bu hareket söylediğim cümleye ne katıyor? Bir şey katmıyorsa çıkar."
+      }
+    },
+    {
       "id": "your-name-at-the-start-and-end",
       "level": "beginner",
       "title": {
@@ -625,6 +661,126 @@
       }
     },
     {
+      "id": "try-other-styles",
+      "level": "experienced",
+      "title": {
+        "@en": "Don't lock yourself into one style",
+        "@tr": "Tek bir tarza hapsolma"
+      },
+      "principle": {
+        "@en": "Keep one consistent design language within a talk, but don't use the same method in every talk. Try other methods even while the one you have works well.",
+        "@tr": "Sunumun içinde tutarlı bir tasarım dili olsun, ama her sunumda aynı yöntemi kullanma. Elindeki yöntem iyi sonuç verirken de başka yöntemler dene."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "There is no single right way to design a slide. A consistent design language across the talk matters, but now and then you can step outside it and give the audience a different experience. Every few talks I tried changing my own design language, to see how the change came across to the audience and how well it suited the way I tell things.",
+            "@tr": "Bir slaytı tasarlamanın tek bir doğru yolu yok. Sunumun genelinde tutarlı bir tasarım dili olması önemli, ama zaman zaman o dilin dışına çıkıp izleyiciye farklı bir deneyim yaşatabilirsin. Birkaç sunumda bir kendi tasarım dilimi değiştirmeyi denedim. Bu değişiklikler izleyiciye nasıl yansıyor, benim anlatım biçimime ne kadar uyuyor, anlamaya çalıştım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In my first talks I used very large images. I put the text in the empty parts of an image that covered the whole slide. Almost every slide was a different image. I found most of them on sites that share images under a Creative Commons licence. Over time I noticed that talks made entirely of images can be tiring. Finding the right image for every slide, placing the text over it and redesigning the page also turned into a serious loss of time.",
+            "@tr": "İlk sunumlarımda çok büyük görseller kullanıyordum. Slaytın tamamını kaplayan bir görselin boş kalan yerlerine metin yerleştiriyordum. Neredeyse her slaytım ayrı bir görseldi. Görselleri çoğunlukla Creative Commons lisansıyla görsel paylaşan sitelerden buluyordum. Zamanla tamamen görsellerden oluşan sunumların yorucu olabildiğini fark ettim. Her slayt için doğru görseli bulmak, metni görselin üstüne yerleştirmek ve sayfayı yeniden tasarlamak da ciddi bir zaman kaybına dönüşüyordu."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "So I tried another method. After I found Flaticon, I began picking icons that fit what I wanted to tell and putting them together with my own fonts. That gave good results too. But being happy with one method did not stop me from trying others.",
+            "@tr": "Bunun üzerine başka bir yöntem denedim. Flaticon'u keşfettikten sonra anlatacağım konuya uygun ikonları seçip kendi fontlarımla bir araya getirmeye başladım. Bununla da güzel sonuçlar aldım. Ama bir yöntemden memnun kalmak, başkalarını denememe engel olmadı."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Sometimes use large images that cover the whole slide, sometimes tell it with icons. Sometimes use animations, sometimes move through diagrams. Sometimes write in huge type, sometimes put a single word on a slide. Sometimes let every sentence you say appear on its own slide, like a transcript of your talk. Sometimes talk for 15 minutes on one slide. Sometimes go on stage without any slides, and sometimes leave the presentation tools you are used to behind altogether.",
+            "@tr": "Bazen slaytın tamamını kaplayan büyük görseller kullan, bazen ikonlarla anlat. Bazen animasyonlardan yararlan, bazen diyagramlar üzerinden ilerle. Bazen çok büyük fontlarla yaz, bazen bir slaytta tek bir kelime olsun. Bazen kurduğun her cümle ayrı bir slaytta, konuşmanın transkripti gibi ekranda belirsin. Bazen tek bir slaytta 15 dakika konuş. Bazen hiç slayt hazırlamadan sahneye çık, bazen alıştığın sunum araçlarını tamamen bırak."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Trying these methods one by one shows you, over time, which of them suit your personality and the way you tell things, and which works best in which conditions. Having a style of your own is a good thing, but don't let it box you in. Don't wait for your method to fail before you try a new one. That way you build up the experience to give talks that fit different topics, audiences and event conditions.",
+            "@tr": "Bu yöntemleri tek tek denemek, hangilerinin kişiliğine ve anlatım biçimine uyduğunu, hangisinin hangi koşulda daha etkili olduğunu zamanla gösterir. Kendine özgü bir tarzın olması güzel, ama o tarzın zamanla seni sınırlamasına izin verme. Yeni bir yöntem denemek için elindekinin başarısız olmasını bekleme. Böylece farklı konulara, izleyicilere ve etkinlik koşullarına uyan konuşmalar yapabilecek deneyimi biriktirirsin."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "exercise": {
+        "@en": "Look at the slides of your last talk and write down the method you built them with. In your next talk, try a method from the list that you have never tried.",
+        "@tr": "Son konuşmanın slaytlarına bak ve hangi yöntemle hazırladığını yaz. Bir sonraki konuşmanda listedeki yöntemlerden daha önce hiç denemediğin birini dene."
+      }
+    },
+    {
+      "id": "no-slides-at-all",
+      "level": "experienced",
+      "title": {
+        "@en": "Not every talk needs slides",
+        "@tr": "Her konuşmanın slayta ihtiyacı yok"
+      },
+      "principle": {
+        "@en": "A talk does not need slides made in PowerPoint, Keynote or a similar app. The topic you tell can also choose the tool you use.",
+        "@tr": "Bir konuşma için PowerPoint, Keynote ya da benzeri bir uygulamada hazırlanmış slaytlar şart değil. Anlatacağın konu, kullanacağın aracı da belirleyebilir."
+      },
+      "practice": [
+        {
+          "text": {
+            "@en": "Now and then I tried stepping right outside the usual presentation tools. For example, I built my own presentation app that runs in the terminal, called [keycode](https://github.com/lemiorhan/keycode){lang=en}. With what the terminal offers, I made a flow and animations of my own. It was not a visually advanced presentation, but it gave a different way of telling, and I saw that it worked.",
+            "@tr": "Zaman zaman alışılmış sunum araçlarının tamamen dışına çıkmayı denedim. Örneğin [keycode](https://github.com/lemiorhan/keycode){lang=en} adında, terminalde çalışan kendi sunum uygulamamı geliştirdim. Terminalin imkânlarıyla kendime özgü bir sunum akışı ve animasyonlar kurdum. Görsel olarak çok gelişmiş bir sunum değildi, ama farklı bir anlatım deneyimi sundu ve işe yaradığını gördüm."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "In some talks I prepared no slides at all. I opened my mind map and started talking. I went into each branch of the map one by one, put the matching part on the screen and told the talk through the map.",
+            "@tr": "Bazı konuşmalarımda hiç slayt hazırlamadım. Doğrudan zihin haritamı açıp konuşmaya başladım. Haritanın her dalını tek tek detaylandırdım, ilgili bölümleri ekrana yansıttım ve anlatımı haritanın üzerinden yaptım."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        },
+        {
+          "text": {
+            "@en": "Sometimes, when I only wanted to share my notes and talk through them, I opened a plain text editor. I told the topic by writing on stage and building what I wrote together with the audience. I tried this inspired by the way the master developer Venkat Subramaniam tells things.",
+            "@tr": "Bazen de sadece notlarımı paylaşıp onların üzerinden konuşmak istediğimde basit bir metin editörü açtım. Sahnede yazarak, yazdıklarımı izleyicilerle birlikte geliştirerek konuyu anlattım. Bu yöntemi usta yazılımcı Venkat Subramaniam'ın anlatım tarzından esinlenerek denedim."
+          },
+          "sources": [
+            { "label": "told", "date": "2026-12-04" }
+          ]
+        }
+      ],
+      "quote": {
+        "text": {
+          "@en": "It’s a striking fact that at least a third of TED’s most viewed talks make no use of slides whatsoever.",
+          "@tr": "Çarpıcı bir gerçek: TED'in en çok izlenen konuşmalarının en az üçte biri hiç slayt kullanmıyor."
+        },
+        "by": "Chris Anderson",
+        "cite": {
+          "@en": "TED Talks: The Official TED Guide to Public Speaking (2016), chapter “Visuals”",
+          "@tr": "TED Talks: The Official TED Guide to Public Speaking (2016), “Visuals” bölümü"
+        },
+        "lang": "en"
+      },
+      "exercise": {
+        "@en": "Give your next internal talk without slides: open your mind map or a text editor and tell the talk through it.",
+        "@tr": "Bir sonraki iç sunumunu slaytsız yap: zihin haritanı ya da bir metin editörünü aç ve konuşmayı onun üzerinden anlat."
+      }
+    },
+    {
       "id": "great-slides-by-others",
       "level": "beginner",
       "title": {
@@ -703,6 +859,10 @@
       "@tr": "Sunum aracını avucunun içi gibi bil, yeni özelliklerini denemeye devam et."
     },
     {
+      "@en": "Keep animations short, each with a purpose.",
+      "@tr": "Animasyon kısa olsun ve bir amaca hizmet etsin."
+    },
+    {
       "@en": "Your name on the first and the last slide only. No header, footer or page number in between.",
       "@tr": "Adın sadece ilk ve son slaytta. Aradakilerde header, footer, sayfa numarası yok."
     },
@@ -713,6 +873,14 @@
     {
       "@en": "Check the licence of every visual, and check again before you share the deck.",
       "@tr": "Her görselin lisansına bak, deck'i paylaşmadan önce bir kez daha gözden geçir."
+    },
+    {
+      "@en": "Don't lock yourself into one style. Try a new method even while yours works.",
+      "@tr": "Tek bir tarza hapsolma. Elindeki yöntem işe yararken de yenisini dene."
+    },
+    {
+      "@en": "Not every talk needs slides. The topic can choose the tool too.",
+      "@tr": "Her konuşmanın slayta ihtiyacı yok. Konu, aracı da seçebilir."
     },
     {
       "@en": "Keep looking at good slides by others, and take notes.",
